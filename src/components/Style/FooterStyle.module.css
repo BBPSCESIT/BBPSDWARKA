@@ -1,0 +1,464 @@
+footer {
+    width: 100%;
+    position: relative;
+}
+.footerLeft {
+    padding: 34px 20px 20px;
+    background-color: #474747;
+    height: 100%;
+    max-width: 900px;
+    margin: auto;
+}
+.foooterMenuList {
+    width: 100%;
+    margin-bottom: 15px;
+}
+.foooterMenuList .foooterMenuTtile {
+    color: #009999;
+    font-family: 'Montserrat-SemiBold';
+    font-size: 20px;
+    margin-bottom: 0px;
+}
+.foooterMenuList h6 {
+    color: #009999;
+    font-family: 'Montserrat-SemiBold';
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+.foooterMenuList .foooterMenuTtile a, .foooterMenuList h6 a {
+    color: #009999;
+}
+.foooterMenuList ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+.foooterMenuList ul li {
+    padding: 6px 0 0;
+}
+.foooterMenuList ul li a {
+    font-family: 'Jost-Medium';
+    color: #FFFFFF;
+    font-size: 14px;
+    display: inline-block;
+    line-height: normal;
+}
+.foooterMenuList ul li a:hover {
+    color: #FEDD00;
+}
+.galleryMenuList  {
+    display: flex;
+    flex-wrap: wrap;
+}
+.galleryMenuList .foooterMenuList {
+    margin-bottom: 10px;
+}
+.galleryMenuList .foooterMenuList:nth-child(1) {
+    order: 2;
+}
+.galleryMenuList .foooterMenuList:nth-child(2) {
+    order: 3;    
+}
+.galleryMenuList .foooterMenuList:nth-child(3) {
+    order: 1;   
+}
+.galleryMenuList .foooterMenuList:nth-child(4) {
+  order: 4;   
+}
+.galleryMenuList .foooterMenuList:nth-child(1) .foooterMenuTtile, .galleryMenuList .foooterMenuList:nth-child(2) .foooterMenuTtile, .galleryMenuList .foooterMenuList:nth-child(3) .foooterMenuTtile, .galleryMenuList .foooterMenuList:nth-child(5) .foooterMenuTtile {
+    font-size: 16px;
+    margin-bottom: 0px;    
+}
+.footerRight {
+    padding: 34px 40px;
+    height: 100%;
+    background-color: #009999;
+}
+.footerRight .foooterAddress {
+    width: 100%;
+    position: relative;
+    max-width: 400px;
+    margin: auto;
+    padding: 0px 80px 30px;
+    margin-bottom: 30px;
+}
+.footerRight .foooterAddress:before {
+    background-image: url('/src/assets/images/bbsLogoBg.png');
+    background-position: 50%;
+    background-repeat: no-repeat;
+    background-size: 310px;
+    position: absolute;
+    content: "";
+    height: 220px;
+    top: 0px;
+    right: 0;
+    left: 0;
+    margin: auto;
+    width: 100%;
+}
+.footerRight .foooterAddress .foooterMenuTtile {
+    color: #ffffff;
+    font-family: 'Montserrat-SemiBold';
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+.footerRight .foooterAddress ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+.footerRight .foooterAddress ul li {
+    position: relative;
+    padding: 5px 0 5px 30px;
+    font-family: 'Jost-Medium';
+    color: #FFFFFF;
+    font-size: 14px;
+}
+.footerRight .foooterAddress ul li p {
+    margin: 0;
+}
+.footerRight .foooterAddress ul li a {
+    color: #ffffff;
+}
+.footerRight .foooterAddress ul li:hover a:hover, .footerRight .foooterAddress ul li:hover svg {
+    color: #FEDD00;
+}
+.footerRight .foooterAddress ul li svg {
+    position: absolute;
+    left: 0;
+    top: 10px;
+    font-size: 18px;
+}
+.footerRight .foooterMapEmbed {
+    width: 100%;
+    position: relative;
+}
+.footerRight .foooterMapEmbed iframe {
+    width: 100%;
+    border: 0;
+    border-radius: 10px;
+    height: 350px;
+}
+.footerBottom {
+    width: 100%;
+}
+.copyLeft {
+    width: 100%;
+    height: 100%;
+    max-width: 900px;
+    margin: auto;
+    padding: 15px 20px;
+    font-family: 'Montserrat-SemiBold';
+    color: #000000;
+    font-size: 16px;
+    text-align: left;
+    position: relative;
+}
+.copyLeft .logoLeftside {
+    display: inline-block;
+    padding-right: 20px;
+    margin-right: 10px;
+    position: relative;
+}
+.copyLeft .logoLeftside img {
+    width: 240px;
+}
+.copyLeft .logoLeftside:after {
+    position: absolute;
+    content: ' ';
+    right: 0;
+    top: 0;
+    width: 1px;
+    height: 100%;
+    background-color: #C9C6C6;
+}
+.copyLeft .socialIcons {
+    position: relative;
+}
+.copyLeft .socialIcons li {
+    padding: 5px;
+}
+.copyLeft .socialIcons li a {
+    display: inline-block;
+    color: #000000;
+    margin: 0 5px;
+    font-size: 20px;
+}
+.copyLeft .socialIcons li a:hover {
+    color: #009999;
+}
+.copyLeft .oliveLogo {
+    font-family: 'Montserrat-SemiBold';
+    color: #000000;
+    font-size: 16px;  
+}
+.copyLeft .oliveLogo img {
+    margin-left: 5px;  
+}
+.copyRight {
+    width: 100%;
+    height: 100%;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.copyRight p {
+    font-family: 'Montserrat-SemiBold';
+    color: #ffffff;
+    font-size: 16px;  
+    margin: 0;
+    text-align: center;
+}
+
+/*Contact Section Start*/
+.contactBlock {
+    width: 100%;
+    position: relative;
+    background-image: url('/src/assets/images/homeContactBg.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: transparent;
+}
+.contactBlock:before {
+    position: absolute;
+    content: '';
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color: rgba(8, 157, 157, 0.94);
+}
+.contactBlock .contentGroup {
+    width: 100%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+.contactBlock .contentGroup .content {
+    background-color: #037878;
+    padding: 8px 20px;
+    display: flex;
+    align-items: center;
+}
+.contactBlock .contentGroup .content:hover {
+  background-color: #005057;
+}
+.contactBlock .contentGroup .content span {
+    color: #ffffff;
+    font-family: 'Montserrat-SemiBold';
+    font-size: 18px;
+    padding: 0 15px;
+}
+/*Contact Section Close*/
+/*Connect With Us Section Start*/
+.connectWithUsBlock {
+    width: 100%;
+    position: relative;
+    background-image: url('/src/assets/images/connectWithUsBg.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-bottom: 130px !important;
+}
+.connectWithUsBlock .content {
+    width: 100%;
+    position: relative;
+    text-align: center;
+}
+.connectWithUsBlock .content .socialIcons {
+    position: relative;
+}
+.connectWithUsBlock .content .socialIcons li {
+    padding: 5px;
+}
+.connectWithUsBlock .content .socialIcons li a {
+    display: inline-block;
+    color: #ffffff;
+    margin: 0 5px;
+    font-size: 22px;
+}
+/*Connect With Us Section Close*/
+
+/*Yoga Section Start*/
+.yogaBlock {
+    width: 100%;
+    position: relative;
+    background-image: url('/src/assets/images/yogaBg.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: transparent;
+}
+.yogaBlock .content {
+    width: 100%;
+    position: relative;
+    text-align: center;
+    margin-top: -100px;
+}
+/*Yoga Section Close*/
+
+@media (max-width: 1400px) {
+    .copyLeft, .copyLeft .oliveLogo, .copyRight p {
+        font-size: 14px;
+    }
+    .copyLeft .socialIcons li a {
+        font-size: 18px;
+    }
+    .foooterMenuList .foooterMenuTtile, .footerRight .foooterAddress .foooterMenuTtile {
+        font-size: 18px;
+    }
+    .footerRight .foooterAddress {
+        padding: 0px 60px 20px;
+    }
+}
+@media (max-width: 1199px) {
+    .foooterMenuList ul li{
+        padding-top: 5px;
+    }
+    .foooterMenuList ul li a, .footerRight .foooterAddress ul li {
+        font-size: 13px;
+    }
+    .copyLeft, .copyLeft .oliveLogo, .copyRight p {
+        font-size: 13px;
+    }
+    .copyLeft .socialIcons li a {
+        font-size: 16px;
+        margin: 0;
+    }
+    .copyLeft .logoLeftside {
+        padding-right: 10px;
+        margin-right: 5px;
+    }
+    .copyLeft .logoLeftside img {
+      width: 180px;
+    }
+    .footerRight {
+        padding: 34px 20px;
+    }
+    .footerRight .foooterAddress {
+        padding: 0px 40px 20px;
+    }
+    .contactBlock .contentGroup {
+        gap: 10px;
+    }
+    .contactBlock .contentGroup .content img {
+        max-width: 35px;
+        max-height: 25px;
+    }
+    .contactBlock .contentGroup .content span {
+        font-size: 16px;
+        padding: 0 5px;
+    }
+}
+@media (max-width: 991px) {
+    .foooterMenuList .foooterMenuTtile, .footerRight .foooterAddress .foooterMenuTtile {
+        font-size: 16px;
+    }
+    .galleryMenuList .foooterMenuList:nth-child(1) .foooterMenuTtile, .galleryMenuList .foooterMenuList:nth-child(2) .foooterMenuTtile, .galleryMenuList .foooterMenuList:nth-child(3) .foooterMenuTtile, .galleryMenuList .foooterMenuList:nth-child(4) .foooterMenuTtile {
+        font-size: 14px;
+    }
+    .footerLeft, .footerRight {
+        padding: 20px 15px 10px;
+        display: flex;
+    }
+    .footerRight .foooterAddress {
+        padding: 0 15px 0 0;
+        max-width: 50%;
+        margin: 0;
+    }
+    .footerRight .foooterMapEmbed {
+        width: 50%;
+        position: relative;
+    }
+    .footerRight .foooterMapEmbed iframe {
+        height: 170px;
+    }
+    .footerRight .foooterAddress:before {
+        background-size: 250px;
+        height: 170px;
+        width: 100%;
+    }
+    .copyLeft, .copyRight {
+        padding: 10px 15px;
+    }
+}
+ @media (max-width: 767px) {
+    .footerRight .foooterAddress ul li {
+        padding: 5px 0 5px 20px;
+    }
+    .footerRight .foooterAddress ul li svg {
+        font-size: 15px;
+        top: 7px;
+    }
+    .copyLeft .logoLeftside img {
+      width: 150px;
+    }
+    .copyLeft .oliveLogo img {
+      width: 80px;
+    }
+    .connectWithUsBlock .content img {
+        max-width: 250px;
+    }
+    .contactBlock .contentGroup {
+        gap: 10px;
+    }
+    .contactBlock .contentGroup .content {
+        padding: 10px 15px;
+    }
+    .contactBlock .contentGroup .content img {
+        max-width: 30px;
+        max-height: 20px;
+    }
+    .contactBlock .contentGroup .content span {
+        font-size: 14px;
+    }
+}
+@media (max-width: 575px) {
+    .footerLeft, .footerRight {
+        display: block;
+    }
+    .footerRight .foooterAddress {
+        max-width: 100%;
+        margin: auto;
+        padding: 0 0 20px;
+    }
+    .footerRight .foooterMapEmbed {
+        width: 100%;
+        margin: auto;
+    }
+    .copyLeft {
+        flex-wrap: wrap;
+    }
+    .copyLeft .logoLeftside {
+        padding-right: 0;
+        margin-right: 0;
+    }
+    .copyLeft .logoLeftside:after {
+        display: none;
+    }
+    .copyLeft .oliveLogo {
+        width: 100%;
+        margin-top: 10px;
+        text-align: center;
+    }
+    .connectWithUsBlock .content img {
+        max-width: 200px;
+    }
+    .contactBlock .contentGroup {
+        display: block;
+    }
+    .contactBlock .contentGroup .content {
+        padding: 8px 10px;
+        margin: 5px auto;
+        max-width: 160px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .contactBlock .contentGroup .content span {
+        font-size: 13px;
+    }
+}

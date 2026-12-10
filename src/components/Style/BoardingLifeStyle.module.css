@@ -1,0 +1,982 @@
+/*Dining Nutrition Page Start*/
+.diningPage {
+    position: relative;
+    width: 100%;
+}
+.weeklyCafeBlock {
+    position: relative;
+    width: 100%;
+}
+.weeklyCoupons {
+    position: relative;
+    width: 100%;
+    padding: 30px 20px;
+}  
+.weeklyCoupons .titleBlock h2 {
+    font-size: 30px;
+}    
+.weeklyCoupons ul {
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding-top: 30px;
+}   
+.weeklyCoupons ul li {
+    position: relative;
+    text-align: center;
+    padding: 0 25px;
+    min-width: 250px;
+}    
+.weeklyCoupons ul li:not(:last-child):after {
+    position: absolute;
+    content: ' ';
+    top: calc(50% - 40px);
+    right: 0;
+    width: 1px;
+    height: 80px;
+    background-color: #15BABA;
+} 
+.weeklyCoupons ul li h3 {
+    font-size: 18px;
+    margin-bottom: 0;
+}  
+.weeklyBanner {
+    position: relative;
+    width: 100%;     
+}
+.healthSafetyPage, .healthSafetyBlock {
+    position: relative;
+    width: 100%;       
+}
+.healthSafetyList {
+    position: relative;
+    width: 100%;      
+}
+.healthSafetyList .itemBlock {
+    position: relative;
+    width: 100%;
+    padding: 70px 30px 40px;
+    margin-top: 50px;
+}
+.healthSafetyList .itemBlock h3 {
+    position: absolute;
+    top: 30px;
+    left: -15px;
+    padding: 10px 20px;
+    font-size: 30px;
+    margin: 0;
+}
+.healthSafetyList .itemBlock .imgBlock {
+    width: 100%;
+    position: relative;
+    padding-right: 15px;
+    padding-bottom: 15px;
+    margin: 50px 0 0;
+}
+.healthSafetyList .itemBlock .imgBlock::before {
+    position: absolute;
+    content: ' ';
+    bottom: 0;
+    right: 0;
+    width: calc(100% - 15px);
+    height: calc(100% - 15px);
+    background-color: #21B9B9;    
+}
+.healthSafetyList .itemBlock figure img {
+    position: relative;
+}
+.healthSafetyList .itemBlock:nth-child(even) .row {
+    flex-direction: row-reverse;
+}
+.healthSafetyList .itemBlock:nth-child(even) .imgBlock {
+    padding-right: 0;
+    padding-left: 15px;   
+}
+.healthSafetyList .itemBlock:nth-child(even) .imgBlock::before {
+    left: 0;
+    right: inherit;   
+}
+.healthSafetyList .itemBlock:nth-child(2) .imgBlock::before {
+    background-color: #BEA70C;    
+}
+.healthSafetyList .itemBlock:nth-child(1), .healthSafetyList .itemBlock:nth-child(4), .keyPillarsEngagement .healthSafetyList .itemBlock:nth-child(3) {
+    background-color: #009999;
+    color: #ffffff;
+}
+.healthSafetyList .itemBlock:nth-child(1) {
+    margin-top: 0px;
+}
+.healthSafetyList .itemBlock:nth-child(2) {
+    background-color: #FEDD00;
+    color: #000000;
+}
+.healthSafetyList .itemBlock:nth-child(3) {
+    background-color: #F4F4F4;
+    color: #000000;
+}
+.healthSafetyList .itemBlock:nth-child(even) h3 {
+    right: -15px;
+    left: inherit;
+}
+.healthSafetyList .itemBlock:nth-child(1) h3, .healthSafetyList .itemBlock:nth-child(4) h3, .keyPillarsEngagement .healthSafetyList .itemBlock:nth-child(3) h3 {
+    background-color: #FEDD00;
+    color: #009999;;  
+}
+.healthSafetyList .itemBlock:nth-child(2) h3 {
+    background-color: #009999;
+    color: #FEDD00;;  
+}
+.healthSafetyList .itemBlock:nth-child(3) h3 {
+    background-color: #009999;
+    color: #ffffff;;  
+}
+.healthSafetyList .itemBlock .contentBlock {
+    width: 100%;
+    position: relative;
+    height: 100%;
+    padding-left: 20px; 
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.healthSafetyList .itemBlock .contentBlock p {
+    width: 100%;
+}
+.healthSafetyList .itemBlock:nth-child(even) .contentBlock {
+    padding-left: 0px; 
+    padding-right: 20px; 
+}
+.healthSafetyList .itemBlock .contentBlock .content {
+    width: 100%;
+    position: relative;
+}
+.healthSafetyList .itemBlock .contentBlock ul {
+    width: 100%;
+    position: relative;
+    padding-left: 20px; 
+}
+.healthSafetyList .itemBlock .contentBlock ul li {
+    width: 100%;
+    position: relative;
+    padding: 10px 0 10px 0px;
+    border-bottom: 1px dashed #137272;
+    list-style: disc;
+}
+.healthSafetyList .itemBlock .contentBlock ul li:last-child {
+    border-bottom: 0;
+}
+.healthSafetyList .itemBlock .contentBlock ul li ul {
+    padding-left: 20px;
+}
+.healthSafetyList .itemBlock .contentBlock ul li ul li {
+    list-style: disc;
+    border: 0;
+    padding: 5px 0;
+}
+.healthSafetyList .itemBlock .contentBlock ul li ol li:before, .healthSafetyList .itemBlock .contentBlock ul li ul li:before {
+    display: none;
+}
+.dormitoriesPage, .dormitoriesBlock {
+    width: 100%;
+    position: relative;
+}
+.dormitoriesWhite {
+    width: 100%;
+    position: relative;
+    padding: 40px;
+}
+.dormitoriesList {
+     width: 100%;
+    position: relative;
+}
+.dormitoriesBlock .row {
+    width: 100%;
+    position: relative;
+    margin-top: 25px;
+}
+.dormitoriesBlock .imgBlock {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    padding-left: 40%
+}
+.dormitoriesBlock .imgBlock img {
+    position: relative;
+    z-index: 1;
+    height: 100%;
+    object-fit: cover;
+    border-right: 8px solid #FEDD00;
+}
+.dormitoriesBlock .row:nth-child(1) .imgBlock::before {
+    display: none
+}
+.dormitoriesBlock .imgBlock::before {
+    position: absolute;
+    content: ' ';
+    left: calc(15% + 20px);
+    bottom: 55%;
+    width: 5px;
+    height: 100%;
+    border-left:1px dashed #009999;
+}
+.dormitoriesBlock .imgBlock::after {
+    position: absolute;
+    content: ' ';
+    left: calc(15% + 20px);
+    top: calc(45% + 20px);
+    width: 25%;
+    height: 5px;
+    border-top:1px dashed #009999;
+}
+.dormitoriesBlock .imgBlock span {
+    position: absolute;
+    top: 45%;
+    left: 15%;
+    background-color: #009999;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    text-align: center;
+    font-family: 'Montserrat-Bold';
+    color: #ffffff;
+    font-size: 20px;
+    z-index: 1;
+}
+.dormitoriesBlock .imgBlock span:before {
+    position: absolute;
+    content: ' ';
+    top: -5px;
+    left: -5px;
+    width: 50px;
+    height: 50px;
+    border: 1px dashed #009999;
+    border-radius: 50%;
+}
+.dormitoriesBlock .row:nth-child(even) .imgBlock img {
+    border-right: 8px solid #009999;
+}
+.dormitoriesBlock .contentBlock {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    background-color: #ffffff;
+}
+.dormitoriesBlock .contentBlock p  {
+    margin: 0;
+    text-align: justify;
+}
+.dormitoriesBlock .warning {
+    text-align: center;
+    color: #FF0000;
+    font-family: 'Montserrat-SemiBold';
+    font-size: 16px;
+    margin: 30px 0 0;
+}
+.dormitoriesBlock.uspBlock .contentBlock h3 {
+    font-size: 20px;
+}
+.dormitoriesBlock.uspBlock .contentBlock p {
+    font-size: 14px;
+}
+.dormitoriesBlock.uspBlock .row .imgBlock {
+    padding-left: 25%;
+}
+.dormitoriesBlock.uspBlock .row .imgBlock:after {
+    left: calc(5% + 20px);
+}
+.dormitoriesBlock.uspBlock .row .imgBlock span {
+    left: 5%;
+}
+.dormitoriesBlock.uspBlock .row .imgBlock:before {
+    left: calc(5% + 20px);
+}
+.dormitoriesBlock.uspBlock .row .imgBlock .img {
+    position: relative;
+    width: 100%;  
+    height: 100%;   
+    background-color: #FEDD00;
+    padding: 60px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1;
+}
+.dormitoriesBlock.uspBlock .row:nth-child(even) .imgBlock  .img {
+    background-color: #009999;
+}
+.dormitoriesBlock.uspBlock .row .imgBlock .img img {
+    width: auto;
+    height: auto;
+}
+/*Dining Nutrition Page Close*/
+
+/*Daily Schedule Page Start*/
+.dailySchedulePage {
+    position: relative;
+    width: 100%;   
+}
+.pastoralCareBlock .imgBlock {
+    position: relative;
+    width: 100%;
+    padding: 0 15px 15px 0;     
+}
+.pastoralCareBlock .imgBlock:before {
+    position: absolute;
+    content: ' ';
+    bottom: 0;
+    right: 0;
+    width: calc(100% - 15px);
+    height: calc(100% - 15px);
+    background-color: #057C7C;
+}
+.pastoralCareBlock .imgBlock img {
+    position: relative;
+}
+.pastoralCareBlock .contentBlock {
+    padding-left: 20px;    
+}
+.keyFeatures {
+    width: 100%;
+    position: relative;
+    padding: 50px;
+    margin-top: 50px;
+}
+.keyFeatures h3 {
+    max-width: 650px;
+    margin: 0 auto 20px;
+}
+.keyFeatures .itemBlock {
+    width: 100%;
+    position: relative;
+    height: calc(100% - 24px);
+    margin: 12px 0;
+    text-align: center;
+    border: 1px solid #DFDFDF;
+    padding: 20px;
+}
+.keyFeatures .itemBlock h4 {
+    font-size: 24x;
+    margin: 15px auto 0;
+}
+.keyFeatures .itemBlock p {
+    margin: 10px 0 0;
+}
+/*Daily Schedule Page Close*/
+
+/*Life at BBPS Solan Page Start*/
+.lifeBBPSpage {
+    width: 100%;
+    position: relative;
+}
+.prefectCouncilBlock {
+    width: 100%;
+    position: relative;
+}
+.prefectCouncilBlock .contentBlock {
+    width: 100%;
+    position: relative;
+    padding-left: 20px;
+}
+.houseHead {
+    width: 100%;
+    position: relative;
+    padding: 50px 30px;
+    border-radius: 20px;
+    background-color: #038787;
+    margin: 30px auto 50px;
+    max-width: 1050px;
+}
+.houseHead:before {
+    background-image: url('/src/assets/images/chairmanLogoBg.png');
+    background-position: 50%;
+    background-repeat: no-repeat;
+    background-size: 338px;
+    position: absolute;
+    content: "";
+    height: 247px;
+    right: 0;
+    top: 50px;
+    left: 0;
+    width: 338px;
+    margin: auto;
+}
+.houseHead .itemBlock {
+    width: 100%;
+    position: relative;
+}
+.houseHead .itemBlock figure {
+    margin-bottom: 0;
+}
+.houseHead .itemBlock figure img {
+    max-height: 254px;
+}
+.houseHead .itemBlock .content {
+    width: 100%;
+    position: relative;
+    background-color: #FEDD00;
+    border-radius: 10px;
+    padding: 15px 0;
+    margin-top: -50px;
+}
+.houseHead .itemBlock .content h3, .houseHead .itemBlock .content h4 {
+    font-size: 22px;
+    margin: 0;
+}
+.houseHead .itemBlock .content h3 {
+    border-bottom: 1px solid #000000;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+}
+.houseHead .itemBlock .content p {
+    font-family: 'Montserrat-SemiBold';
+    margin: 0;
+}
+.housePerfect {
+    width: 100%;
+    position: relative;
+    padding: 80px 30px 50px;
+    border-radius: 20px;
+    margin: 30px auto 50px;
+    overflow: hidden;
+}
+.housePerfect:nth-child(1) {
+    background-color: #FEDD00;
+}
+.housePerfect:nth-child(2) {
+    background: radial-gradient(50% 50% at 50% 50%, #FFFFFF 0%, #F4F4F4 100%);
+}
+.housePerfect:nth-child(3) {
+    background-color: #038787;
+    margin-bottom: 0;
+    padding: 50px 30px;
+}
+.housePerfect .houseTtile {
+    text-align: center;
+    font-family: 'Montserrat-Bold';
+}
+.housePerfect .houseTtile span {
+    position: relative;
+    z-index: 1;
+    padding: 0 10px;
+}
+.housePerfect:nth-child(1) .houseTtile span {
+    background-color: #FEDD00;
+}
+.housePerfect:nth-child(2) .houseTtile span {
+    background: radial-gradient(50% 50% at 50% 50%, #FFFFFF 0%, #F4F4F4 100%);
+}
+.housePerfect:nth-child(3) .houseTtile span {
+    background-color: #038787;
+    color: #ffffff;
+    margin-bottom: 0;
+}
+.housePerfect .houseTtile span:before {
+    position: absolute;
+    content: ' ';
+    width: calc(100% + 100px);
+    height: 1.5px;
+    top: 50%;
+    left: -50px;
+    background-color: #000000;
+    z-index: -1;
+}
+.housePerfect:nth-child(3) .houseTtile span:before {
+    background-color: #ffffff;
+}
+.housePerfect .row {
+    position: relative;
+    padding-top: 100px;
+}
+.housePerfect .row:before {
+    background-image: url('/src/assets/images/housePerfectLogoBg.png');
+    background-position: 50%;
+    background-repeat: no-repeat;
+    background-size: 338px;
+    position: absolute;
+    content: "";
+    height: 247px;
+    right: 0;
+    top: 50px;
+    left: 0;
+    width: 338px;
+    margin: auto;
+}
+.housePerfect .itemBlock {
+    width: 100%;
+    position: relative;
+}
+.housePerfect .itemBlock figure {
+    margin-bottom: 0;
+}
+.housePerfect .itemBlock figure img {
+    max-height: 254px;
+}
+.housePerfect .itemBlock .content {
+    width: 100%;
+    position: relative;
+    background-color: #DA1E25;
+    border-radius: 0px;
+    padding: 15px 0;
+    margin-top: -50px;
+    color: #ffffff;
+}
+.housePerfect .row .col:nth-child(1) .itemBlock .content {
+    background-color: #DA1E25;
+}
+.housePerfect .row .col:nth-child(1) .itemBlock .content h3 {
+    border-color: #C72329;
+}
+.housePerfect .row .col:nth-child(2) .itemBlock .content {
+    background-color: #098D42;
+}
+.housePerfect .row .col:nth-child(2) .itemBlock .content h3 {
+    border-color: #107D3F;
+}
+.housePerfect .row .col:nth-child(3) .itemBlock .content {
+    background-color: #253A7B;
+}
+.housePerfect .row .col:nth-child(3) .itemBlock .content h3 {
+    border-color: #192C67;
+}
+.housePerfect .row .col:nth-child(4) .itemBlock .content {
+    background-color: #c08c00;
+}
+.housePerfect .row .col:nth-child(4) .itemBlock .content h3 {
+    border-color: #C39620;
+}
+.housePerfect:nth-child(3) .row .col .itemBlock .content {
+    background-color: #FEDD00;
+    color: #000000;
+}
+.housePerfect:nth-child(3) .row .col .itemBlock .content h3 {
+    border-color: #000000;
+}
+.housePerfect .itemBlock .content h3, .housePerfect .itemBlock .content h4 {
+    font-size: 22px;
+    margin: 0;
+}
+.housePerfect .itemBlock .content h3 {
+    border-bottom: 1px solid #000000;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+}
+.housePerfect .itemBlock .content p {
+    font-family: 'Montserrat-SemiBold';
+    margin: 0;
+}
+.housePerfect .itemBlock .content.contentHover {
+    padding: 10px 10px 15px;
+    opacity: 0;
+    visibility: hidden;
+    text-decoration: none !important;
+    transition: all linear 0.3s;
+    -webkit-transition: all linear 0.3s;
+    -moz-transition: all linear 0.3s;
+    position: absolute;
+    transition: 0.3s;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: auto;
+    transform: translateY(100%);
+    z-index: 2;
+}
+.housePerfect .itemBlock:hover .content.contentHover {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+.housePerfect .itemBlock .content.contentHover img {
+    margin-top: -50px;
+}
+.housePerfect .itemBlock .content.contentHover h3 {
+    border: 0;
+    padding: 0;
+    margin: 10px 0;
+}
+.housePerfect .itemBlock .content.contentHover h4 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+.housePerfect .itemBlock .content.contentHover p {
+    font-family: 'Montserrat-Medium';
+}
+.houseListBlock {
+    width: 100%;
+    position: relative;
+}
+.houseListBlock .row .col:nth-child(1) .content {
+    background-color: #DA1E25;
+    border-radius: 0 50px 0 50px;
+}
+.houseListBlock .row .col:nth-child(2) .content {
+    background-color: #098D42;
+    border-radius: 50px 0 0 50px;
+}
+.houseListBlock .row .col:nth-child(3) .content {
+    background-color: #253A7B;
+    border-radius: 0 50px 0 50px;
+}
+.houseListBlock .row .col:nth-child(4) .content {
+    background-color: #F8B608;
+    border-radius: 50px 0 0 50px;
+}
+.houseListBlock .content {
+    width: 100%;
+    height: calc(100% - 24px);
+    margin: 12px 0;
+    position: relative;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+}
+.houseListBlock .content h3 {
+    font-size: 35px;
+    margin: 10px 0;
+}
+.houseListBlock .content h4 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+.houseListBlock .content p {
+    font-family: 'Montserrat-Medium';
+    margin-bottom: 0;
+}
+.sportsIOblock {
+    width: 100%;
+    position: relative;
+}
+.sportsIOblock .sportsItem {
+    width: 100%;
+    position: relative;
+    height: calc(100% - 24px);
+    margin: 12px 0;
+}
+.sportsIOblock .sportsItem figure {
+    width: 100%;
+    position: relative;
+    margin-bottom: 0 !important;
+}
+.sportsIOblock .sportsItem h3 {
+    width: 100%;
+    position: relative;
+    margin: 5px 0 0;
+    font-size: 18px;
+}
+/*Life at BBPS Solan Page Close*/
+.sportsNewPage {
+    width: 100%;
+    position: relative;
+}
+.counterBlock {
+    width: 100%;
+    position: relative;
+    padding: 30px 0;
+    background-color: #08999A;
+    color: #ffffff;
+}
+.counterBlock .item {
+    width: 100%;
+    position: relative;
+    text-align: center;
+    margin: 12px 0;
+    height: calc(100% - 24px);
+}
+.counterBlock .item h3 {
+    font-size: 28px;
+}
+.counterBlock .item p {
+    margin-bottom: 0;
+}
+.sportsInfrastructure {
+    width: 100%;
+    position: relative;
+    background-color: #F5F5F5;
+}
+.sportsInfrastructure .imgBlock {
+    width: 100%;
+    position: relative;
+    margin: 12px 0;
+    height: calc(100% - 24px);
+    border-radius: 15px;
+    overflow: hidden;
+}
+.sportsInfrastructure .imgBlock:before {
+    position: absolute;
+    content: "";
+    height: 100%;
+    left: 0;
+    background: linear-gradient(0deg, rgba(5, 5, 5, 0.8) 0%, rgba(107, 103, 103, 0) 90.87%);
+    top: 0;
+    width: 100%;
+}
+.sportsInfrastructure .imgBlock img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.sportsInfrastructure .imgBlock figcaption {
+    font-size: 22px;
+    width: 100%;
+    margin: 0;
+    color: #ffffff;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    padding: 20px;
+    text-align: left;
+    font-family: 'Montserrat-Bold';
+}
+.sportsInfrastructure .imgBlock.badmintonBlock {
+    background-color: #ffffff;
+} 
+.sportsInfrastructure .imgBlock.badmintonBlock::before {
+    display: none;
+} 
+.sportsInfrastructure .imgBlock.badmintonBlock img {
+    height: auto;
+} 
+.sportsInfrastructure .imgBlock.badmintonBlock .contentBlock {
+    width: 100%;
+    padding: 15px;
+    color: #000000;
+} 
+.sportsInfrastructure .imgBlock.badmintonBlock .contentBlock h3 {
+    font-size: 22px;
+} 
+.sportsInfrastructure .imgBlock.badmintonBlock .contentBlock .highlight {
+    width: 100%;
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+.sportsInfrastructure .imgBlock.badmintonBlock .contentBlock .highlight li {
+    background-color: #CCEBEB;
+    border-radius: 15px;
+    line-height: normal;
+    padding: 8px 20px;
+}
+@media (max-width: 1399px) { 
+    .counterBlock .item h3 {
+        font-size: 22px;
+    }
+    .housePerfect .itemBlock figure img {
+        max-height: 210px;
+    }  
+    .houseHead .itemBlock .content h3, .houseHead .itemBlock .content h4, .housePerfect .itemBlock .content h3, .housePerfect .itemBlock .content h4 {
+        font-size: 20px;
+    }
+    .housePerfect .itemBlock .content.contentHover h3 {
+       font-size: 20px;
+       margin-bottom: 5px;
+    }
+    .housePerfect .itemBlock .content.contentHover h4 {
+       font-size: 18px; 
+       margin-bottom: 5px;
+    }
+    .housePerfect .itemBlock .content.contentHover p {
+       font-size: 13px;
+       line-height: 20px;
+    }
+    .houseListBlock .content h3 {
+        font-size: 30px;
+    }
+    .houseListBlock .content h4 {
+        font-size: 22px;
+    }
+    .healthSafetyList .itemBlock h3 {
+        font-size: 26px;
+    }
+}
+
+@media (max-width: 1199px) {
+    .keyFeatures .itemBlock h4 {
+        font-size: 22px;
+    } 
+    .houseHead .itemBlock, .housePerfect .itemBlock {
+        margin: 12px 0;
+    }
+    .houseHead .itemBlock figure img {
+        max-height: 240px;
+    }  
+    .housePerfect .itemBlock figure img {
+        max-height: 190px;
+    }  
+    .houseHead .itemBlock .content h3, .houseHead .itemBlock .content h4, .housePerfect .itemBlock .content h3, .housePerfect .itemBlock .content h4 {
+        font-size: 18px;
+    }
+    .housePerfect {
+       padding: 30px 20px;
+    }
+    .housePerfect .itemBlock .content.contentHover img {
+        margin-top: 0px;
+    }
+    .housePerfect .row {
+        padding-top: 50px;
+    } 
+    .houseListBlock .content h3 {
+        font-size: 26px;
+    }
+    .houseListBlock .content h4 {
+        font-size: 20px;
+    }
+    .healthSafetyList .itemBlock h3 {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 991px) {  
+    .weeklyCoupons .titleBlock h2 {
+        font-size: 24px;
+    }
+    .sportsInfrastructure .imgBlock figcaption, .sportsInfrastructure .imgBlock.badmintonBlock .contentBlock h3 {
+        font-size: 20px;
+    }
+    .weeklyCoupons ul {
+        flex-wrap: wrap;
+        padding-top: 0;
+    }
+    .weeklyCoupons ul li {
+        padding: 15px 10px;
+        min-width: auto;
+        width: 50%;
+    }
+    .weeklyCoupons ul li:not(:last-child):after {
+        display: none;
+    } 
+    .weeklyCoupons ul li h3 {
+        font-size: 16px;
+    } 
+    .pastoralCareBlock .contentBlock, .prefectCouncilBlock .contentBlock  {
+        padding-left: 0px;    
+    }   
+    .keyFeatures h3 {
+        margin: 0 auto 10px;
+    }
+    .keyFeatures .itemBlock h4 {
+        font-size: 20px;
+    }  
+    .housePerfect .row {
+        padding-top: 40px;
+    } 
+    .housePerfect, .houseHead {
+        padding: 30px 15px;
+    } 
+    .houseListBlock .content h3 {
+        font-size: 22px;
+    }
+    .houseListBlock .content h4 {
+        font-size: 18px;
+    } 
+    .healthSafetyList .itemBlock {
+        padding: 60px 15px 15px;
+        margin-top: 25px;
+    }
+    .healthSafetyList .itemBlock h3 {
+        font-size: 20px;
+        top: 15px;
+    }
+    .healthSafetyList .itemBlock .imgBlock {
+        margin: 10px 0 0;
+    }
+    .healthSafetyList .itemBlock:nth-child(even) h3 {
+        right: inherit;
+        left: -15px;
+    }
+    .healthSafetyList .itemBlock .contentBlock {
+        padding: 20px 0;
+    }
+    .healthSafetyList .itemBlock .contentBlock ul {
+        padding-left: 22px;
+    }
+    .healthSafetyList .itemBlock .contentBlock ul li::before {
+        left: -22px;
+    }
+    .dormitoriesBlock .imgBlock, .dormitoriesBlock.uspBlock .row .imgBlock {
+        padding: 0;
+        text-align: center;
+        background-color: #ffffff;
+    }
+    .dormitoriesBlock.uspBlock .row .imgBlock .img {
+        padding: 20px;
+        height: auto;
+        margin: 6px auto 0;
+        max-width: 400px;
+    }
+    .dormitoriesBlock.uspBlock .row .imgBlock .img img {
+        max-height: 90px;
+    }
+    .dormitoriesBlock .imgBlock img {
+        border-bottom: 8px solid #FEDD00;
+        border-right: 0;
+        margin-top: 10px;
+        height: auto;
+        width: auto !important;
+    }
+    .dormitoriesBlock .row:nth-child(even) .imgBlock img {
+        border-bottom: 8px solid #009999;
+        border-right: 0;
+    }
+    .dormitoriesBlock .imgBlock::before, .dormitoriesBlock .imgBlock::after {
+        display: none;
+    }
+    .dormitoriesBlock .contentBlock{
+        padding: 15px 0px;
+        text-align: center
+    }
+    .dormitoriesBlock .imgBlock span, .dormitoriesBlock.uspBlock .row .imgBlock span {
+        position: relative;
+        display: block;
+        margin: auto;
+        top: inherit;
+        left: inherit;
+    }
+}
+
+@media (max-width: 767px) {
+    .weeklyCoupons ul li h3 {
+        font-size: 15px;
+    } 
+    .weeklyCoupons {
+        padding: 20px 0px 10px;
+    }   
+    .keyFeatures {
+        padding: 30px 15px 5px;
+        margin-top: 30px;
+    }
+    .keyFeatures .itemBlock {
+        padding: 15px;
+    }
+    .keyFeatures .itemBlock h4 {
+        font-size: 18px;
+    } 
+    .houseHead:before, .housePerfect .row:before {
+        height: 150px;
+        background-size: 200px;
+        width: 200px;     
+    }
+    .healthSafetyList .itemBlock h3 {
+        font-size: 18px;
+        padding: 6px 10px;
+        left: -10px;
+    }
+    .dormitoriesWhite {
+        padding: 20px 15px;    
+    }
+}
+
+@media (max-width: 575px) {
+    .housePerfect .itemBlock .content.contentHover img {
+       max-height: 50px;
+    }
+    .housePerfect .itemBlock .content.contentHover p {
+       font-size: 12px;
+       line-height: 18px;
+    }
+}

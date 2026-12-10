@@ -1,0 +1,1611 @@
+/*School History Legacy Start*/
+.aboutChildBlock {
+    position: relative;
+    width: 100%;
+}
+.aboutChildBlock .cseLogo {
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+.aboutChildBlock .cseLogo li {
+    position: relative;
+    padding: 0 20px;
+}
+.aboutChildBlock .cseLogo li:first-child  {
+   border-right: 1px solid #000;
+}
+.visionMissionBlock {
+    position: relative;
+    width: 100%;
+    background-image: url('/src/assets/images/visionMissionBg.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.visionMissionBlock:before {
+    position: absolute;
+    content: '';
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color:rgb(255 255 255 / 78%);
+}
+.visionMissionList {
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding-bottom: 30px;
+}
+.visionMissionList li {
+    position: relative;
+    padding: 10px 20px;
+    font-size: 20px;
+  font-family: 'Montserrat-Medium';
+    min-width: 150px;
+    text-align: center;
+}
+.visionMissionList li:first-child {
+    color: #000000;
+    background-color: #FFDD00;
+}
+.visionMissionList li:nth-child(2) {
+    color: #ffffff;
+    background-color: #009999;
+}
+.visionMissionList li:last-child {
+    color: #ffffff;
+    background-color: #000000;
+}
+.visionMissionGrid {
+    position: relative;
+    width: 100%;
+    z-index: 1;
+    max-width: 1100px;
+    margin: auto;
+}
+.visionMissionGrid .row {
+    margin-top: 15px;
+    padding: 20px;
+}
+.visionMissionGrid .imgBlock {
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+.visionMissionGrid .imgBlock img {
+    height: auto;
+    border-radius: 80px 0 80px 0;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+.visionMissionGrid .contentBlock {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+}
+.visionMissionGrid .row {
+    background-color: #FFDD00;
+}
+.visionMissionGrid .row:nth-child(even) {
+    background-color: #009999;
+}
+.visionMissionGrid .contentBlock .content {
+    width: 100%;
+    position: relative;
+    color: #000000;
+}
+.visionMissionGrid .row:nth-child(even) .contentBlock .content {
+    color: #ffffff;
+}
+.visionMissionGrid .contentBlock .content h3 {
+    width: 100%;
+    position: relative;
+    font-size: 35px;
+}
+.visionMissionGrid .contentBlock .content p {
+    width: 100%;
+    position: relative;
+}
+.visionMissionGrid .contentBlock .content ul {
+    width: 100%;
+    padding-left: 20px;
+}
+.visionMissionGrid .contentBlock .content ul li {
+    width: 100%;
+    margin-bottom: 10px;
+    position: relative;
+    font-size: 15px;
+    list-style: disc;
+}
+.ourCoreValues {
+    position: relative;
+    width: 100%;
+    min-height: 400px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.ourCoreValues .rightSide {
+    width: 100%;
+    position: relative;
+    text-align: right;
+    padding: 20px;
+}
+.ourCoreValues .rightSide svg {
+    max-width: 100%;
+    max-height: fit-content;
+}
+.coreValuesBlock, .coreValuesBlock {
+    position: relative;
+    width: 100%;    
+}
+.ourPhilosophyBlock {
+    position: relative;
+    width: 100%;
+}
+.ourPhilosophyBlock {
+    position: relative;
+    width: 100%;
+    text-align: center;
+}
+.philosophyContent {
+    position: relative;
+    width: 100%;
+    padding: 50px 30px;
+    background: rgba(254, 221, 0, 0.89);
+    max-width: 900px;
+    margin: 0 auto 30px;
+}
+.philosophyContent:before {
+    position: absolute;
+    content: '';
+    width: 198px;
+    height: 149px;
+    bottom: -80px;
+    right: -80px;    
+    background-image: url('/src/assets/images/logoPhilosophy.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 198px;
+}
+.mediatoryContent {
+    position: relative;
+    width: 100%;
+    text-align: center;
+}
+.mediatoryContent p {
+    max-width: 550px;
+    margin: auto;
+}
+.accreditationBlock {
+    position: relative;
+    width: 100%;
+    text-align: center;
+}
+.accreditationContent {
+    position: relative;
+    width: 100%;
+    background-color: #ffffff;
+    padding: 30px;
+}
+.accreditationBlock .list {
+    position: relative;
+    width: 100%;
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: end;
+}
+.accreditationBlock .list figure {
+    width: 190px;
+    margin: 20px 15px;
+}
+.accreditationBlock .list figure h4 {
+   font-size: 18px;
+   margin: 10px 0 0;
+}
+.accreditationBlock .titleBlock ul {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.accreditationBlock .titleBlock ul li {
+    padding: 5px 20px;
+}
+.accreditationBlock .titleBlock ul li strong {
+    color: #009999;
+}
+/*School History Legacy Cloase*/
+
+/*Leadership Governance Start*/
+.leadershipGovernancePage {
+    position: relative;
+    width: 100%;
+}
+.leadershipGovernancePage .leadershipSmallBanner p {
+    max-width: 800px;
+    margin: 0 auto;
+}
+.chairmanMessageBlock {
+    position: relative;
+    width: 100%;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+.chairmanMessageBlock .row {
+    margin-top: 15px;
+    background-color: #009999;
+    padding: 50px;
+    border-radius: 10px;
+    color: #ffffff;
+    position: relative;
+}
+.chairmanMessageBlock .row:nth-child(even) {
+    background-color: #F3F3F3;
+    color: #000000;
+    flex-direction: row-reverse;
+}
+.chairmanMessageBlock .chairmanImg {
+    width: 100%;
+    position: relative;
+    padding-right: 15px;
+    padding-bottom: 15px;
+}
+.chairmanMessageBlock .chairmanImg:before {
+    position: absolute;
+    content: ' ';
+    bottom: 0;
+    right: 0;
+    width: calc(100% - 15px);
+    height: calc(100% - 15px);
+    background-color: #057C7C;
+}
+.chairmanMessageBlock .chairmanImg img {
+    position: relative;
+    width: 100%;
+}
+.chairmanMessageBlock .row:nth-child(even) .chairmanImg {
+    padding-left: 15px;
+    padding-right: 0;
+    padding-bottom: 15px;
+}
+.chairmanMessageBlock .row:nth-child(even) .chairmanImg:before {
+    left: 0;
+    right: inherit;
+    background-color: #FEDD00;
+}
+.chairmanMessageBlock .chairmanContent {
+    width: 100%;
+    position: relative;
+    padding: 0 15px;
+}
+/* .chairmanMessageBlock .row:before {
+    background-image: url('/src/assets/images/chairmanLogoBg.png');
+    background-position: 50%;
+    background-repeat: no-repeat;
+    background-size: 338px;
+    position: absolute;
+    content: "";
+    height: 247px;
+    right: 0;
+    bottom: 0;
+    width: 338px;
+}
+.chairmanMessageBlock .row:nth-child(even):before {
+    background-image: url('/src/assets/images/chairmanLogoBgw.png');
+    right: 33.33333333%;
+} */
+.chairmanMessageBlock .chairmanContent h3 {
+    border-bottom: 1px solid #067E7E;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+}
+.chairmanMessageBlock .chairmanContent .chairmanSignature {
+    width: 100%;
+    position: relative;
+}
+.chairmanMessageBlock .chairmanContent .chairmanSignature h4 {
+    font-size: 30px;
+    color: #FEDD00;
+}
+.chairmanMessageBlock .row:nth-child(even) .chairmanContent .chairmanSignature h4 {
+    color: #009999;
+}
+.chairmanMessageBlock .chairmanContent .chairmanSignature span {
+    font-size: 15px;
+    font-family: 'Montserrat-Bold';
+}
+.chairmanMessageBlock .chairmanContent .headmasterNurturing {
+    font-size: 22px;
+    color: #FEDD00;
+    font-family: 'Montserrat-Bold';
+    margin-bottom: 15px;
+}
+.chairmanMessageBlock .chairmanContent .headmasterIntro {
+    position: relative;
+    font-size: 20px;
+    font-family: 'Montserrat-SemiBold';
+    margin-bottom: 5px;
+    padding: 5px 0;
+}
+.chairmanMessageBlock .chairmanContent .headmasterIntro:before, .chairmanMessageBlock .chairmanContent .headmasterIntro:after {
+    background-image: url('/src/assets/images/quoteW.svg');
+    background-position: 50%;
+    background-repeat: no-repeat;
+    background-size: 16px;
+    content: "";
+    height: 11px;
+    position: absolute;
+    width: 16px;
+    opacity: 0.7;
+}
+.chairmanMessageBlock .chairmanContent .headmasterIntro:after {
+    bottom: 10px;
+    margin-left: 5px;
+    transform: rotate(180deg);
+}
+.chairmanMessageBlock .chairmanContent .headmasterIntro:before {
+    left: -20px;
+    top: 0;
+}
+.ourParivaarBlock {
+    position: relative;
+    width: 100%;
+}
+.ourParivaarBlock .titleBlock {
+    margin-bottom: 30px;
+}
+.ourParivaarBlock .titleBlock h3 {
+    color: #009999;
+    font-size: 24px;
+}
+.ourParivaarBlock .ourParivaarOwlContainer {
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+}
+.ourParivaarOwlContainer .ourParivaarElement {
+    width: 100%;
+    position: relative;
+    text-align: center;
+}
+.ourParivaarOwlContainer .ourParivaarElement figure {
+    width: 100%;
+    position: relative;
+    margin-bottom: 0;
+    background-color: #F3F3F3;
+}
+.ourParivaarOwlContainer .ourParivaarElement .ourParivaarContent {
+    width: 100%;
+    position: relative;
+    padding-top: 10px;
+}
+.ourParivaarOwlContainer .ourParivaarElement .ourParivaarContent p {
+    color: #000000;
+    margin-bottom: 0;
+}
+/*Leadership Governance Close*/
+
+/*Campus Facilities Start*/
+.campusFacilitiesBlock {
+    position: relative;
+    width: 100%;
+}
+.campusFacilitiesBlock .campusContent {
+    position: relative;
+    width: 100%;
+    text-align: left;
+}
+.campusFacilitiesBlock .campusContent h3 {
+    margin-bottom: 20px;
+    padding-bottom: 0;
+}
+.campusFacilitiesBlock .imgBlock {
+    position: relative;
+    width: 100%;
+    margin: 0;
+}
+.campusFacilitiesBlock .imgBlock img {
+    width: 100%;
+    margin: 10px 0;
+}
+.stateArtBlock {
+    position: relative;
+    width: 100%;
+}
+.stateArtBlock .titleBlock p {
+    max-width: 1050px;
+    margin: 0 auto 20px;
+}
+.stateArtBlock .titleBlock h3 {
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+.artCardBlock {
+    width: 100%;
+    position: relative;
+}
+.artCardBlock .artCard {
+    width: 100%;
+    height: calc(100% - 20px);
+    position: relative;
+    display: block;
+    margin: 10px 0;
+    overflow: hidden;
+}
+.artCardBlock .artCard img {
+    transition: all .65s cubic-bezier(.05, .2, .1, 1);
+    height: 250px;
+    object-fit: cover;
+}
+.artCardBlock .artCard:hover img {
+    transform: scale(1.1);
+}
+.artCardBlock .artCard .content {
+    position: absolute;
+    width: calc(100% - 20px);
+    left: 0;
+    right: 0;
+    bottom: 10px;
+    margin: auto;
+    background-color: #009999;
+    padding: 15px 10px;
+}
+.artCardBlock .artCard .content h4 {
+    color: #ffffff;
+    font-family: 'Montserrat-Medium';
+    font-size: 15px;
+    margin-bottom: 0;
+    text-align: center;
+}
+/* .artCardBlock .artCard .content:after {
+    position: absolute;
+    content: '';
+    background-image: url('/src/assets/images/arrowLink.svg');
+    background-position: 50%;
+    background-repeat: no-repeat;
+    background-size: 28px;
+    bottom: 10px;
+    right: 10px;
+    width: 28px;
+    height: 28px;
+} */
+.stateArtBlock h5 {
+    font-size: 18px;
+    margin: 30px 0 0;
+    text-align: center;
+}
+.infrastructuralBlock {
+    position: relative;
+    width: 100%;
+}
+.infrastructuralBlock .titleBlock h3 {
+    font-size: 24px;
+}
+.infrastructuralList {
+    position: relative;
+    width: 100%;
+}
+.infrastructuralList .infraContainer {
+    position: relative;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 0px 80px;
+    margin-top: 30px;
+}
+.infrastructuralList .infraContainer::before { 
+    position: absolute;
+    content: '';
+    width: 100%;
+    height: 80%;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+}
+.infrastructuralList .infraContainer .imgBlock {
+    width: 40%;
+    padding: 0 15px 15px;
+    position: relative;
+}
+.infrastructuralList .infraContainer .imgBlock::before { 
+    position: absolute;
+    content: '';
+    width: 100%;
+    height: 60%;
+    bottom: 0;
+    left: 0;
+    background-color: #FEDD00;
+    border-radius: 10px;
+}
+.infrastructuralList .infraContainer .imgBlock img {
+    border-radius: 10px;
+    position: relative;
+}
+.infrastructuralList .infraContainer .content {
+    width: 60%;
+    position: relative;
+    padding-left: 30px;
+}
+.infrastructuralList .infraContainer .content h4 {
+    font-size: 24px;
+}
+.infrastructuralList .infraContainer .content p {
+    margin: 0;
+}
+.generalFacilitiesBlock {
+    width: 100%;
+    position: relative;
+}
+.generalFacilitiesBlock .titleBlock p {
+    max-width: 900px;
+    margin: auto;
+}
+.creativeBlock {
+    width: 100%;
+    position: relative;
+}
+.creativeBlock .titleBlock p {
+    max-width: 700px;
+    margin: auto;
+}
+.creativeBlock .itemBlock {
+    width: 100%;
+    position: relative;
+    background-position: top center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 20px 50px;
+    border-radius: 10px;
+    margin: 12px 0;
+    height: calc(100% - 24px);
+    min-height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+.creativeBlock .itemBlock:before {
+    position: absolute;
+    content: "";
+    height: 100%;
+    left: 0;
+    background: rgb(0 153 153 / 90%);
+    top: 0;
+    width: 100%;
+}
+.creativeBlock .itemBlock .itemContent {
+    width: 100%;
+    position: relative;
+    text-align: center;
+    color: #ffffff;
+}
+.creativeBlock .itemBlock .itemContent img {
+    margin-bottom: 10px;
+}
+.creativeBlock .itemBlock .itemContent h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+.creativeBlock .itemBlock .itemContent p {
+    margin: 0px;
+}
+/*Campus Facilities Close*/
+
+/*Mandatory Disclosure Page Start*/
+.mandatoryDisclosurePage, .mandatoryDisclosureList  {
+    width: 100%;
+    position: relative;    
+}
+/*Mandatory Disclosure Page Close*/
+
+/*Facility Page Start*/
+.facultyPage, .facultyList, .facultyGroup  {
+    width: 100%;
+    position: relative;    
+}
+.facultyGroup .item {
+    width: 100%;
+    position: relative;
+    padding: 20px 0; 
+    border-bottom: 1px dashed #3E3E3E;
+}
+.facultyGroup .item .facultyImg {
+    width: 100%;
+    margin-bottom: 0;
+}
+.facultyGroup .item .facultyImg img {
+    width: 100%;  
+}
+.facultyGroup .item .facultyContent {
+    width: 100%;
+    position: relative;
+}
+.facultyGroup .item .facultyContent h3 {
+    font-size: 22px;
+}
+.facultyGroup .item .facultyContent .designation {
+    color: #009999;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #000000;
+}
+.facultyGroup .item .facultyContent ul {
+    width: 100%;
+    position: relative;   
+}
+.facultyGroup .item .facultyContent ul li {
+    font-size: 14px;
+    margin: 5px 0;
+}
+/*Facility Page Close*/
+
+/*School Glance Page Start*/
+.schoolGlancePage, .schoolGlanceList {
+    width: 100%;
+    position: relative;    
+    background-color: #F5F5F5;
+}
+.schoolGlancewhiteBg {
+    background-color: #fff;
+    padding: 40px;
+}
+.schoolGlanceGroup {
+    width: 100%;
+    position: relative;     
+}
+.schoolGlanceGroup .item {
+    width: 100%;
+    position: relative;
+    background-color: #ffffff;
+    padding: 15px 10px;
+    border-radius: 10px;
+    text-align: left;
+    height: calc(100% - 20px);
+    margin: 10px 0;
+    color: #000000;
+    box-shadow: 0px 4px 15px 5px #0000000D;
+    border: 1px solid #B5B5B5;
+    display: flex;
+    align-items: center;
+    min-height: 140px;
+}
+.schoolGlanceGroup .item .itemBg {
+    width: 70px;
+    height: 70px;
+    margin: 0px;
+    padding: 10px;
+    background: #F0F7F8;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.schoolGlanceGroup .item img {
+    max-height: 40px;
+}
+.schoolGlanceGroup .item .itemContent {
+    width: calc(100% - 100px);
+    border-left: 1px solid #B5B5B5;
+    padding-left: 14px;
+    margin-left: 15px;
+}
+.schoolGlanceGroup .item p {
+    margin: 10px 0 0;
+    font-size: 14px;
+    line-height: 20px;
+}
+.schoolGlanceGroup .item h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    position: relative;
+}
+.schoolGlanceGroup .item h3:after {
+    position: absolute;
+    content: '';
+    bottom: 0px;
+    left: 0;
+    width: 30px;
+    height: 2px;
+    background-color: #009999;
+}
+/*School Glance Page Close*/
+
+/*Message From President Page Start*/
+.visionMissionPage, .accreditationPage, .ourPhilosophyPage, .messagePresidentPage, .messageBlock {
+    width: 100%;
+    position: relative;
+}
+.messageBlock .titleBlock h3 {
+    font-size: 22px;
+    color: #009999;
+}
+.presidentsBlock {
+    width: 100%;
+    position: relative;
+    max-width: 1000px;
+    margin: 20px auto 0;
+}
+.presidentsBlock .imgBlock {
+    width: 100%;
+    position: relative;
+    text-align: center;
+}
+.presidentsBlock .imgBlock img{width: 100%;}
+.presidentsBlock .content {
+    width: 100%;
+    position: relative;
+    background-color: #009999;
+    padding: 30px;
+    color: #FFFFFF;
+    max-width: 90%;
+    margin: -50px auto 0;
+    border-bottom: 10px solid #feea00;
+}
+.presidentsBlock .content p {
+    text-align: justify;
+}
+.presidentsBlock2 {
+    width: 100%;
+    position: relative;
+    margin: 20px auto 0;
+}
+.presidentsBlock2 .imgBlock {
+    width: 100%;
+    position: relative;
+    text-align: center;
+}
+/*Message From President Page Close*/
+
+/*Board Results Page Close*/
+.boardResultsNewPage {
+    width: 100%;
+    position: relative;
+}
+.boardResultsList {
+    width: 100%;
+    position: relative;
+    background-color: #F5F5F5;
+}
+.resultBlock {
+    width: 100%;
+    position: relative;
+    background-color: #ffffff;
+    padding: 30px 15px;
+    border-radius: 10px;
+    height: calc(100% - 30px);
+    margin: 15px 0;
+    border: 1px solid #B5B5B5;
+    text-align: center;
+    transition: .3s;
+}
+.resultBlock .imgBlock {
+    width: 100%;
+    position: relative;
+    text-align: center;
+    padding: 12px;
+    border: 2px solid #FEDD00;
+    border-radius: 10px;
+    display: inline-block;
+    max-width: fit-content;
+    margin-bottom: 15px;
+}
+.resultBlock .imgBlock img {
+    border-radius: 10px;
+}
+.resultBlock .content {
+    width: 100%;
+    position: relative;
+    color: #000000;
+}
+.resultBlock .content h3 {
+    font-size: 22px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+.resultBlock .content p {
+    font-size: 15px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+.resultBlock .content .percentage {
+    background-color: #009999;
+    display: inline-block;
+    padding: 10px 15px;
+    font-family: 'Montserrat-SemiBold';
+    font-size: 16px;
+    color: #ffffff;
+    border-radius: 5px;
+}
+.resultBlock:hover .content .percentage {
+    background-color: #FEDD00;
+    color: #000000;
+}
+.resultBlock:hover {
+    background-color: #009999;
+}
+.resultBlock:hover .content {
+    color: #ffffff;
+}
+.resultsTab {
+    width: 100%;
+    position: relative;
+    background-color: #ffffff;
+}
+.resultsTab .imgBlock {
+    width: 100%;
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #B5B5B5
+}
+.resultsTab .imgBlock .titleBlock {
+    background-color: #009999;
+    padding: 15px;
+    color: #ffffff;
+}
+.resultsTab .imgBlock figure {
+    margin-bottom: 0px;
+}
+.resultsSection {
+  margin-top: 10px;
+}
+.resultsSection .tabsWrapper {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+    padding: 0 20px;
+}
+.resultsSection .yearTabs {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding: 10px 0px;
+  flex: 1;
+  scroll-behavior: smooth;
+  justify-content: center;
+
+  /* Hide scrollbar */
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+}
+.resultsSection .yearTabs::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+  width: 0;
+  height: 0;
+}
+.resultsSection .yearTab {
+    border: 0;
+    border-radius: 6px;
+    background: #e9e9e9;
+    cursor: pointer;
+    padding: 15px 20px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 18px;
+    text-align: center;
+}
+.resultsSection .active {
+  background: #0d9ea0;
+  color: #fff;
+}
+.resultsSection .divider {
+  margin: 10px auto 0px;
+  width: calc(100% - 40px);
+}
+.resultsSection .resultsContent {
+  display: flex;
+}
+.resultsSection .resultColumn {
+  flex: 1;
+  text-align: center;
+  padding: 20px;
+}
+.resultsSection .resultColumn h2 {
+  font-size: 30px;
+  line-height: 36px;
+  color: #000000;
+}
+.resultsSection .resultColumn .resultItem p strong{
+    display: none;
+    font-size: 30px;
+    line-height: 36px;
+    color: #000000;
+    font-family: 'Montserrat-Bold';
+}
+.resultsSection .verticalDivider {
+  width: 1px;
+  background: #ddd;
+}
+.resultsSection .headingLine {
+  width: 60px;
+  height: 3px;
+  background: #009999;
+  display: block;
+  margin: 10px auto 20px;
+}
+.resultsSection .resultItemList {
+ width: 100%;
+ position: relative;
+}
+.resultsSection .resultItemList .resultItem {
+  margin-bottom: 30px;
+}
+.resultsSection .resultItemList .resultItem:last-child {
+  margin-bottom: 0px;
+}
+.resultsSection .resultItem p {
+  margin-bottom: 5px;
+}
+.resultsSection .resultItem a {
+  color: #009999;
+  text-decoration: underline !important;
+}
+.resultsSection .arrowBtn {
+  width: 50px;
+  height: 50px;
+  border: 1px solid #000;
+  border-radius: 50%;
+  background: #fff;
+  cursor: pointer;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  display: none;
+}
+.resultsSection .arrowBtn:hover {
+  background: #0d9ea0;
+  color: #fff;
+  border-color: #0d9ea0;
+}
+/*Board Results Page Close*/
+.ourFacultyRole {
+    position: relative;
+    width: 100%;
+    background-color: #F5F5F5;
+}
+.ourFacultyRole .contentBlock {
+    width: 100%;
+    position: relative;
+    background-color: #ffffff;
+    height: 100%;
+    padding: 20px 30px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+}
+.ourFacultyRole .contentBlock .highlightItem {
+    width: 100%;
+    position: relative;
+    margin-bottom: 10px;
+}
+.ourFacultyRole .contentBlock .highlightItem .item {
+    width: 100%;
+    position: relative;
+    padding: 5px 0 5px 60px;
+    color: #000000;
+}
+.ourFacultyRole .contentBlock .highlightItem .item .icon {
+   width: 50px;
+   height: 50px;
+   background-color: #F0F7F8;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   border-radius: 50%;
+   position: absolute;
+   left: 0;
+   top: 5px;
+}
+.ourFacultyRole .contentBlock .highlightItem .item .icon img {
+    height: 30px;
+}
+.ourFacultyRole .contentBlock .highlightItem .item strong {
+    display: block;
+    font-size: 14px;
+    line-height: normal;
+    margin-bottom: 5px;
+}
+.ourFacultyRole .contentBlock .highlightItem .item p {
+    margin: 0;
+    font-size: 13px;
+    line-height: 20px;
+}
+.ourFacultyRole .imgBlock {
+    text-align: center;
+    margin: 0;
+}
+.ourFacultyRole .imgBlock img {
+    border-radius: 20px;
+}
+.studentCentered {
+    position: relative;
+    width: 100%;
+    background-color: #F5F5F5;
+}
+.studentCentered .quote {
+    width: 100%;
+    position: relative;
+    background-color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+.studentCentered .quote p {
+    margin: 0 auto;
+    max-width: 1000px;
+}
+.holisticDevelopment {
+    position: relative;
+    width: 100%;
+    background-color: #44A3A3;
+}
+.holisticDevelopment .titleBlock {
+    color: #ffffff;
+}
+.holisticDevelopment  .holisticItem {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: space-around;
+    margin-top: 25px
+}
+.holisticDevelopment  .holisticItem .item {
+    text-align: center;
+    font-family: 'Montserrat-SemiBold';
+    position: relative;
+    color: #ffffff;
+}
+.holisticDevelopment  .holisticItem .item figure {
+    width: 70px;
+    height: 70px;
+    border: 1px solid #ffffff;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 68px;
+    margin-bottom: 5px
+}
+.holisticDevelopment  .holisticItem .item figure img {
+    height: 30px
+}
+.holisticDevelopment.distinctionRate  {
+    padding: 30px 0;
+}
+.holisticDevelopment.distinctionRate  .holisticItem {
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: normal;
+}
+.holisticDevelopment.distinctionRate  .holisticItem figure {
+    margin-bottom: 10px;
+}
+.theFoundation {
+    position: relative;
+    width: 100%;
+}
+.journeyExcellence {
+    position: relative;
+    width: 100%;
+    background-color: #F5F5F5;
+}
+.journeyExcellence .journeyRoadNew {
+  width: 100%;
+  position: relative; 
+  margin: 80px 0 0;  
+}
+.journeyList {
+    position: relative;
+    width: 100%;   
+    margin-top: 100px;
+}
+.journeyList .journeyRoad {
+    position: absolute;
+    width: 100%;
+    left: 0;
+    top: 2%;
+    margin: 0;
+}
+.journeyList .journey {
+    position: relative;
+    width: 100%;
+    display: flex;
+    padding: 0 8%;
+}
+.journeyList .journey .item {
+    position: relative;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+}
+.journeyList .journey .item:nth-child(even) {
+    flex-direction: column-reverse;
+    top: -20px;
+}
+.journeyList .journey .item h3 {
+    font-size: 20px;
+    width: 100%;
+    position: relative;
+    text-align: center;
+    margin: 0;
+}
+.journeyList .journey .item h3::after {
+    position: absolute;
+    content: '';
+    background-image: url('/src/assets/images/angleArrow.png');
+    background-position: 50%;
+    background-repeat: no-repeat;
+    background-size: contain;
+    width: 65px;
+    height: 45px;
+    top: -45px;
+    left: calc(50% - 32.5px);
+}
+.journeyList .journey .item h4 {
+    font-size: 20px;
+    width: 100%;
+    text-align: center;
+    margin: 0;
+}
+.journeyList .journey .item p {
+    width: 100%;
+    text-align: center;
+    margin: 0 auto 0;
+    font-size: 14px;
+    line-height: 22px;
+    font-family: 'Montserrat-Regular';
+}
+.journeyList .journey .item figure {
+    width: 100%;
+    text-align: center;
+    margin: 75px 0 30px;
+}
+.journeyList .journey .item:nth-child(even) h4 {
+    order: 1;
+}
+.journeyList .journey .item:nth-child(even) figure {
+    margin: 30px 0 75px;
+}
+.journeyList .journey .item:nth-child(even) h3::after {
+    top: inherit;
+    bottom: -45px;
+    background-image: url('/src/assets/images/angleBottomArrow.png');
+}
+.trustedAccreditedRecognised {
+    width: 100%;
+    position: relative;
+}
+.trustedAccreditedRecognised .item {
+    width: 100%;
+    position: relative;
+    background-color: #009999;
+    padding: 15px;
+    text-align: center;
+    border-radius: 15px;
+    color: #ffffff;
+    height: calc(100% - 20px);
+    margin: 10px 0;
+}
+.trustedAccreditedRecognised .item h3 {
+    margin: 15px 0 5px;
+    font-size: 22px;
+}
+.trustedAccreditedRecognised .item p {
+    margin: 0;
+}
+.ourAffiliations {
+    width: 100%;
+    position: relative;
+    background-color: #F5F5F5;
+}
+.ourAffiliations .item {
+    width: 100%;
+    position: relative;
+    background-color: rgb(255, 255, 255);
+    padding: 15px;
+    text-align: center;
+    border-radius: 15px;
+    color: #000000;
+    height: calc(100% - 20px);
+    margin: 10px 0;
+    border: 1px solid #B5B5B5;
+    transition: .3s;
+}
+.ourAffiliations .item:hover {
+    background-color: #009999;
+    color: #ffffff;
+}
+.ourAffiliations .item figure {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 10px;
+    border: 2px solid #FEDD00;
+    border-radius: 15px;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.ourAffiliations .item h3 {
+    font-size: 22px;
+    min-height: 52px;
+}
+.ourAffiliations .item .label {
+    background-color: #CCEBEB;
+    border-radius: 5px;
+    line-height: normal;
+    padding: 10px 15px;
+    display: inline-block;
+    color: #000000;
+}
+.recognitionTimeline {
+    width: 100%;
+    position: relative;
+    background-color: #ffffff;
+}
+.recognitionTimelineCenter {
+    width: 100%;
+    position: relative;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 15px;
+    border-radius: 15px;
+    overflow: hidden;
+    min-height: 300px;
+}
+.recognitionTimelineCenter:before {
+    position: absolute;
+    content: ' ';
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+}
+/*Responsive start*/
+@media (max-width: 1399px) {
+    .chairmanMessageBlock .row {
+        padding: 40px;
+    }
+    .chairmanMessageBlock .chairmanContent h3 {
+        margin-top: 10px;
+        padding-bottom: 10px;
+    }
+    .chairmanMessageBlock .chairmanContent .chairmanSignature h4 {
+        font-size: 26px;
+    }
+    .chairmanMessageBlock .chairmanContent .headmasterNurturing {
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+    .chairmanMessageBlock .chairmanContent .headmasterIntro {
+        font-size: 16px;
+    }
+    .infrastructuralList .infraContainer {    
+        padding: 0px 50px;
+    }
+    .philosophyContent:before {
+        width: 140px;
+        height: 110px;
+        bottom: -40px;
+        right: -40px;    
+        background-size: 140px;
+    }
+}
+@media (max-width: 1199px) {
+    .journeyExcellence .journeyRoadNew {
+        margin: 50px 0 0;  
+    }
+    .chairmanMessageBlock .row {
+        padding: 30px;
+    }
+    .philosophyContent {
+        padding: 30px 20px;
+    }
+    .visionMissionList li {
+        font-size: 18px;
+    }
+    .ourParivaarBlock .titleBlock h3 {
+        font-size: 20px;
+    }
+    .infrastructuralList .infraContainer {    
+        padding: 0px 30px;
+    }
+    .creativeBlock .itemBlock {
+        min-height: 300px;
+    }
+    .visionMissionGrid .contentBlock .content h3 {
+        font-size: 30px;
+    }
+    .messageBlock .titleBlock h3 {
+        font-size: 20px;
+    }
+}
+@media (max-width: 991px) {
+    .ourAffiliations .item h3 {
+        font-size: 20px;
+    }
+    .journeyExcellence .journeyRoadNew {
+        margin: 30px 0 0;  
+    }
+    .ourFacultyRole .contentBlock {
+        margin-bottom: 20px;
+        height: auto;
+    }
+    .ourFacultyRole .contentBlock {
+        padding: 20px;
+    }
+    .resultsSection .tabsWrapper {
+        gap: 10px;
+        padding: 0 10px;
+    }
+    .resultsSection .yearTabs {
+        gap: 6px;   
+    }
+    .resultsSection .arrowBtn {
+        width: 35px;
+        height: 35px;
+    }
+    .resultsSection .resultColumn {
+        padding: 20px 10px;
+    }
+    .resultsSection .resultItemList .resultItem {
+        margin-bottom: 15px;
+    }
+    .resultsSection .yearTab {
+        padding: 10px 15px;
+        font-size: 14px;
+        line-height: normal;
+    }
+    .resultsSection .resultsContent {
+        flex-direction: column;
+    }
+    .resultsSection .verticalDivider {
+        display: none;
+    }
+    .resultsSection .arrowBtn {
+        width: 40px;
+        height: 40px;
+    }
+    .resultsSection .resultsContent {
+        flex-direction: column;
+    }
+    .resultsSection .verticalDivider {
+        display: none;
+    }
+    .ourCoreValues .rightSide {
+        text-align: center;
+        padding: 15px;
+    }
+    .visionMissionGrid .imgBlock {
+        text-align: center;
+    }
+    .visionMissionGrid .imgBlock img {
+        width: auto !important;
+        border-radius: 60px 0 60px 0;
+        margin: auto;
+    }
+    .visionMissionGrid .contentBlock {
+        padding: 0;
+    }
+    .facultywhiteBg, .schoolGlancewhiteBg {
+        padding: 20px;
+    }   
+    .chairmanMessageBlock .chairmanImg {
+        max-width: 400px;
+        margin: 0 auto 20px;
+    }
+    .chairmanMessageBlock .row {
+        padding: 20px;
+    }
+    .chairmanMessageBlock .chairmanContent {
+        padding: 0;
+    }
+    .visionMissionGrid .contentBlock .content h3 {
+        font-size: 26px;
+    }
+    .campusFacilitiesBlock .campusContent h3 {
+        margin-bottom: 10px;
+    }
+    .chairmanMessageBlock .chairmanContent .chairmanSignature h4 {
+        font-size: 22px;
+    }
+    .stateArtBlock .titleBlock h3 {
+        font-size: 20px;
+        margin-bottom: 15px;
+    }
+    .infrastructuralList .infraContainer .content h4, .infrastructuralBlock .titleBlock h3, .creativeBlock .itemBlock .itemContent h3 {
+        font-size: 20px;
+    }
+    .stateArtBlock h5 {
+        margin-top: 15px;
+    }
+    .chairmanMessageBlock .chairmanContent .headmasterNurturing {
+        font-size: 18px;
+    }
+    .chairmanMessageBlock .chairmanContent .headmasterIntro {
+        font-size: 15px;
+    }
+    .visionMissionList {
+        padding-bottom: 15px;
+    }
+    .visionMissionList li {
+        font-size: 16px;
+        min-width: 100px;
+    }
+    .chairmanMessageBlock .row:nth-child(even):before {
+        right: 0;
+    }
+   .infrastructuralList .infraContainer {    
+        padding: 10px 15px 15px;
+        display: block;
+        text-align: center;
+        margin-top: 10px;
+    }
+    .infrastructuralList .infraContainer .imgBlock {    
+       display: inline-block;
+       width: 100%;
+       max-width: 400px;
+    }
+    .infrastructuralList .infraContainer .content {    
+       padding: 15px 0 0;
+       width: 100%;
+    }
+    .infrastructuralList .infraContainer::before { 
+        height: 90%;
+        margin: inherit;
+        top: inherit;
+    }
+    .creativeBlock .itemBlock {
+        padding: 15px;
+    }
+    .philosophyContent:before {
+        bottom: 0px;
+        right: 0px;    
+    }
+    .accreditationBlock .titleBlock ul li {
+        padding: 5px 10px;
+    }
+    .facultyGroup .item .facultyImg {
+        text-align: center;
+        background-color: #F5F5F5;
+        padding: 15px;
+    }
+    .facultyGroup .item .facultyContent {
+        background-color: #F5F5F5;
+        padding: 0 15px 15px;
+    }
+    .facultyGroup .item .facultyImg img {
+        width: auto;
+    }
+    .facultyGroup .item .facultyContent h3 {
+        font-size: 20px;
+    }
+    .schoolGlanceGroup .item h3 {
+        font-size: 18px;
+    }
+    .messageBlock .titleBlock h3 {
+        font-size: 18px;
+    }
+    .presidentsBlock .content {
+        padding: 15px;
+        color: #FFFFFF;
+        max-width: 96%;
+        margin: -100px auto 0;
+    }
+}
+@media (max-width: 767px) {
+    .recognitionTimelineCenter {
+        padding: 10px;
+    }
+    .ourAffiliations .item h3 {
+        min-height: auto;
+    }
+    .ourFacultyRole .contentBlock {
+        padding: 15px;
+        border-radius: 15px;
+    }
+    .visionMissionGrid .row {
+        padding: 15px 5px;
+    }
+    .schoolGlancewhiteBg {
+        padding: 15px;
+    }  
+    .chairmanMessageBlock .row {
+        padding: 15px 5px;
+    }
+    .visionMissionGrid .contentBlock .content h3 {
+        font-size: 24px;
+    }
+    .stateArtBlock .titleBlock h3, .infrastructuralList .infraContainer .content h4, .infrastructuralBlock .titleBlock h3, .creativeBlock .itemBlock .itemContent h3 {
+        font-size: 18px;
+    }
+    .chairmanMessageBlock .chairmanContent .chairmanSignature h4 {
+        font-size: 20px;
+    }
+    .chairmanMessageBlock .chairmanContent .headmasterNurturing {
+        font-size: 15px;
+    }
+    .chairmanMessageBlock .chairmanContent .headmasterIntro {
+        font-size: 15px;
+    }
+    .chairmanMessageBlock .chairmanContent .headmasterIntro:after, .chairmanMessageBlock .chairmanContent .headmasterIntro:before { 
+        width: 12px;
+        background-size: 12px;
+        height: 11px;    
+    }
+    .chairmanMessageBlock .chairmanContent .headmasterIntro:before {
+        left: -12px;    
+    }
+    .philosophyContent, .accreditationContent {
+        padding: 20px 15px;
+    }
+    .visionMissionList li {
+        font-size: 15px;
+        min-width: auto;
+    }
+    .ourParivaarOwlContainer .ourParivaarElement .ourParivaarContent {
+        padding: 10px 15px 0;
+    }
+    .creativeBlock .itemBlock {
+        min-height: 250px;
+    }
+    .accreditationBlock .list figure {
+       width: 50%;
+       margin: 0;
+       padding: 20px;
+    }
+    .accreditationBlock .list figure h4 {
+       font-size: 16px;
+    }
+    .accreditationBlock .titleBlock ul li {
+        text-align: center;
+    }
+    .accreditationBlock .titleBlock ul li strong {
+        display: block;
+    }
+    .facultyGroup .item .facultyContent .designation {
+        padding-bottom: 5px;
+        margin-bottom: 5px;
+    }
+    .schoolGlanceGroup .item {
+        padding: 10px;
+    }
+}
+
+@media (max-width: 575px) {
+    .visionMissionGrid .contentBlock .content h3 {
+        font-size: 22px;
+    }
+    .chairmanMessageBlock .chairmanContent .chairmanSignature h4 {
+        font-size: 18px;
+    }
+    .facultyGroup .item .facultyContent h3 {
+        font-size: 18px;
+    }
+    .schoolGlanceGroup .item h3 {
+        font-size: 15px;
+    }
+    .schoolGlanceGroup .item p {
+        font-size: 13px;
+    }
+}

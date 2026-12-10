@@ -1,0 +1,131 @@
+/*Photo Gallery Start*/
+.photoGalleryPage, .photoGalleryList {
+    width: 100%;
+    position: relative;
+}
+.galleryListBlock {
+    width: 100%;
+    position: relative;
+    padding: 40px;
+}
+.galleryListBlock .titleBlock h2 {
+    font-size: 22px;
+}
+.galleryListGrid {
+    width: 100%;
+    position: relative;    
+}
+.galleryListGrid .itemGrid {
+    width: 100%;
+    position: relative;
+    height: calc(100% - 24px);
+    margin: 12px 0;
+    display: block;
+    background-color: #009999;
+    transition: 0.3s ease;
+}
+.galleryListGrid .itemGrid:hover {
+    background-color: #FEDD00;
+}
+.galleryListGrid .itemGrid img {
+    height: 300px;
+    object-fit: cover;
+}
+.galleryListGrid .itemGrid:hover .btnGrid {
+    color: #000000;
+}
+.galleryListGrid .itemGrid .btnGrid {
+    /* position: absolute;
+    bottom: -18px;
+    left: 0;
+    right: 0; */
+    position: relative;
+    margin: auto;
+    width: 100%;
+    padding: 12px 12px;
+    background-color: transparent;
+    color: #FEDD00;
+}
+/* .galleryListGrid .itemGrid .btnGrid span {
+    padding-right: 50px;
+} */
+.galleryListGrid .itemGrid .btnGrid span:after {
+    /* background-image: url('/src/assets/images/yellowArrow1.svg');
+    width: 26px;
+    background-size: 26px;
+    height: 8px;
+    margin-top: -2px;
+    transition: 0.3s ease; */
+    display: none;
+}
+/* .galleryListGrid .itemGrid .btnGrid:hover span:after {
+    filter: brightness(0.1);
+} */
+.galleryListGrid .itemGrid .btnGrid::before, .galleryListGrid .itemGrid .btnGrid::after {
+    display: none;
+}
+/*Photo Gallery Close*/
+
+/*Video Gallery Start*/
+.itemVideoGrid .videoThumb  {
+    width: 100%;
+    position: relative;
+}
+.itemVideoGrid .videoThumb:before {
+    position: absolute;
+    content: ' ';
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #000000;
+    opacity: 0.5;
+}
+.itemVideoGrid .videoPlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    cursor: pointer;
+    height: auto !important;
+}
+/*Video Gallery Close*/
+
+@media (max-width: 1399px) { 
+    .galleryListGrid .itemGrid img {
+        height: 260px;
+    }
+}
+
+@media (max-width: 1199px) {  
+    .galleryListGrid .itemGrid img {
+        height: 220px;
+    }
+
+}
+
+@media (max-width: 991px) { 
+    .galleryListBlock {
+        padding: 20px;
+    }
+    .galleryListGrid .itemGrid img {
+        height: 230px;
+    }
+}
+
+@media (max-width: 767px) { 
+    .galleryListBlock {
+        padding: 15px;
+    }
+    .galleryListGrid .itemGrid img {
+        height: 200px;
+    }
+  
+}
+
+@media (max-width: 575px) { 
+    .galleryListGrid .itemGrid img {
+        height: auto;
+    }
+  
+}

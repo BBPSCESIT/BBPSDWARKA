@@ -1,0 +1,96 @@
+/*Career Page Start*/
+.careerPage {
+    width: 100%;
+    position: relative;
+}
+.jobListBlock {
+    width: 100%;
+    position: relative;
+    padding: 40px;
+}
+.jobListGroup {
+    width: 100%;
+    position: relative;   
+}
+.jobListGroup .info {
+    width: 100%;
+    position: relative;
+    color: #000000;
+    font-family: 'Montserrat-SemiBold';
+    margin: 10px 0;
+}
+.jobListGroup .info img {
+    margin-right: 10px;
+}
+.jobListGroup .info a {
+    color: #009999;
+}
+.accordionjobList {
+    width: 100%;
+    position: relative;
+    margin-top: 40px;
+}
+.jobForm {
+    position: relative;
+    width: 100%;   
+}
+.careerForm {
+    position: relative;
+    width: 100%;
+    padding: 40px;
+}
+.careerFormGroup {
+    width: 100%;
+    margin-top: 20px;
+    background-color: #009999;
+}
+.jobForm .titleBlock {
+    display: flex;
+    justify-content: space-between;
+    align-items: self-start;
+} 
+.jobForm .goBack {
+    padding: 12px 20px 12px 15px;
+}
+.jobForm .goBack::after, .jobForm .goBack::before {
+    display: none;
+}
+.jobForm .goBack::after, .jobForm .goBack::before {
+    display: none;
+}
+.jobForm .goBack span {
+    padding-left: 30px;
+}
+.jobForm .goBack span::after {
+    left: 0;
+    transform: rotate(180deg);
+}
+/*Career Page Close*/
+
+
+@media (max-width: 1399px) { 
+
+}
+
+@media (max-width: 1199px) {  
+
+}
+
+@media (max-width: 991px) { 
+    .jobListBlock, .careerForm {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 767px) { 
+    .jobListBlock, .careerForm {
+        padding: 15px;
+    }
+    .jobForm .titleBlock {
+        display: block;
+    }
+}
+
+@media (max-width: 575px) { 
+  
+}

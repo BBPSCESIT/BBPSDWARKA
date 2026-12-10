@@ -1,0 +1,662 @@
+/*Curriculum Overview Page Start*/
+.curriculumPage {
+    position: relative;
+    width: 100%;
+}
+.curriculumPage .smallBannerBlock .imgBlock h3 {
+    max-width: 700px;
+}
+.ourSchoolBlock {
+    position: relative;
+    width: 100%;
+}
+.ourSchoolBlock .itemBlock {
+    position: relative;
+    width: 100%;
+    height: calc(100% - 24px);
+    margin: 12px 0;
+    background-color: #009999;
+}
+.ourSchoolBlock .itemBlock .contentBlock {
+    position: relative;
+    width: 100%;
+    padding: 15px;
+    text-align: center;
+    color: #ffffff;
+}
+.ourSchoolBlock .itemBlock .contentBlock h3 {
+    font-size: 24px;
+}
+.ourSchoolBlock .itemBlock .contentBlock p {
+    margin-bottom: 0;
+}
+.teachingLearningBlock {
+    position: relative;
+    width: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 550px;
+}
+.teachingLearningBlock .content {
+    top: 50%;
+    transform: translateY(-50%);
+    position: absolute;
+    color: #000000;
+    width: 100%;
+    max-width: 550px;
+    right: 5%;
+    background-color: #FEDD00;
+    padding: 40px 20px;
+}
+.teachingLearningBlock .content h3 {
+    font-size: 24px;
+}
+.teachingLearningBlock .content p {
+    margin-bottom: 0;
+}
+.academicSupportBlock {
+    position: relative;
+    width: 100%;
+}
+.academicSupportBlock .academicList {
+    position: relative;
+    width: 100%;
+}
+.academicList .row {
+    background-color: #ffffff;
+    color: #000000;
+    flex-direction: row-reverse;
+}
+
+/* Alternate layout */
+.academicList .row:nth-child(even) {
+    flex-direction: row;
+}
+
+/* 1, 6, 11, 16... */
+.academicList .row:nth-child(5n+1) {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+/* 2, 7, 12, 17... */
+.academicList .row:nth-child(5n+2) {
+    background-color: #009999;
+    color: #ffffff;
+}
+
+/* 3, 8, 13, 18... */
+.academicList .row:nth-child(5n+3) {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+/* 4, 9, 14, 19... */
+.academicList .row:nth-child(5n+4) {
+    background-color: #FEDD00;
+    color: #000000;
+}
+
+/* 5, 10, 15, 20... */
+.academicList .row:nth-child(5n) {
+    background-color: #009999;
+    color: #ffffff;
+}
+.academicList .imgBlock {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+}
+.academicList .contentBlock {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    padding: 50px;
+    position: relative;
+}
+.academicList .contentBlock .content {
+    width: 100%;
+}
+.academicList .contentBlock .btnLink {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 40px;
+    height: 40px;
+    background-color: #009999;
+}
+.academicList .row:nth-child(even) .contentBlock .btnLink {
+    background-color: #FEDD00;
+    left: inherit;
+    right: 0;
+}
+.academicList .contentBlock .btnLink:before {
+    background-image: url('/src/assets/images/academicArrow.svg');
+    background-position: 50%;
+    background-repeat: no-repeat;
+    background-size: 14px;
+    content: "";
+    height: 14px;
+    position: absolute;
+    width: 14px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    filter: invert(1);
+}
+.academicList .row:nth-child(even) .contentBlock .btnLink:before, .academicList .row:nth-child(5) .contentBlock .btnLink:before {
+    filter: inherit;
+}
+.academicList .row:nth-child(5) .contentBlock .btnLink {
+    background-color: #FEDD00;    
+}
+.academicList .row:nth-child(4) .contentBlock .btnLink {
+    background-color: #ffffff;    
+}
+.academicList .contentBlock ul {
+    width: 100%;
+    position: relative;
+    padding-left: 20px; 
+}
+.academicList .contentBlock ul li {
+    width: 100%;
+    position: relative;
+    padding: 5px 0;
+    list-style: disc;
+}
+.academicList .contentBlock ul li ul {
+    padding-left: 20px;
+}
+.academicList .contentBlock ul li ul li {
+    list-style: disc;
+    border: 0;
+    padding: 5px 0;
+}
+.academicList .contentBlock  ul li ol li:before, .academicList .contentBlock ul li ul li:before {
+    display: none;
+}
+/*Curriculum Overview Page Close*/
+
+/*Our School Page Start*/
+.ourSchoolPage, .schoolBlock, .schoolTabContent {
+    position: relative;
+    width: 100%;
+}
+.schoolTabContent .imgBlock {
+    width: 100%;
+}
+.schoolTabContent .imgBlock img {
+    border-radius: 15px;
+    box-shadow: 0 12px 30px #0000004d
+}
+.schoolTabContent .contentBlock {
+    width: 100%;
+}
+.schoolTabContent .contentBlock h3, .foundationEvalution .contentBlock h3 {
+    font-size: 24px;
+}
+.schoolTabContent .contentBlock ul, .strategicAssessmentFocus .contrentBlock ul {
+    width: 100%;
+    position: relative;
+    padding-left: 20px; 
+}
+.schoolTabContent .contentBlock ul li, .strategicAssessmentFocus .contrentBlock ul li {
+    width: 100%;
+    position: relative;
+    padding: 5px 0;
+    list-style: disc;
+}
+.strategicAssessmentFocus .contrentBlock .globalcertificatecss ul{
+    padding-left:0px!important;
+}
+.strategicAssessmentFocus .contrentBlock .globalcertificatecss li::before {
+    content: none !important;
+    display: none !important;
+    left:0px !important;
+}
+.strategicAssessmentFocus .contrentBlock .globalcertificatecss li img{
+  padding-right: 20px;
+  left: 0px;
+  width: 40px;
+}
+.schoolTabContent .contentBlock ul li ul, .strategicAssessmentFocus .contrentBlock ul li ul {
+    padding-left: 20px;
+}
+.schoolTabContent .contentBlock ul li ul li, .strategicAssessmentFocus .contrentBlock ul li ul li {
+    list-style: disc;
+    border: 0;
+    padding: 5px 0;
+}
+.schoolTabContent .contentBlock  ul li ol li:before, .schoolTabContent .contentBlock ul li ul li:before, .strategicAssessmentFocus .contrentBlock ul li ol li:before, .strategicAssessmentFocus .contrentBlock ul li ul li:before {
+    display: none;
+}
+.actionhaveQuestions a::before, .actionhaveQuestions a::after {
+    display: none;
+}
+.actionhaveQuestions a {
+    width: auto;
+    color: #ffffff;
+    background-color: transparent;
+    border: 1px solid #ffffff;
+}
+.actionhaveQuestions a span:after {
+    filter: invert(1);
+}
+.actionhaveQuestions a:hover span:after {
+    filter: inherit;
+}
+/* New have questiona */
+.haveQuestions .actionhaveQuestions a::before, .actionhaveQuestions a::after {
+    display: none;
+}
+.haveQuestions .actionhaveQuestions a {
+    width: auto;
+    color: #ffffff;
+    background-color: transparent;
+    border: 1px solid #ffffff;
+}
+.haveQuestions .actionhaveQuestions a span:after {
+    filter: invert(1);
+}
+.haveQuestions .actionhaveQuestions a:hover span:after {
+    filter: inherit;
+}
+/*Our School Page Close*/
+
+/*Assessment Policy New Start*/
+.assessmentPolicyNewPage, .foundationEvalution {
+    position: relative;
+    width: 100%;
+}
+.foundationEvalution .strategicAssessmentFocus {
+    background-color: transparent;
+}
+.strategicAssessmentFocus .leftBlock, .strategicAssessmentFocus .rightBlock {
+    position: relative;
+}
+.strategicAssessmentFocus .leftBlock .contrentBlock {
+    background-color: #ffffff;
+    height: calc(100% - 20px);
+    display: flex;
+    align-items: center;
+}
+.strategicAssessmentFocus .leftBlock .contrentBlockinner {
+    width: 100%;
+    position: relative;
+}
+.foundationEvalution .contentBlock {
+    width: 100%;
+    position: relative;
+}
+.foundationEvalution .imgBlock {
+    text-align: center;
+}
+.foundationEvalution .imgBlock img {
+    border-radius: 20px;
+}
+.strategicAssessmentFocus {
+    position: relative;
+    width: 100%;
+    background-color: #F5F5F5;
+}
+.strategicAssessmentFocus .contrentBlock {
+    position: relative;
+    border: 1px solid #B5B5B5;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 10px 0;
+}
+.strategicAssessmentFocus .contrentBlock .highlight {
+    width: 100%;
+    position: relative;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+.strategicAssessmentFocus .contrentBlock .highlight span {
+    padding: 10px 15px;
+    font-size: 14px;
+    line-height: normal;
+    border-radius: 5px;
+}
+.strategicAssessmentFocus .leftBlock .contrentBlock .highlight span {
+    background-color: #CCEBEB;
+    color: #000000;
+}
+.strategicAssessmentFocus .greenBox .contrentBlock .highlight span {
+    background-color: #FEDD00;
+    color: #000000;
+}
+.facilitatorsMentors .greenBoxBg .contrentBlock{
+    min-height: 230px;
+    display: flex;
+    align-items: end;
+}
+.strategicAssessmentFocus .contrentBlock h3 {
+  position: relative;
+  margin: 20px 0 20px;
+  font-size: 22px;
+}
+.strategicAssessmentFocus .contrentBlock p {
+  margin: 0;
+}
+.strategicAssessmentFocus .contrentBlock h3:after {
+    position: absolute;
+    content: "";
+    width: 50px;
+    height: 2px;
+    background-color: #009999;
+    left: 0;
+    bottom: -10px;
+}
+.strategicAssessmentFocus .whiteBox .contrentBlock {
+    background-color: #ffffff;
+    color: #000000;
+    height: calc(100% - 20px);
+}
+.strategicAssessmentFocus .greenBox .contrentBlock, .foundationEvalution .strategicAssessmentFocus .row .col:nth-child(odd) .contrentBlock {
+    background-color: #44A3A3;
+    color: #ffffff;
+    height: calc(100% - 20px);
+}
+.strategicAssessmentFocus .greenBox .contrentBlock h3:after, .foundationEvalution .strategicAssessmentFocus .row .col:nth-child(odd) .contrentBlock h3:after {
+    background-color: #ffffff;
+}
+.strategicAssessmentFocus .yellowBox .contrentBlock, .foundationEvalution .strategicAssessmentFocus .row .col:nth-child(even) .contrentBlock {
+    background-color: #FEDD00;
+    height: calc(100% - 20px);
+}
+.strategicAssessmentFocus .yellowBox .contrentBlock h3:after, .foundationEvalution .strategicAssessmentFocus .row .col:nth-child(even) .contrentBlock h3:after {
+    background-color: #000000;
+}
+.strategicAssessmentFocus .rightBlock .row {
+    height: 100%;
+}
+.highlyQualifiedGlobally .globalItem {
+    width: 100%;
+}
+.highlyQualifiedGlobally .globalItem .item {
+    position: relative;
+    width: 100%;
+    padding: 10px 0 10px 50px;
+}
+.highlyQualifiedGlobally .globalItem .item p {
+    margin-bottom: 0;
+}
+.highlyQualifiedGlobally .globalItem .item img {
+    position: absolute;
+    left: 0;
+    top: 10px;
+}
+.highlyQualifiedGlobally .quote {
+    width: 100%;
+    position: relative;
+    background-color: #E1E3E4;
+    text-align: center;
+    padding: 15px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+.highlyQualifiedGlobally .quote p {
+    margin: 0 auto;
+    max-width: 750px;
+}
+.coScholasticDomains {
+    position: relative;
+    width: 100%;
+}
+.coScholasticDomains .titleBlock ul li {
+    position: relative;
+    width: 100%;
+    padding: 5px 0 5px 50px;
+}
+.coScholasticDomains .titleBlock ul li p {
+    margin-bottom: 0;
+}
+.coScholasticDomains .titleBlock ul li img {
+    position: absolute;
+    left: 0;
+    top: 5px;
+}
+.scholasticOwlContainer {
+    position: relative;
+    width: 100%;
+}
+.scholasticOwlContainer .scholasticElementMain {
+    position: relative;
+    width: 100%;
+    padding: 0 10px;
+}
+.scholasticOwlContainer .scholasticElementMain figure {
+    position: relative;
+    width: 100%;
+    border-radius: 15px;
+    overflow: hidden;
+}
+.scholasticOwlContainer .scholasticElementMain figure:before {
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, rgba(0, 153, 153, 0) 50%, #009999 91.3%);
+    left: 0;
+    top: 0;
+}
+.scholasticOwlContainer .scholasticElementMain figure figcaption {
+    position: absolute;
+    width: 100%;
+    text-align: center;
+    padding: 15px;
+    left: 0;
+    bottom: 0;
+    color: #ffffff;
+    font-family: 'Montserrat-SemiBold';
+    font-size: 18px;
+}
+.haveQuestions {
+    position: relative;
+    width: 100%;
+    background-color: #44A3A3
+}
+.haveQuestions .titleBlock {
+    color: #ffffff;
+    text-align: center;
+}
+.haveQuestions .titleBlock h2 {
+    font-size: 30px;
+}
+.haveQuestions .titleBlock h2 a {
+    color: #ffffff;
+}
+.haveQuestions .titleBlock p {
+    max-width: 700px;
+    margin: 20px auto;
+}
+/*Assessment Policy New Close*/
+
+/*College Career Counseling New Start*/
+.collegeCareerCounselingNewPage {
+    position: relative;
+    width: 100%;
+}
+.ourCounsellingPhilosophy .titleBlock {
+   padding-left: 30px;
+}
+.ourCounsellingPhilosophy .titleBlock p {
+   text-align: justify;
+}
+.ourCounsellingPhilosophy .heightBlock {
+    position: relative;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: space-around;
+    margin-top: 30px;
+}
+.ourCounsellingPhilosophy .heightBlock figure figcaption {
+    width: 100%;
+    text-align: center;
+    padding-top: 10px;
+    font-family: 'Montserrat-SemiBold';
+    font-size: 14px;
+    line-height: normal;
+}
+.careerExplorationInitiatives {
+    position: relative;
+    width: 100%;
+}
+.careerExplorationInitiatives .itemBlock  {
+    width: 100%;
+    position: relative;
+    margin: 10px 0;
+    height: calc(100% - 20px);
+}
+.careerExplorationInitiatives .itemBlock figure {
+    width: 100%;
+    overflow: hidden;
+}
+.careerExplorationInitiatives .itemBlock figure img {
+    border-radius: 15px;
+    width: 100%;
+}
+.careerExplorationInitiatives .itemBlock .contentBlock {
+    width: 100%;
+    position: relative;
+}
+.careerExplorationInitiatives .itemBlock .contentBlock h3 {
+    font-size: 22px;
+}
+.keyAreasFocus .titleBlock p {
+    max-width: 100%;
+}
+.careerExplorationInitiatives.sportsTab .itemBlock  {
+    margin: 13px 0;
+    height: calc(100% - 26px);
+}
+.careerExplorationInitiatives.sportsTab .itemBlock figure {
+    margin-bottom: 10px;
+}
+/*College Career Counseling New Close*/
+
+/*Teaching & Learning Approach New Start*/
+.teachingLearningApproachNewPage {
+    position: relative;
+    width: 100%;
+}
+/*Teaching & Learning Approach New Close*/
+
+@media (max-width: 1399px) {
+    .ourSchoolBlock .itemBlock .contentBlock h3 {
+        font-size: 22px;
+    } 
+    .academicList .contentBlock {
+        padding: 40px 30px 50px;
+    }
+    .careerExplorationInitiatives .itemBlock .contentBlock h3 {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 1199px) {
+    .ourSchoolBlock .itemBlock .contentBlock h3 {
+        font-size: 20px;
+    } 
+    .teachingLearningBlock .content {
+        max-width: 450px;
+    }
+    .academicList .row:nth-child(even) {
+        flex-direction: inherit;
+    }
+    .academicList .row  {
+        margin-top: 20px;
+    }
+    .academicList .contentBlock {
+        padding: 20px 20px 50px;
+    }
+    .academicList .row:nth-child(even) .contentBlock .btnLink {
+        left: 0;
+        right: initial;
+    }
+}
+
+@media (max-width: 991px) { 
+    .careerExplorationInitiatives .itemBlock figure {
+        margin-bottom: 8px;
+    }
+    .ourCounsellingPhilosophy .titleBlock {
+    padding-left: 0px;
+    }
+    .coScholasticDomains .titleBlock {
+        padding-bottom: 20px;
+    }
+    .teachingLearningBlock .content h3 {
+        font-size: 20px;
+    } 
+    .teachingLearningBlock {
+        min-height: 400px;
+    }
+    .teachingLearningBlock .content {
+        max-width: 400px;
+        padding: 20px;
+        background-color: rgb(254 221 0 / 80%);   
+    }
+    .coScholasticDomains .titleBlock ul li {
+        padding: 10px 0 10px 50px;
+    }
+    .coScholasticDomains .titleBlock ul li img {
+        top: 10px;
+    }
+    .strategicAssessmentFocus .contrentBlock .highlight span {
+        padding: 7px 10px;
+        font-size: 13px;
+        border-radius: 5px;
+    }
+    .strategicAssessmentFocus .contrentBlock {
+        padding: 15px;
+    }
+    .strategicAssessmentFocus .contrentBlock h3, .careerExplorationInitiatives .itemBlock .contentBlock h3 {
+       font-size: 18px;
+    }
+    .ourCounsellingPhilosophy .heightBlock figure figcaption {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 767px) {
+    .ourSchoolBlock .itemBlock .contentBlock h3, .teachingLearningBlock .content h3 {
+        font-size: 18px;
+    } 
+    .academicList .contentBlock {
+        padding: 15px 15px 40px;
+    }
+    .academicList .contentBlock .btnLink {
+        width: 30px;
+        height: 30px;
+    }
+    .academicList .contentBlock .btnLink::before {
+        width: 12px;
+        height: 12px;
+        background-size: 12px;
+    }
+}
+
+@media (max-width: 575px) {
+    .teachingLearningBlock {
+        padding: 20px 15px;
+        min-height: auto;
+    }
+    .teachingLearningBlock .content {
+        margin: auto;
+        position: relative;
+        top: inherit;
+        transform: inherit;
+        left: inherit;
+        right: inherit;
+        max-width: 100%;
+    } 
+}

@@ -1,0 +1,559 @@
+/*Co-Curricular Activities  Start*/
+.coCurricularPage, .sportsOverviewPage, .beyondAcademicPage {
+    position: relative;
+    width: 100%;
+}
+/*Co-Curricular Activities  Close*/
+
+.coCurricularBlock {
+    position: relative;
+    width: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 550px;
+}
+.coCurricularBlock .content {
+    top: 50%;
+    transform: translateY(-50%);
+    position: absolute;
+    color: #ffffff;
+    width: 100%;
+    max-width: 550px;
+    right: 5%;
+    background-color: #009999;
+    padding: 40px 20px;
+}
+.coCurricularBlock .content h4 {
+    font-size: 18px;
+    font-family: 'Montserrat-Regular';
+    margin: 20px 0 10px;
+   
+}
+.coCurricularBlock .content p {
+    margin-bottom: 0;
+}
+
+.coCurricularBlock .content ul {
+    width: 100%;
+    position: relative;
+    padding-left: 20px; 
+}
+.coCurricularBlock .content ul li {
+    width: 100%;
+    position: relative;
+    padding: 10px 0 10px 0px;
+    border-bottom: 1px dashed #137272;
+    list-style: disc;
+}
+.coCurricularBlock .content ul:last-child {
+    border-bottom: 0;
+}
+.coCurricularBlock .content ul li ul {
+    padding-left: 20px;
+}
+.coCurricularBlock .content ul li ul li {
+    list-style: disc;
+    border: 0;
+    padding: 5px 0;
+}
+.coCurricularBlock .content ul li ol li:before, .coCurricularBlock .content ul li ul li:before {
+    display: none;
+}
+.sportsOutward .row:nth-child(1) {
+    background-color: #FEDD00;
+    color: #000000;
+}
+.coCurricularNewPage {
+    width: 100%;
+    position: relative;
+}
+.coCurricularNewPage .coCurricularBanner p {
+    color: #ffffff;
+    padding: 5px 15px 5px 30px;
+}
+.globalCitizenry {
+    display: flex;
+    width: 100%;
+    flex-wrap: wrap;
+}
+.globalCitizenry .item {
+    width: 50%;
+    position: relative;
+    padding: 5px 10px 5px 50px;
+}
+.globalCitizenry .item img {
+    position: absolute;
+    left: 0;
+    top: 5px;
+    height: 35px;
+}
+.globalCitizenry .item h3 {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+.globalCitizenry .item p {
+    margin: 0;
+    font-size: 14px;
+}
+.pillarsExploration {
+    width: 100%;
+    position: relative;
+    background-color: #F5F5F5;
+}
+.pillarsExploration .imgBlock {
+    width: 100%;
+    position: relative;
+    margin: 12px 0;
+    height: calc(100% - 24px);
+    border-radius: 15px;
+    overflow: hidden;
+}
+.pillarsExploration .imgBlock:before {
+    position: absolute;
+    content: "";
+    height: 100%;
+    left: 0;
+    background: linear-gradient(180deg, #00000066 50.85%, #000000cf 79.22%);
+    top: 0;
+    width: 100%;
+}
+.pillarsExploration .imgBlock img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.pillarsExploration .imgBlock .contentBlock {
+    width: 100%;
+    color: #ffffff;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    padding: 20px;
+    text-align: left;
+}
+.pillarsExploration .imgBlock .contentBlock h3 {
+    color: #FEDD00;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+.pillarsExploration .imgBlock .contentBlock h4 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+.pillarsExploration .imgBlock .contentBlock p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 22px;
+}
+.activitiesGlance {
+    width: 100%;
+    position: relative;
+}
+.activitiesGlance .titleBlock {
+    margin-bottom: 30px;
+}
+.activitiesGlance .titleBlock p {
+    max-width: 100%;
+}
+.activitiesGlanceOwlContainer {
+    width: 100%;
+    position: relative;
+}
+.activitiesGlanceOwlContainer .activitiesGlanceItem {
+    width: 100%;
+    position: relative;
+    padding: 0 10px;
+}
+.activitiesGlanceOwlContainer .activitiesGlanceItem img {
+    border-radius: 15px;
+    width: 100%;
+}
+.activitiesGlanceOwlContainer .activitiesGlanceItem h3 {
+    font-size: 18px;
+    margin: 10px 0 0;
+}
+
+.achieversImgBlock {
+    width: 100%;
+    position: relative;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    overflow: hidden;
+}
+.achieversImgBlock:before {
+    position: absolute;
+    content: "";
+    height: 100%;
+    left: 0;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0) 50.85%, rgba(0, 0, 0, 0.6) 79.22%);
+    top: 0;
+    width: 100%;
+}
+.achieversImgBlock img {
+    width: 100%;
+}
+.achieversImgBlock .contentBlock {
+    width: 100%;
+    color: #ffffff;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    padding: 20px;
+    text-align: left;
+}
+.achieversImgBlock .contentBlock h3 {
+    color: #ffffff;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+.achieversImgBlock .contentBlock p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 22px;
+}
+.outwardPage, .outwardListBlock  {
+    width: 100%;
+    position: relative;
+}
+.outwardList {
+    width: 100%;
+    position: relative;
+    padding: 50px 0 0;
+}
+.outwardList .row {
+    width: 100%;
+    position: relative;
+    margin-top: 25px;
+}
+.outwardList .imgBlock {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    padding-left: 25%
+}
+.outwardList .imgBlock img {
+    position: relative;
+}
+.outwardList .row:nth-child(1) .imgBlock::before {
+    display: none
+}
+.outwardList .imgBlock::before {
+    position: absolute;
+    content: ' ';
+    left: calc(0% + 20px);
+    bottom: 55%;
+    width: 5px;
+    height: 100%;
+    border-left:1px dashed #009999;
+}
+.outwardList .imgBlock::after {
+    position: absolute;
+    content: ' ';
+    left: calc(5% + 20px);
+    top: calc(45% + 20px);
+    width: 25%;
+    height: 5px;
+    border-top:1px dashed #009999;
+}
+.outwardList .imgBlock span {
+    position: absolute;
+    top: 45%;
+    left: 0%;
+    background-color: #009999;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    text-align: center;
+    font-family: 'Montserrat-Bold';
+    color: #ffffff;
+    font-size: 20px;
+    z-index: 1;
+}
+.outwardList .imgBlock span:before {
+    position: absolute;
+    content: ' ';
+    top: -5px;
+    left: -5px;
+    width: 50px;
+    height: 50px;
+    border: 1px dashed #009999;
+    border-radius: 50%;
+}
+.outwardList .row .imgBlock figure {
+    background-color: #FEDD00;
+    position: relative;
+    width: 100%;
+    height: 250px;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    z-index: 1;
+}
+.outwardList .row:nth-child(even) .imgBlock figure {
+    background-color: #009999;
+}
+.outwardList .contentBlock {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    padding: 10px 30px;
+    display: flex;
+    align-items: center;
+    background-color: #ffffff;
+}
+.outwardList .contentBlock p  {
+    margin: 0;
+    text-align: left;
+    font-size: 14px;
+    line-height: 25px;
+}
+/*Publications Start*/
+.publicationsPage {
+    position: relative;
+    width: 100%;
+}
+.publicationsCenterBlock {
+    width: 100%;
+    position: relative;
+    padding: 30px;
+    margin-top: 20px;
+}
+.publicationsListGrid{
+    width: 100%;
+    position: relative;
+}
+.publicationsListGrid .itemGrid {
+    width: 100%;
+    position: relative;
+    height: calc(100% - 24px);
+    margin: 12px 0;
+    display: block;
+    background-color: #009999;
+}
+.publicationsListGrid .itemGrid figure {
+    width: 100%;
+    position: relative;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #a9a9a9;
+    margin: 0;
+    padding: 15px;
+    background-color: #ffffff;
+}
+.publicationsListGrid .itemGrid figure img {
+    object-fit: contain;
+    height: 100%;
+}
+.publicationsListGrid .itemGrid .btnGrid {
+    background-color: #009999;
+    border: 1px solid #009999;
+    position: relative;
+    margin: auto;
+    width: 100%;
+    padding: 10px;
+    color: #fedd00;
+    text-align: center;
+    font-family: 'Montserrat-SemiBold';
+    font-size: 14px;
+}
+/*Publications Close*/
+
+/*Circular Start*/
+.circularPage, .circularList {
+    position: relative;
+    width: 100%;
+}
+.circularCenterBlock {
+    width: 100%;
+    position: relative;
+    padding: 40px;
+}
+/*Circular Close*/
+.webinarsSection {
+    width: 100%;
+    position: relative;
+}
+.webinarsSection .reportCard {
+    width: 100%;
+    position: relative;
+    box-shadow: 0 12px 30px rgb(0 0 0 / 12%);
+    margin: 12px 0;
+    padding: 20px;
+    border: 1px solid #d8d8d8;
+    border-radius: 10px;
+}
+.webinarsSection .reportCard h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+.webinarsSection .reportCard .metaGrid {
+    width: 100%;
+    position: relative;
+    padding-right: 150px;
+}
+.webinarsSection .reportCard .metaGrid .metaItem {
+    width: 100%;
+    position: relative;
+    padding: 2px 0;
+}
+.webinarsSection .reportCard .metaGrid .metaItem strong {
+    color: #009999;
+}
+.webinarsSection .reportCard .downloadNow {
+    box-shadow: none;
+    outline: none;
+    border-color: #fedd00;
+    background-color: #fedd00 !important;
+    color: #000000 !important;
+    font-family: 'Montserrat-SemiBold';
+    font-size: 14px;
+    padding: 0px 10px;
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 36px;
+    line-height: 34px;
+    border-radius: 6px;
+} 
+.webinarsSection .reportCard .reportBody .downloadNow {
+    display: none;
+    position: static;
+}
+.webinarsSection .reportCard .reportBody {
+    width: 100%;
+    position: relative;
+}
+.webinarsSection .reportCard .reportBody strong {
+    color: #009999;
+    display: block;
+}
+.webinarsSection .reportCard .reportBody p {
+    margin: 0px;
+}
+
+@media (max-width: 1399px) { 
+
+}
+
+@media (max-width: 1199px) {  
+    .coCurricularBlock .content {
+        max-width: 450px;
+    }
+    .outwardList .contentBlock {
+        padding: 10px 20px;
+    }
+    .outwardList .contentBlock p {
+        font-size: 13px;
+        line-height: 22px;
+    }
+}
+
+@media (max-width: 991px) { 
+    .circularCenterBlock {
+        padding: 20px;
+    }
+    .activitiesGlanceOwlContainer .activitiesGlanceItem h3 {
+        font-size: 16px;
+    }
+    .coCurricularBlock .content h3 {
+        font-size: 20px;
+    } 
+    .coCurricularBlock {
+        min-height: 400px;
+    }
+    .coCurricularBlock .content {
+        max-width: 400px;
+        padding: 20px;
+        background-color: rgb(0 153 153 / 80%);   
+    }
+    .pillarsExploration .imgBlock .contentBlock {
+        padding: 15px;
+    }.outwardList .imgBlock  {
+        padding: 60px 0 0;
+        text-align: center; 
+    }
+    .outwardList .imgBlock::after {
+        display: none;
+    }
+    .outwardList .imgBlock::before {
+        left: 50%;
+        height: 70px;
+    }
+    .outwardList .contentBlock{
+        padding: 15px 0px;
+        text-align: center
+    }
+    .outwardList .imgBlock span {
+        position: relative;
+        display: block;
+        margin: auto;
+        top: -60px;
+        left: inherit;
+    }
+    .outwardList .row .imgBlock figure {
+        height: 150px;
+        margin-top: 8px;
+    }
+    .outwardList .row .imgBlock figure img {
+        max-height: 80px;    
+    }
+    .outwardList {
+        padding: 0 0;
+    }
+    .outwardList .row:nth-child(1) .imgBlock::before {
+        display: block;
+    }
+}
+
+@media (max-width: 767px) { 
+    .webinarsSection .reportCard {
+        padding: 10px;
+    }
+    .webinarsSection .reportCard .metaGrid {
+        padding-right: 120px;
+    }
+    .webinarsSection .reportCard .metaGrid .downloadNow {
+        font-size: 13px;
+        height: 34px;
+        line-height: 32px;
+    }
+    .circularCenterBlock {
+        padding: 15px;
+    }
+    .globalCitizenry .item {
+        width: 100%;    
+    }
+}
+
+@media (max-width: 575px) { 
+    .webinarsSection .reportCard .metaGrid {
+        padding-right: 0px;
+    }
+    .webinarsSection .reportCard .metaGrid .downloadNow {
+        display: none;
+    }
+    .webinarsSection .reportCard h3 {
+        font-size: 18px;
+    }
+    .webinarsSection .reportCard .reportBody .downloadNow {
+        display: block;
+        margin-top: 10px;
+    }
+    .coCurricularBlock {
+        padding: 20px 15px;
+    }
+    .coCurricularBlock .content {
+        margin: auto;
+        position: relative;
+        top: inherit;
+        transform: inherit;
+        left: inherit;
+        right: inherit;
+    } 
+}

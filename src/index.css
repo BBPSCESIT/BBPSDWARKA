@@ -1,0 +1,1917 @@
+@font-face {
+  font-family: 'Jost-Thin';
+  font-style: normal;
+  font-weight: normal;
+  src: url('./assets/fonts/Jost-Thin.woff') format('woff');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Jost-Light';
+  font-style: normal;
+  font-weight: normal;
+  src: url('./assets/fonts/Jost-Light.woff') format('woff');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Jost-Regular';
+  font-style: normal;
+  font-weight: normal;
+  src: url('./assets/fonts/Jost-Regular.woff') format('woff');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Jost-Medium';
+  font-style: normal;
+  font-weight: normal;
+  src: url('./assets/fonts/Jost-Medium.woff') format('woff');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Jost-SemiBold';
+  font-style: normal;
+  font-weight: normal;
+  src: url('./assets/fonts/Jost-SemiBold.woff') format('woff');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Jost-Bold';
+  font-style: normal;
+  font-weight: normal;
+  src: url('./assets/fonts/Jost-Bold.woff') format('woff');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Jost-ExtraBold';
+  font-style: normal;
+  font-weight: normal;
+  src: url('./assets/fonts/Jost-Bold.woff') format('woff');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Montserrat-Thin';
+  font-style: normal;
+  font-weight: normal;
+  src: url('./assets/fonts/Montserrat-Thin.woff') format('woff');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Montserrat-Light';
+  font-style: normal;
+  font-weight: normal;
+  src: url('./assets/fonts/Montserrat-Light.woff') format('woff');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Montserrat-Regular';
+  font-style: normal;
+  font-weight: normal;
+  src: url('./assets/fonts/Montserrat-Regular.woff') format('woff');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Montserrat-Medium';
+  font-style: normal;
+  font-weight: normal;
+  src: url('./assets/fonts/Montserrat-Medium.woff') format('woff');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Montserrat-SemiBold';
+  font-style: normal;
+  font-weight: normal;
+  src: url('./assets/fonts/Montserrat-SemiBold.woff') format('woff');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Montserrat-Bold';
+  font-style: normal;
+  font-weight: normal;
+  src: url('./assets/fonts/Montserrat-Bold.woff') format('woff');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Montserrat-ExtraBold';
+  font-style: normal;
+  font-weight: normal;
+  src: url('./assets/fonts/Montserrat-ExtraBold.woff') format('woff');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'OpenSans-Regular';
+  font-style: normal;
+  font-weight: normal;
+  src: url('./assets/fonts/OpenSans-Regular.woff') format('woff');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'OpenSans-SemiBold';
+  font-style: normal;
+  font-weight: normal;
+  src: url('./assets/fonts/OpenSans-SemiBold.woff') format('woff');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'OpenSans-Medium';
+  font-style: normal;
+  font-weight: normal;
+  src: url('./assets/fonts/OpenSans-Medium.woff') format('woff');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'OpenSans-Light';
+  font-style: normal;
+  font-weight: normal;
+  src: url('./assets/fonts/OpenSans-Light.woff') format('woff');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'OpenSans-Bold';
+  font-style: normal;
+  font-weight: normal;
+  src: url('./assets/fonts/OpenSans-Bold.woff') format('woff');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'OpenSans-ExtraBold';
+  font-style: normal;
+  font-weight: normal;
+  src: url('./assets/fonts/OpenSans-ExtraBold.woff') format('woff');
+  font-display: swap;
+}
+body {
+  font-family: 'Montserrat-Medium';
+  font-size: 15px;
+  line-height: 25px;
+  color: #000000;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+}
+p {
+  font-size: 15px;
+  line-height: 25px;
+}
+a {
+  text-decoration: none !important;
+  transition: .3s;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Montserrat-Bold';
+}
+.f40 {
+  font-size: 30px;
+}
+button {
+  outline: none;
+  box-shadow: none;
+}
+.darkGrayBg {
+  background-color: #474747;
+}
+.lightGrayBg {
+  background-color: #F0F3F3;
+}
+.lightGraySecBg {
+  background-color: #F5F5F5;
+}
+.whiteBg {
+  background-color: #FFFFFF;
+}
+.yellowBg {
+  background-color: #FEDD00;
+}
+.yellowBgAbout{
+ 
+ background: linear-gradient(to bottom, #FFF1C3 10%, #FEFCF4 30%, #F3EACF 65%, #FDF8E6 100%);
+  /* background: linear-gradient(to bottom, #FFF1C3, #FDF8E6); */
+}
+.lightGreenBg {
+  background-color: #009999;
+}
+.darkGreenBg {
+  background-color: #005057;
+}
+.textBlack {
+  color: #000000;
+}
+.textWhite {
+  color: #ffffff;
+}
+.textGray {
+  color: #606363;
+}
+.textGreen {
+  color: #009999;
+}
+.deskNone {
+  display: none;
+}
+.homeBannerBlock .carousel-control-prev, .homeBannerBlock .carousel-control-next {
+  display: none;
+}
+.homeBannerBlock .carousel-item.active .bannerContainer .slideContent {
+  transition: all .7s ease-out;
+  opacity: 1 !important;
+  top: 0px !important;
+  visibility: visible !important;  
+}
+.homeBannerBlock .carousel-indicators {
+  justify-content: flex-end;
+  margin: 0 auto 30px;
+  width: 100%;
+  align-items: center;
+  height: 0;
+  padding: 0 30px 0 0;
+}
+.homeBannerBlock .carousel-indicators button {
+  background-color: #feea00;
+  border-radius: 50%;
+  display: block;
+  width: 8px;
+  height: 8px;
+  margin: 2px 3px;
+  opacity: 1;
+}
+.homeBannerBlock .carousel-indicators button.active {
+  background-color: #FFFFFF;
+  width: 12px;
+  height: 12px;
+}
+.enquiry-fixed {
+    position: relative;
+}
+.enquiry-tab {
+  position: fixed;
+  top: 60%;
+  right: 0;
+  transform: translateY(-50%);
+  background: #FEEA00;
+  color: #000000;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  cursor: pointer;
+  border-radius: 5px 0 0 5px;
+  padding: 20px 8px;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 8px rgba(0,0,0,0.2);
+  z-index: 3;
+  font-size: 22px;
+  font-family: 'Jost-SemiBold';
+}
+.enquiry-tab .text{
+  margin: 20px 0 0 0;
+  white-space: nowrap;
+}
+.enquiry-popup {
+  position: fixed;
+  top: 50%;
+  right: -450px;
+  width: 400px;
+  height: auto;
+  background-color: rgb(255 255 255 / 97%);
+  box-shadow: -4px 0 10px rgba(0,0,0,0.2);
+  transition: all 0.4s ease;
+  z-index: 1000;
+  transform: translate(0%, -50%);
+}
+.enquiry-popup.active {
+  right: 0;
+}
+.enquiry-popup .popup-header {
+  text-align: center;
+  position: relative;
+  padding: 0 30px;
+}
+.enquiry-popup .popup-header h2 {
+  margin: 0;
+  font-size: 35px;
+  color: #000;
+  background: #FFD600;
+  font-family: 'Jost-SemiBold';
+  padding: 5px 16px;
+  border-radius: 10px;
+  margin-top: -30px;
+}
+.enquiry-popup .close-btn {
+  position: absolute;
+  font-size: 16px;
+  left: -132px;
+  top: 50%;
+  transform: translateY(192px) rotate(90deg);
+  background: #373628;
+  color: #ffffff;
+  padding: 9px 86px;
+  cursor: pointer;
+  border-radius: 0 0 5px 5px;
+  font-family: 'Jost-SemiBold';
+  text-transform: uppercase;
+}
+.enquiry-popup .close-btn span {    
+  top: 7px;
+  position: absolute;
+  left: 20px;
+  font-size: 30px;
+  transform: rotate(90deg);
+}
+.enquiry-form {
+  display: flex;
+  flex-direction: column;
+  padding: 25px;
+  gap: 15px;
+}
+.enquiry-form input,
+.enquiry-form select {
+  padding: 12px;
+  font-size: 14px;
+  border: 1px solid #dddddd;
+  border-radius: 4px;
+  width: 100%;
+  font-family: 'Jost-Regular';
+}
+.enquiry-form select {
+  background-color: #ffffff;
+}
+.enquiry-form button {
+  background-color: #009688;
+  color: #ffffff;
+  border: none;
+  padding: 14px;
+  font-size: 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: 'Jost-SemiBold';
+  transition: 0.3s ease;
+  border: 0;
+}
+.enquiry-form button:hover {
+    background-color: #005057;
+}
+.enquiry-fixed.active .enquiry-tab {
+  display: none; 
+}
+.enquiry-fixed.active .enquiry-popup {
+  right: 0;  
+}
+.schoolTourModal .modal-header {
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  right: 15px;
+  top: 15px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  background-color: #dddddd;
+  z-index: 1;
+}
+.schoolTourModal .modal-header .btn-close {
+  margin: 0;
+}
+.schoolTourModal .modal-body {
+  padding: 0;
+  background-color: #000000;
+}
+.schoolTourModal .modal-body video {
+  width: 100%;
+  height: 100%;
+}
+.carouselBottom .react-multi-carousel-list {
+  padding-bottom: 70px;
+}
+.carouselBottom  .react-multiple-carousel__arrow {
+  padding-bottom: 70px;
+  top: calc(100% - 50px);
+}
+.react-multi-carousel-list .react-multiple-carousel__arrow, .slick-slider .slick-arrow {
+  width: 50px;
+  height: 50px;
+  background: transparent;
+  border: 1px solid #000000;
+  min-width: inherit;
+  min-height: inherit; 
+  padding: 0;
+  z-index: 1;
+}
+.slick-slider .slick-arrow {
+  font-size: 0;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+.react-multi-carousel-list .react-multiple-carousel__arrow:before, .slick-slider .slick-arrow:before {
+  position: absolute;
+  content: "";
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url('/src/assets/images/carousalArrow.svg')no-repeat center center !important;
+  background-size: 21px !important; 
+}
+.carouselBottom .react-multi-carousel-list .react-multiple-carousel__arrow.react-multiple-carousel__arrow--left {
+  left: calc(50% - 55px);  
+}
+.carouselBottom .react-multi-carousel-list .react-multiple-carousel__arrow.react-multiple-carousel__arrow--right {
+  right: calc(50% - 55px);  
+}
+.react-multi-carousel-list .react-multiple-carousel__arrow.react-multiple-carousel__arrow--right, .slick-slider .slick-arrow.slick-next {
+  transform: rotate(180deg);
+}
+.react-multi-carousel-list .react-multiple-carousel__arrow:hover, .slick-slider .slick-arrow:hover, .activitiesGlanceOwlContainer .react-multi-carousel-list .react-multiple-carousel__arrow--left, .activitiesGlanceOwlContainer .react-multi-carousel-list .react-multiple-carousel__arrow--right {
+  background-color: #009999;
+  border-color: #009999;
+}
+.react-multi-carousel-list .react-multiple-carousel__arrow:hover:before, .slick-slider .slick-arrow:hover:before, .activitiesGlanceOwlContainer .react-multi-carousel-list .react-multiple-carousel__arrow--left:before, .activitiesGlanceOwlContainer .react-multi-carousel-list .react-multiple-carousel__arrow--right:before {
+  filter: invert(1);
+}
+.activitiesGlanceOwlContainer .react-multi-carousel-list .react-multiple-carousel__arrow--left {
+  left: 15px;
+}
+.activitiesGlanceOwlContainer .react-multi-carousel-list .react-multiple-carousel__arrow--right {
+  right: 15px;
+}
+.coScholasticDomains .scholasticOwlContainer .react-multi-carousel-list {
+  position: relative;
+  padding-bottom: 50px;
+} 
+.coScholasticDomains .react-multi-carousel-list .react-multiple-carousel__arrow--right {
+  bottom: 0;
+  left: 60px;
+}
+.coScholasticDomains .react-multi-carousel-list .react-multiple-carousel__arrow--left {
+  bottom: 0;
+  left: 0;
+}
+.slick-prev {
+  left: 0px;
+}
+.slick-next {
+  right: 0px;
+}
+.carouselLeftRight .carouselLeftRightlContainer {
+  padding: 0 60px;
+}
+.carouselLeftRight .slick-slider .slick-arrow.slick-prev {
+  left: -60px;  
+}
+.carouselLeftRight .slick-slider .slick-arrow.slick-next {
+  right: -60px;  
+}
+.activityCentreBlock .slick-slide {
+  padding: 50px 40px 60px;
+}
+.activityCentreBlock .slick-slide.slick-center {
+  transform: scale(1.1);
+}
+.activityCentreOwlContainer {
+  padding: 0 300px;   
+  overflow: visible;  
+  position: relative;
+}
+.activityCentreOwlContainer .react-multi-carousel-list {
+  overflow: visible !important;
+}
+.activityCentreOwlContainer .react-multi-carousel-item {
+  padding: 50px 40px 60px;
+}
+.activityCentreOwlContainer .react-multi-carousel-item--active {
+  transform: scale(1.1);
+}
+.headmasterSpeaksBlock .slick-slider .slick-arrow {
+  background-color: #000000;
+  border-radius: 0;
+  border: 0;
+  opacity: 1;
+  width: 40px;
+  height: 40px;
+  right: calc(5% - 20px);
+  left: inherit;
+  top: 70%
+}
+.headmasterSpeaksBlock .slick-slider .slick-arrow::before {
+  filter: invert(1);
+  opacity: 1;
+}
+.headmasterSpeaksBlock .slick-slider .slick-arrow.slick-prev {
+  top: calc(70% - 20px)
+}
+.innerBanner .container {
+  position: relative;
+}
+.aboutChildBlock .smallBannerBlock {
+  padding-top: 30px;
+}
+.ourParivaarBlock .slick-list {
+  padding-bottom: 50px !important;
+}
+.ourParivaarBlock .slick-slide {
+  padding: 30px 0px;
+}
+.ourParivaarBlock .slick-slide.slick-current {
+  transform: scale(1.3);
+  position: relative;
+  z-index: 2;
+}
+.ourParivaarBlock .ourParivaarOwlContainer .slick-slide .ourParivaarElement .ourParivaarContent {
+  display: none;
+}
+.ourParivaarBlock .ourParivaarOwlContainer .slick-slide.slick-current .ourParivaarElement .ourParivaarContent {
+  display: block;
+}
+.ourParivaarBlock .ourParivaarOwlContainer .slick-slide.slick-current .ourParivaarElement .ourParivaarContent p {
+  font-size: 12px;
+}
+.ourParivaarBlock .ourParivaarOwlContainer .slick-slide .ourParivaarElement figure img {
+  filter: grayscale(0.8);
+  opacity: 0.3;
+}
+.ourParivaarBlock .ourParivaarOwlContainer .slick-slide.slick-current .ourParivaarElement figure img {
+  filter: inherit;
+  opacity: 1;
+}
+.ourParivaarBlock .slick-slider .slick-arrow {
+  top: 35%;
+  transform: translateY(-35%);
+  margin: 0 30px;
+}
+.tabTheme .react-tabs__tab-list {
+  border: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 0 auto 20px;
+  width: 100%;
+}
+.tabTheme .react-tabs__tab-list .react-tabs__tab {
+  border: 1px solid #077C7C;
+  color: #ffffff;
+  font-size: 14px;
+  padding: 15px;
+  position: relative;
+  text-align: center;
+  border-radius: 0;
+  margin: 5px;
+}
+.tabTheme .react-tabs__tab--selected {
+  background: #077C7C;
+  color: #ffffff;
+  border-radius: 0;
+}
+.tabTheme .react-tabs__tab-list .react-tabs__tab:after {
+  display: none;
+}
+.tabeTheme h3 {
+  background-color: #FEDD00;
+  color: #000000;
+  font-size: 20px;
+  text-align: center;
+  padding: 15px;
+  margin: 0;
+  border: 2px solid #009999;
+}
+.tabeTheme h4 {
+  color: #000000;
+  font-size: 16px;
+}
+.tabeTheme table th, 
+.tabeTheme table td {
+  padding: 10px 20px;
+}
+.tabeTheme table th {
+  color: #0A6767;
+  font-family: 'Montserrat-Medium';
+}
+.tabeTheme table th.nowrap {
+  white-space: nowrap;
+}
+.tabeTheme table td {
+  color: #000000;
+  font-family: 'Montserrat-Medium';
+}
+.tabeTheme .table-bordered>:not(caption)>*, .tabeTheme .table-bordered>:not(caption)>*>* {
+  border-color: #009999;
+  border-width: 2px
+}
+.tabeTheme table tr:nth-child(odd) td {
+  background-color: #F8F5E2;
+}
+.tabeTheme table tr td a {
+  /* color: #0A6767; */
+  color: #0066cc;
+}
+.tabeTheme table tr td a:hover {
+  text-decoration: underline !important;
+}
+.mandatory-group .tabeTheme {
+  margin: 15px 0;
+}
+.mandatory-group .tabeTheme table tr th:nth-child(1), .mandatory-group .tabeTheme table tr td:nth-child(1), .circularList .tabeTheme table tr td:nth-child(1) {
+  text-align: center;
+  width: 60px;
+  min-width: 60px;
+}
+.circularList .tabeTheme table tr td:last-child {
+  text-align: center;
+  width: 120px;
+  min-width: 120px;
+}
+.circularList .tabeTheme {
+  margin-top: 15px;
+}
+.mandatory-group .tabeTheme table tr th.year, .mandatory-group .tabeTheme table tr td.year {
+  width: 120px;
+  min-width: 120px;
+}
+.accordionBlock .accordion {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.accordionBlock .accordion-item { 
+  border: none;
+  margin-bottom: 10px;
+  background-color: #F9F5F2;
+  border-radius: 0;
+}
+.accordionBlock h2 {
+  color: #000;
+  margin: 0;
+  padding-left: 0;
+  margin: 0;
+}
+.accordionBlock h2 button {
+  font-size: 24px;
+  background: transparent !important;
+  padding: 30px 70px 25px 30px;
+  color: #000000 !important;
+  font-family: 'Montserrat-Bold';
+  border: none !important;
+  box-shadow: none !important;
+}
+.accordion-button::after{
+  position: absolute;
+  content: ' ';
+  background-image: url('/src/assets/images/accordion-arrow.svg');
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: 40px;
+  transform: none;
+  top: 22px;
+  right: 25px;
+  width: 40px;
+  height: 40px;
+}
+.accordionBlock .accordion-button:not(.collapsed)::after{
+  background-image: url('/src/assets/images/accordion-arrow.svg'); 
+  transform: rotate(180deg);
+}
+.accordionBlock .accordion-body {
+  padding: 0 30px 30px;
+}
+.accordionBlock .accordion-body p {
+  margin: 0;
+}
+.accordionBlock .accordion.accordionCategory>.accordion-item {
+  background-color: #009999;
+}
+.accordionBlock .accordion.accordionCategory>.accordion-item>.accordion-header>button {
+  color: #ffffff !important;
+}
+.accordionBlock .accordion.accordionCategory>.accordion-item>.accordion-header>button::after {
+  filter: invert(1);
+}
+.accordionBlock .accordion.accordionCategory>.accordion-item .accordion-body .accordion .accordion-item h2 button {
+  padding: 15px 45px 15px 15px;
+  font-size: 18px;
+}
+.accordionBlock .accordion.accordionCategory>.accordion-item .accordion-body .accordion .accordion-item h2 button::after {
+  top: 15px;
+  right: 15px;
+  width: 25px;
+  height: 25px;
+  background-size: 25px;
+}
+.accordionBlock .accordion.accordionCategory>.accordion-item .accordion-body .accordion .accordion-item .accordion-body {
+  padding: 5px 15px 15px;
+}
+.awardsTabs .tabTheme .react-tabs__tab-list {
+  margin: 30px 0 20px;
+}
+.awardsTabs .tabTheme .react-tabs__tab-list .react-tabs__tab {
+  color: #000000;
+  font-family: 'Montserrat-Medium';
+  font-size: 20px;
+  border: 0;
+  max-width: 220px;
+  padding: 0 15px 10px;
+  margin: 0;
+}
+.awardsTabs .tabTheme .react-tabs__tab-list .react-tabs__tab--selected {
+  color: #009999;
+  background-color: transparent;
+  border-bottom: 3px solid #009999;
+  opacity: 1;
+}
+ul.listStyleLogo  {
+  padding-left: 20px; 
+}
+ul.listStyleLogo li {
+  position: relative;
+  width: 100%;
+  margin: 5px 0;
+  color: #363434;
+  list-style: disc;
+}
+.formBlock {
+  position: relative;
+  width: 100%;
+  background-color: #009999;
+  border-radius: 20px;
+  padding: 25px;
+}
+.formBlock .formTitle {
+  position: relative;
+  width: 100%;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+.formBlock .formTitle h3 {
+  font-size: 22px;
+}
+.formBlock .formTitle p {
+  font-family: 'Montserrat-Medium';
+}
+.formTheme {
+  position: relative;
+  width: 100%;
+}
+.formTheme .formGroup {
+  position: relative;
+  width: 100%;
+  margin-bottom: 25px;
+}
+.formTheme .formGroup label {
+  position: relative;
+  width: 100%;
+  font-size: 14px;
+  color: #ffffff
+}
+.formTheme .formGroup .form-control, .formTheme .formGroup select {
+  position: relative;
+  width: 100%;
+  background-color: transparent;
+  border: 0;
+  border-bottom: 1px solid #ffffff;
+  border-radius: 0;
+  padding: 5px 0 10px;
+  font-size: 15px;
+  color: #ffffff;
+  outline: none;
+  box-shadow: none;
+  line-height: 20px;
+}
+.formTheme .formGroup .form-control::placeholder {
+  color: #ffffff;
+}
+.formTheme .formGroup input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+  cursor: pointer;
+}
+select option {
+  color: #000000;
+}
+/*Home Map Start*/
+.mobMap {
+  display: none;
+}
+.homeSvgMap {
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+  position: relative;
+}
+.homeSvgMap .popStyle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: #FEDD00;
+  width: 200px;
+  max-width: 100%;
+  border-radius: 5px;
+  padding: 10px;
+  display: none;
+}
+.homeSvgMap .popStyle.active {
+  display: block;
+}
+.homeSvgMap .popStyle:after {
+  position: absolute;
+  top: -19px;
+  content: '';
+  border: 10px solid transparent;
+  border-bottom-color: #FEDD00;
+}
+.homeSvgMap .popStyle h4 {
+  font-size: 18px;
+  color: #4B898F;
+  text-transform: uppercase;
+}
+.homeSvgMap .popStyle ul li {
+  margin: 6px 0;
+}
+.homeSvgMap .popStyle ul li a {
+  font-size: 14px;
+  color: #000000;
+  font-family: 'Montserrat-SemiBold';
+  line-height: 18px;
+  display: block;
+}
+.homeSvgMap path.HPstateFill.active, .homeSvgMap path.PBstateFill.active, .homeSvgMap path.HRstateFill.active, .homeSvgMap path.NCRstateFill.active, .homeSvgMap path.UPstateFill.active, .homeSvgMap path.RJstateFill.active, .homeSvgMap path.BRstateFill.active, .homeSvgMap path.GJstateFill.active, .homeSvgMap path.MPstateFill.active, .homeSvgMap path.MHstateFill.active , .homeSvgMap path.ODstateFill.active, .homeSvgMap path.KAstateFill.active, .homeSvgMap path.CGstateFill.active, .homeSvgMap path.APstateFill.active {
+  fill: #4B898F;
+}
+.homeSvgMap g.HPstate, .homeSvgMap g.PBstate, .homeSvgMap g.HRstate, .homeSvgMap g.NCRstate, .homeSvgMap g.UPstate, .homeSvgMap g.RJstate, .homeSvgMap g.BRstate, .homeSvgMap g.GJstate, .homeSvgMap g.MPstate, .homeSvgMap g.MHstate , .homeSvgMap g.ODstate, .homeSvgMap g.KAstate, .homeSvgMap g.CGstate, .homeSvgMap g.APstate {
+  cursor: pointer;
+}
+.homeSvgMap .popStyle.HPstate {
+  top: 24%;
+  left: 20%; 
+}
+.homeSvgMap .popStyle.PBstate {
+  top: 26%;
+  left: 16%;   
+}
+.homeSvgMap .popStyle.HRstate {
+  top: 32%;
+  left: 17%;
+}
+.homeSvgMap .popStyle.NCRstate {
+  top: 33%;
+  left: 20%;
+}
+.homeSvgMap .popStyle.UPstate {
+  top: 37%;
+  left: 25%;
+}
+.homeSvgMap .popStyle.RJstate {
+  top: 37%;
+  left: 11%;
+}
+.homeSvgMap .popStyle.BRstate {
+  top: 43%;
+  left: 44%;
+}
+.homeSvgMap .popStyle.GJstate {
+  top: 52%;
+  left: 5%; 
+}
+.homeSvgMap .popStyle.MPstate {
+  top: 50%;
+  left: 20%;  
+}
+.homeSvgMap .popStyle.MHstate {
+  top: 61%;
+  left: 15%; 
+}
+.homeSvgMap .popStyle.ODstate {
+  top: 58%;
+  left: 41%;
+}
+.homeSvgMap .popStyle.KAstate {
+  top: 74%;
+  left: 17%; 
+}
+.homeSvgMap .popStyle.CGstate {
+  top: 55%;
+  left: 33%;  
+}
+.homeSvgMap .popStyle.APstate {
+  top: 74%;
+  left: 25%;  
+}
+/*Home Map Close*/
+.galleryDetailItem .lg-react-element {
+  width: 100%;
+  display: flex;
+  align-content: flex-start;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+.galleryDetailItem .lg-react-element .galleryItem {
+  padding: 12px;
+  overflow: hidden;
+  position: relative;
+  width: 33.3%;
+  cursor: pointer;
+}
+.galleryDetailItem .lg-react-element .galleryItem img {
+  height: 300px;
+  object-fit: cover;
+}
+/*News Detail Start*/
+.newsDetail {
+  width: 100%;
+  position: relative; 
+}
+.newsDetail h2 {
+  font-size: 40px;
+}
+.newsDetail h3 {
+  font-size: 34px;
+}
+.newsDetail h4 {
+  font-size: 30px;
+}
+.newsDetail h5 {
+  font-size: 26px;
+}
+.newsDetail h5 {
+  font-size: 26px;
+}
+.newsDetail .date {
+  color: #009999;
+  font-family: 'Montserrat-SemiBold';
+  font-size: 20px;
+  margin: 20px 0;
+}
+.newsDetail p {
+  margin: 15px 0;
+}
+.newsDetail img {
+  margin: 15px 0;
+}
+/*News Detail Close*/
+
+/*Career Page Start*/
+.accordionjobList {
+  width: 100%;
+  position: relative;
+}
+.accordionjobList .accordion-item { 
+  border: none;
+  margin-bottom: 10px;
+  background-color: #009999;
+  color: #ffffff;
+  border-radius: 0;
+}
+.accordionjobList .accordion-item .accordion-header .accordion-button {
+  background: transparent !important;
+  padding: 25px 200px 25px 25px;
+  color: #ffffff !important;
+  font-family: 'Montserrat-SemiBold';
+  border: none !important;
+  box-shadow: none !important;
+  display: block;
+}
+.accordionjobList .accordion-item .accordion-header .accordion-button::after {
+  display: none;
+}
+.accordionjobList .accordion-item .accordion-header .accordion-button .jobName {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+.accordionjobList .accordion-item .accordion-header .accordion-button .jobInfo {
+  font-size: 16px;
+  font-family: 'Montserrat-Regular';
+  list-style: normal;
+}
+.accordionjobList .accordion-item .accordion-header .accordion-button .jobInfo strong {
+  font-family: 'Montserrat-SemiBold';
+}
+.accordionjobList .accordion-button .buttonJobDetail {
+  position: absolute;
+  right: 25px;
+  top: 25px;
+  margin: 0;
+}
+.accordionjobList .accordion-button .buttonJobDetail::before, .accordionjobList .accordion-button .buttonJobDetail::after {
+  display: none;
+}
+.accordionjobList .accordion-button .buttonJobDetail span:after {
+  transform: rotate(89deg);
+}
+.accordionjobList .accordion-button:not(.collapsed) .buttonJobDetail span:after {
+  transform: rotate(-90deg);
+}
+.accordionjobList .accordion-item .accordion-header .accordion-button {
+  color: #ffffff;
+  background-color: #009999;
+}
+.accordionjobList .accordion-item .accordion-body {
+  padding: 25px;
+  border-top: 1px dashed #FFFFFF;
+}
+.accordionjobList .accordion-item .accordion-body .jobGroup {
+  width: 100%;
+  position: relative;
+  margin-bottom: 20px;
+}
+.accordionjobList .accordion-item .accordion-body .jobGroup:last-child {
+  margin-bottom: 0px;
+}
+.accordionjobList .accordion-item .accordion-body .jobGroup h3 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+.accordionjobList .accordion-item .accordion-body .jobGroup p {
+  margin-bottom: 15px;
+}
+.accordionjobList .accordion-item .accordion-body .jobGroup ul, .accordionjobList .accordion-item .accordion-body .jobGroup ol {
+  padding-left: 20px;
+}
+.accordionjobList .accordion-item .accordion-body .jobGroup ul li {
+  list-style: disc;
+}
+.accordionjobList .accordion-item .accordion-body .jobGroup li {
+  padding: 5px 0;
+}
+.careerFormGroup .formBlock .formTitle {
+  margin-bottom: 30px;
+}
+/*Career Page Close*/
+.note {
+  margin-top: 25px;
+}
+.schoolGlanceGroup .row .col-6 {
+  padding: 0 10px;
+}
+.schoolTabs .react-tabs__tab-list {
+  margin: 30px 0 20px;
+  border: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2px;
+}
+.schoolTabs .react-tabs__tab-list .react-tabs__tab {
+  color: #000000;
+  background-color: #feea00;
+  bottom: 0;
+  font-family: 'Montserrat-SemiBold';
+  font-size: 14px;
+  border: 0;
+  padding: 10px 25px 10px;
+  margin: 0;
+  text-align: center;
+  border-radius: 0;
+}
+.schoolTabs .react-tabs__tab-list .react-tabs__tab--selected {
+  color: #ffffff;
+  background-color: #099;
+}
+/* Allow both left & right slides */
+.containerSpace{padding: 0 80px;}
+.coreValuesCircleBounce {
+  transform-origin: center;
+  animation: zoomInOut 1s ease-in-out infinite;
+}
+@keyframes zoomInOut {
+  0% {
+    transform: scale(1);
+    opacity: 0.3;
+  }
+  50% {
+    transform: scale(1.12);
+    opacity: 0.5;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 0.3;
+  }
+}
+.admissionExcellence .note {
+  width: 100%;
+  position: relative;
+  background-color: #E1E3E4;
+  padding: 15px;
+  border-radius: 10px;
+}
+.admissionExcellence .note:before {
+  position: absolute;
+  content: '';
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 6px;
+  border-radius: 10px;
+  background-color: #009999;
+}
+.admissionExcellence .note p {
+  margin: 0;
+}
+.recognitionTimelineContent {
+  width: 100%;
+  position: relative;
+  max-width: 450px;
+  margin-left: auto;
+}
+.recognitionTimelineContent .timeline-top {
+  width: 100%;
+  height: 170px;
+  background: #EF4508;
+  clip-path: polygon(50% 0%, 100% 100%, 0% 100%);
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #ffffff;
+  padding: 30px 10px 10px;
+  box-sizing: border-box;
+}
+.recognitionTimelineContent .timeline-top .year {
+  font-size: 22px;
+  font-family: 'Montserrat-Bold';
+  margin-bottom: 4px;
+}
+.recognitionTimelineContent .timeline-top h3 {
+  width: 100%;
+  font-size: 14px;
+  max-width: 150px;
+  margin: 0 auto 6px;
+}
+.recognitionTimelineContent .timeline-top p {
+  width: 100%;
+  margin: 0 auto;
+  font-size: 12px;
+  line-height: normal;
+  max-width: 250px;
+}
+.recognitionTimelineContent .timelineList {
+  width: 100%;
+  position: relative;
+}
+.recognitionTimelineContent .timelineList .timeline:nth-child(1) {
+  background-color: #1A9BFE;
+}
+.recognitionTimelineContent .timelineList .timeline:nth-child(2) {
+  background-color: #EE8F25;
+}
+.recognitionTimelineContent .timelineList .timeline:nth-child(3) {
+  background-color: #18BDB3;
+}
+.recognitionTimelineContent .timelineList .timeline {
+  width: 90%;
+  position: relative;
+  padding: 15px 15px 15px 80px;
+  margin: 5px auto;
+  color: #ffffff;
+  border-radius: 6px;
+}
+.recognitionTimelineContent .timelineList .timeline h3 {
+  width: 100%;
+  font-size: 14px;
+  margin: 0 auto 6px;
+}
+.recognitionTimelineContent .timelineList .timeline p {
+  width: 100%;
+  margin: 0 auto;
+  font-size: 12px;
+  line-height: normal;
+}
+.recognitionTimelineContent .timelineList .timeline .year {
+  font-size: 22px;
+  font-family: 'Montserrat-Bold';
+  position: absolute;
+  left: 15px;
+  top: 40%;
+}
+.webinars-section {
+  width: 100%;
+  position: relative;
+}
+
+@media (max-width: 1400px) {
+  .innerBanner .container {
+    max-width: 100%;
+    padding: 0 30px;
+  }
+  .f40 {
+    font-size: 26px;
+  }
+  .awardsTabs .tabTheme .react-tabs__tab-list .react-tabs__tab {
+    font-size: 18px;
+    max-width: 200px;
+  }
+}
+@media (max-width: 1399px) {
+  .galleryDetailItem .lg-react-element .galleryItem img {
+    height: 260px;
+  }
+  .containerSpace{padding: 0 50px;}
+  .homeSvgMap .popStyle.HPstate {
+    top: 24%;
+    left: 23%; 
+  }
+  .homeSvgMap .popStyle.PBstate {
+    top: 26%;
+    left: 17%;   
+  }
+  .homeSvgMap .popStyle.HRstate {
+    top: 32%;
+    left: 19%;
+  }
+  .homeSvgMap .popStyle.NCRstate {
+    top: 33%;
+    left: 23%;
+  }
+  .homeSvgMap .popStyle.UPstate {
+    top: 37%;
+    left: 30%;
+  }
+  .homeSvgMap .popStyle.RJstate {
+    top: 37%;
+    left: 12%;
+  }
+  .homeSvgMap .popStyle.BRstate {
+    top: 43%;
+    left: 51%;
+  }
+  .homeSvgMap .popStyle.GJstate {
+    top: 52%;
+    left: 5%; 
+  }
+  .homeSvgMap .popStyle.MPstate {
+    top: 50%;
+    left: 23%;  
+  }
+  .homeSvgMap .popStyle.MHstate {
+    top: 61%;
+    left: 17%; 
+  }
+  .homeSvgMap .popStyle.ODstate {
+    top: 58%;
+    left: 47%;
+  }
+  .homeSvgMap .popStyle.KAstate {
+    top: 74%;
+    left: 19%; 
+  }
+  .homeSvgMap .popStyle.CGstate {
+    top: 55%;
+    left: 37%;  
+  }
+  .homeSvgMap .popStyle.APstate {
+    top: 74%;
+    left: 29%;  
+  }
+  .accordionjobList .accordion-item .accordion-header .accordion-button {
+    padding: 20px 180px 20px 20px;
+  }
+  .accordionjobList .accordion-item .accordion-header .accordion-button .jobName {
+    font-size: 28px;
+    margin-bottom: 10px;
+  }
+  .accordionjobList .accordion-button .buttonJobDetail {
+    right: 20px;
+    top: 20px;
+  }
+  .accordionjobList .accordion-item .accordion-body  {
+    padding: 20px;
+  }
+  .accordionjobList .accordion-item .accordion-body .jobGroup h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+  }
+  .activityCentreOwlContainer {
+    padding: 0 250px;   
+  }
+  .activityCentreOwlContainer .react-multi-carousel-item {
+    padding: 50px 30px 60px;
+  }
+}
+@media (max-width: 1199px) {
+  .galleryDetailItem .lg-react-element .galleryItem img {
+    height: 220px;
+  }
+  body, p {
+    font-size: 14px;
+    line-height: 22px;
+  }
+  .containerSpace{padding: 0 30px;}
+  .homeBannerBlock .carousel-indicators {
+    margin: 0 auto 20px;
+    padding: 0 15px;
+  }
+  .activityCentreBlock .slick-slide {
+    padding: 50px 50px;
+  }
+  .activityCentreOwlContainer {
+    padding: 0 200px;   
+  }
+  .activityCentreOwlContainer .react-multi-carousel-item {
+    padding: 30px 30px 30px;
+  }
+  .accordionBlock h2 button {
+    font-size: 22px;
+    padding: 20px 50px 15px 20px;
+  }
+  .accordionBlock .accordion-body {
+    padding: 0 20px 20px;
+  }
+  .accordionBlock .accordion-button:not(.collapsed)::after, .accordionBlock .accordion-button::after {
+    width: 30px;
+    height: 30px;
+    background-size: 30px;
+    right: 15px;
+    top: 16px;
+  }
+  .awardsTabs .tabTheme .react-tabs__tab-list .react-tabs__tab {
+    font-size: 15px;
+    max-width: 200px;
+  }
+  .homeSvgMap svg {
+    width: 100%;
+    height: 100%;
+  }
+  .homeSvgMap .popStyle.HPstate {
+    top: 24%;
+    left: 14%; 
+  }
+  .homeSvgMap .popStyle.PBstate {
+    top: 26%;
+    left: 9%;   
+  }
+  .homeSvgMap .popStyle.HRstate {
+    top: 32%;
+    left: 11%;
+  }
+  .homeSvgMap .popStyle.NCRstate {
+    top: 33%;
+    left: 14%;
+  }
+  .homeSvgMap .popStyle.UPstate {
+    top: 37%;
+    left: 20%;
+  }
+  .homeSvgMap .popStyle.RJstate {
+    top: 37%;
+    left: 5%;
+  }
+  .homeSvgMap .popStyle.BRstate {
+    top: 43%;
+    left: 39%;
+  }
+  .homeSvgMap .popStyle.GJstate {
+    top: 52%;
+    left: -1%; 
+  }
+  .homeSvgMap .popStyle.MPstate {
+    top: 50%;
+    left: 14%;  
+  }
+  .homeSvgMap .popStyle.MHstate {
+    top: 61%;
+    left: 9%; 
+  }
+  .homeSvgMap .popStyle.ODstate {
+    top: 58%;
+    left: 35%;
+  }
+  .homeSvgMap .popStyle.KAstate {
+    top: 74%;
+    left: 11%; 
+  }
+  .homeSvgMap .popStyle.CGstate {
+    top: 55%;
+    left: 27%;  
+  }
+  .homeSvgMap .popStyle.APstate {
+    top: 74%;
+    left: 19%;  
+  }
+  .homeSvgMap .popStyle h4 {
+    font-size: 16px;
+  }
+  .homeSvgMap .popStyle ul li a {
+    font-size: 13px;
+    line-height: 16px;
+  }
+  .newsDetail h2 {
+    font-size: 36px;
+  }
+  .newsDetail h3 {
+    font-size: 32px;
+  }
+  .newsDetail h4 {
+    font-size: 28px;
+  }
+  .newsDetail h5 {
+    font-size: 24px;
+  }
+  .newsDetail h6 {
+    font-size: 22px;
+  }
+  .tabeTheme table th, .tabeTheme table td {
+    padding: 10px 10px;
+  }
+}
+@media (max-width: 992px) {
+  .mobileMenuActive {
+    display: block !important;
+    right: 0 !important;
+    transition: .2s ease-out .1s !important;
+    width: 300px !important;
+  }
+  .toggleMenu {    
+    margin-left: 15px;
+  }
+  .toggleMenu img {    
+    width: 26px;
+  }
+  .deskNone {
+    display: block;
+  }
+  .mobNone {
+    display: none;
+  }
+}
+@media (max-width: 991px) {
+  .galleryDetailItem .lg-react-element .galleryItem img {
+    height: 230px;
+  }
+  .recognitionTimelineContent {
+    margin: auto;
+  }
+  .recognitionTimelineContent .timelineList .timeline {
+    width: 96%;
+  }
+  .schoolTabs .react-tabs__tab-list .react-tabs__tab {
+    padding: 8px 10px;
+    line-height: normal;
+    font-size: 13px;
+  }
+  .coScholasticDomains .scholasticOwlContainer .react-multi-carousel-list {
+    padding-bottom: 30px;
+  } 
+ .coScholasticDomains .react-multi-carousel-list .react-multiple-carousel__arrow--left {
+    left: calc(50% - 35px);
+  }
+ .coScholasticDomains .react-multi-carousel-list .react-multiple-carousel__arrow--right {
+    right: calc(50% - 35px);
+    left: inherit;
+  }
+  .containerSpace {
+    padding: 0 0px;
+  }
+  .f40 {
+    font-size: 22px;
+  }
+  .aboutChildBlock .smallBannerBlock {
+    padding-top: 20px;
+  }
+  .enquiry-tab .text {
+    margin: 10px 0 0 0;
+  }
+  .enquiry-form input, .enquiry-form select {
+    padding: 7px 10px;
+    font-size: 13px;
+  }
+  .enquiry-popup .popup-header h2 {
+    font-size: 25px;
+    border-radius: 6px;
+  }
+  .enquiry-tab {
+    font-size: 18px;
+    padding: 20px 4px;
+  }	    
+  .enquiry-popup {
+   width: 300px;
+  }
+  .carouselBottom .react-multi-carousel-list {
+    padding-bottom: 50px;
+  }
+  .react-multi-carousel-list .react-multiple-carousel__arrow, .slick-slider .slick-arrow {
+    width: 30px;
+    height: 30px;
+  }
+  .carouselBottom  .react-multiple-carousel__arrow {
+    top: calc(100% - 40px);
+  }
+  .carouselBottom .react-multi-carousel-list .react-multiple-carousel__arrow.react-multiple-carousel__arrow--right {
+    right: calc(50% - 35px);
+    transform: rotate(180deg);
+  }
+  .carouselBottom .react-multi-carousel-list .react-multiple-carousel__arrow.react-multiple-carousel__arrow--left {
+    left: calc(50% - 35px);
+  }
+  .react-multi-carousel-list .react-multiple-carousel__arrow:before, .slick-slider .slick-arrow:before {
+    background-size: 15px !important;   
+  }
+  .carouselLeftRight .carouselLeftRightlContainer {
+    padding: 0 40px;
+  }
+  .carouselLeftRight .slick-slider .slick-arrow.slick-prev {
+    left: -40px;  
+  }
+  .carouselLeftRight .slick-slider .slick-arrow.slick-next {
+    right: -40px;  
+  }
+  .activityCentreBlock .slick-slide {
+    padding: 50px 40px;
+  }
+  .activityCentreOwlContainer {
+    padding: 0 150px;   
+  }
+  .activityCentreOwlContainer .react-multi-carousel-item {
+    padding: 30px 20px 30px;
+  }
+  .headmasterSpeaksBlock .slick-slider .slick-arrow {
+    top: 80%;
+    width: 30px;
+    height: 30px;
+    right: calc(5% - 15px);
+  }
+  .headmasterSpeaksBlock .slick-slider .slick-arrow.slick-prev {
+    top: calc(80% - 15px);
+  }
+  .ourParivaarBlock .slick-slide {
+    padding: 30px 0px;
+  }
+  .ourParivaarBlock .slick-slide.slick-current {
+    transform: scale(1.2);
+  }
+  .ourParivaarBlock .ourParivaarOwlContainer .slick-slide.slick-current .ourParivaarElement .ourParivaarContent p {
+    font-size: 12px;
+  }
+  .accordionBlock h2 button {
+    font-size: 20px;
+    padding: 20px 40px 15px 20px;
+  }
+  .accordionBlock .accordion-body {
+    padding: 0 20px 20px;
+  }
+  .accordionBlock .accordion-button:not(.collapsed)::after, .accordionBlock .accordion-button::after {
+    width: 25px;
+    height: 25px;
+    background-size: 25px;
+    right: 15px;
+  }    
+  .awardsTabs .tabTheme .react-tabs__tab-list .react-tabs__tab {
+    font-size: 14px;
+    max-width: 160px;
+    padding: 0 10px 5px;
+  }
+  .homeSvgMap {
+    max-width: 540px;
+    margin: auto;
+  }
+  .galleryDetailItem .lg-react-element .galleryItem {
+    width: 50%;
+  }
+  .newsDetail h2 {
+    font-size: 30px;
+  }
+  .newsDetail h3 {
+    font-size: 26px;
+  }
+  .newsDetail h4 {
+    font-size: 24px;
+  }
+  .newsDetail h5 {
+    font-size: 22px;
+  }
+  .newsDetail h6 {
+    font-size: 20px;
+  }
+  .accordionjobList .accordion-item .accordion-header .accordion-button {
+      padding: 20px 20px 20px 20px;
+  }
+  .accordionjobList .accordion-item .accordion-header .accordion-button .jobName {
+    padding-right: 130px;
+    font-size: 24px;
+    margin-bottom: 15px;
+  }
+  .accordionjobList .accordion-item .accordion-body .jobGroup h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+  .accordionjobList .accordion-item .accordion-header .accordion-button .jobInfo {
+    font-size: 13px;
+  }
+  .accordionBlock .accordion.accordionCategory>.accordion-item .accordion-body .accordion .accordion-item h2 button {
+    padding: 10px 45px 10px 10px;
+    font-size: 16px;
+  }
+  .accordionBlock .accordion.accordionCategory>.accordion-item .accordion-body .accordion .accordion-item h2 button::after {
+    top: 8px;
+    right: 10px;
+    width: 22px;
+    height: 22px;
+    background-size: 22px;
+  }
+  .accordionBlock .accordion.accordionCategory>.accordion-item .accordion-body .accordion .accordion-item .accordion-body {
+   padding: 5px 10px 15px;
+  }
+}
+@media (max-width: 767px) {  
+  .galleryDetailItem .lg-react-element .galleryItem img {
+    height: 200px;
+  }
+  .f40 {
+    font-size: 20px;
+  }
+  .innerBanner .container {
+    padding: 0 15px;
+  }
+  .enquiry-popup {
+   width: 250px;
+  }
+  .enquiry-popup .popup-header h2 {
+    font-size: 20px;
+    border-radius: 6px;
+    margin-top: -18px;
+  }
+  .enquiry-form {
+    padding: 20px;
+  }
+  .enquiry-popup .close-btn {
+    transform: translateY(150px) rotate(90deg);
+    padding: 6px 50px;
+    left: -93px;
+  }
+  .enquiry-popup .close-btn span {
+    font-size: 20px;
+  }
+  .enquiry-form button {
+    padding: 10px 14px;
+    font-size: 14px;
+  }
+  .enquiry-popup .popup-header {
+    padding: 0 15px;
+  }
+  .highlightBlock .container {
+    padding: 0;
+  }
+  .activityCentreBlock .slick-slide.slick-center {
+    transform: scale(1.1);
+  }
+  .activityCentreBlock .slick-slide {
+    padding: 30px 20px;
+  }
+  .activityCentreOwlContainer {
+    padding: 0 100px;   
+  }
+  .activityCentreOwlContainer .react-multi-carousel-item {
+    padding: 30px 20px 30px;
+  }
+  .ourParivaarBlock .slick-list {
+    padding-bottom: 0px !important;
+  }
+  .ourParivaarBlock .slick-slide {
+    padding: 0px 0;
+  }
+  .ourParivaarBlock .slick-slide.slick-current {
+    transform: initial;
+  }
+  .ourParivaarBlock .ourParivaarOwlContainer .slick-slide.slick-current .ourParivaarElement .ourParivaarContent p {
+    font-size: 13px;
+  }
+  .tabTheme .react-tabs__tab-list .react-tabs__tab {
+    padding: 10px;
+  }
+  .tabeTheme h3 {
+    font-size: 18px;
+    padding: 10px;
+  }
+  .homeSvgMap .popStyle {
+    width: 150px;
+  }
+  .accordionBlock h2 button { 
+    font-size: 18px;;
+  }  
+  .awardsTabs .tabTheme .react-tabs__tab-list .react-tabs__tab {
+    max-width: 50%;
+    margin: 5px 0;
+  }
+  .homeSvgMap .popStyle h4 {
+    font-size: 14px;
+  }
+  .homeSvgMap .popStyle ul li a {
+    font-size: 12px;
+    line-height: 16px;
+  }
+  .homeSvgMap .popStyle.HPstate {
+    top: 25%;
+    left: 17%;
+  }
+  .homeSvgMap .popStyle.PBstate {
+    top: 27%;
+    left: 13%; 
+  }
+  .homeSvgMap .popStyle.HRstate {
+    top: 33%;
+    left: 14%;
+  }
+  .homeSvgMap .popStyle.NCRstate {
+    top: 34%;
+    left: 17%;
+  }
+  .homeSvgMap .popStyle.UPstate {
+    top: 38%;
+    left: 24%;
+  }
+  .homeSvgMap .popStyle.RJstate {
+    top: 38%;
+    left: 8%;
+  }
+  .homeSvgMap .popStyle.BRstate {
+    top: 44%;
+    left: 42%;
+  }
+  .homeSvgMap .popStyle.GJstate {
+    top: 53%;
+    left: 2%; 
+  }
+  .homeSvgMap .popStyle.MPstate {
+    top: 51%;
+    left: 18%;  
+  }
+  .homeSvgMap .popStyle.MHstate {
+    top: 62%;
+    left: 13%; 
+  }
+  .homeSvgMap .popStyle.ODstate {
+    top: 59%;
+    left: 38%;
+  }
+  .homeSvgMap .popStyle.KAstate {
+    top: 75%;
+    left: 14%; 
+  }
+  .homeSvgMap .popStyle.CGstate {
+    top: 56%;
+    left: 30%;  
+  }
+  .homeSvgMap .popStyle.APstate {
+    top: 75%;
+    left: 23%;  
+  }
+  .formBlock {
+    padding: 15px;
+    border-radius: 10px;
+  }
+  .formBlock .formTitle h3 {
+    font-size: 20px;
+  }
+  .formTheme .formGroup label {
+    font-size: 13px;
+  }
+  .formTheme .formGroup .form-control, .formTheme .formGroup select {
+    padding: 5px 0 5px;
+    font-size: 14px;
+  }
+  .formTheme .formGroup {
+    margin-bottom: 20px;
+  }
+  .formTheme .actionGroup {
+    margin-top: 10px;
+  }
+  .accordionjobList .accordion-item .accordion-header .accordion-button {
+    padding: 10px;
+  }
+  .accordionjobList .accordion-item .accordion-header .accordion-button .jobName {
+    padding-right: 115px;
+    font-size: 22px;
+  }
+  .accordionjobList .accordion-button .buttonJobDetail {
+    right: 10px;
+    top: 10px;
+    padding: 8px 20px 8px 8px;
+  }
+  .accordionjobList .accordion-item .accordion-body {
+    padding: 20px 10px 10px;
+  }
+  .accordionjobList .accordion-item .accordion-body .jobGroup h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+  .accordionjobList .accordion-item .accordion-header .accordion-button .jobInfo {
+    font-size: 13px;
+  }
+  .accordionBlock h2 button {
+    font-size: 20px;
+    padding: 15px 40px 15px 15px;
+  }
+  .accordionBlock .accordion-body {
+    padding: 0 15px 15px;
+  }
+  .recognitionTimelineContent .timeline-top h3, .recognitionTimelineContent .timelineList .timeline h3 {
+    font-size: 12px;
+  }
+  .recognitionTimelineContent .timeline-top p, .recognitionTimelineContent .timelineList .timeline p {
+    font-size: 10px;  
+  }
+}
+@media (max-width: 575px) {  
+  .recognitionTimelineContent .timeline-top p {
+    max-width: 180px; 
+  }
+  .activityCentreBlock .slick-slide {
+    padding: 20px 15px;
+  }
+  .activityCentreOwlContainer {
+    padding: 0px 0px;   
+  }
+  .activityCentreOwlContainer .react-multi-carousel-item {
+    padding: 10px;
+  }
+  .headmasterSpeaksBlock .slick-slider .slick-arrow {
+    top: 85%;
+  }
+  .headmasterSpeaksBlock .slick-slider .slick-arrow.slick-prev {
+    top: calc(85% - 15px);
+  }
+  .ourParivaarBlock .slick-slider .slick-arrow {
+    top: 25%;
+    transform: translateY(-25%);
+    margin: 0 10px;
+  }
+  .tabeTheme table th, .tabeTheme table td {
+    padding: 10px 10px;
+  }
+  .homeSvgMap {
+    max-width: 320px;
+    margin: auto;
+  }
+  .homeSvgMap .popStyle.HPstate {
+    top: 26%;
+    left: 8%;
+  }
+  .homeSvgMap .popStyle.PBstate {
+    top: 28%;
+    left: 4%; 
+  }
+  .homeSvgMap .popStyle.HRstate {
+    top: 34%;
+    left: 5%;
+  }
+  .homeSvgMap .popStyle.NCRstate {
+    top: 35%;
+    left: 9%;
+  }
+  .homeSvgMap .popStyle.UPstate {
+    top: 39%;
+    left: 14%;
+  }
+  .homeSvgMap .popStyle.RJstate {
+    top: 39%;
+    left: -1%;
+  }
+  .homeSvgMap .popStyle.BRstate {
+    top: 45%;
+    left: 33%;
+  }
+  .homeSvgMap .popStyle.GJstate {
+    top: 54%;
+    left: -7%; 
+  }
+  .homeSvgMap .popStyle.MPstate {
+    top: 52%;
+    left: 9%;  
+  }
+  .homeSvgMap .popStyle.MHstate {
+    top: 63%;
+    left: 3%; 
+  }
+  .homeSvgMap .popStyle.ODstate {
+    top: 60%;
+    left: 29%;
+  }
+  .homeSvgMap .popStyle.KAstate {
+    top: 76%;
+    left: 5%; 
+  }
+  .homeSvgMap .popStyle.CGstate {
+    top: 57%;
+    left: 21%;  
+  }
+  .homeSvgMap .popStyle.APstate {
+    top: 75%;
+    left: 14%;  
+  }
+  .galleryDetailItem .lg-react-element .galleryItem {
+    width: 100%;
+    padding: 10px 0;
+  }    
+  .accordionjobList .accordion-item .accordion-header .accordion-button .jobName {
+    font-size: 20px;
+  }
+  .accordionBlock .accordion.accordionCategory>.accordion-item .accordion-body .accordion .accordion-item h2 button {
+    font-size: 14px;
+  }
+  .accordionBlock .accordion.accordionCategory>.accordion-item .accordion-body .accordion .accordion-item .accordion-body p {
+    font-size: 13px;
+  }
+}

@@ -1,0 +1,581 @@
+/*Why Choose Page Start*/
+.whyChoosepage {
+    position: relative;
+    width: 100%;
+}
+.uspBlock {
+    position: relative;
+    width: 100%; 
+}
+.uspList {
+    position: relative;
+    width: 100%;
+    margin-top: 10px;
+}
+.uspList .item {
+    position: relative;
+    width: 100%;
+    height: calc(100% - 30px);
+    margin: 15px 0;
+}
+.uspList .item .content {
+    position: relative;
+    width: 100%;
+    text-align: center;
+}
+.uspList .item .content h3 {
+    font-size: 24px;
+}
+.uspList .item .content p {
+    margin-bottom: 0;
+    text-align: justify;
+}
+/*Why Choose Page Close*/
+
+/*Faq Page Close*/
+.faqPage {
+    position: relative;
+    width: 100%;
+}
+.accordionBlock {
+    position: relative;
+    width: 100%;
+    margin-top: 20px;
+    background-color: #ffffff;
+    padding: 50px;
+}
+/*Faq Page Close*/
+
+/*Admission Process Page Start*/
+.admissionPage {
+    position: relative;
+    width: 100%;
+}
+.admissionProcess {
+    position: relative;
+    width: 100%;
+    background-position: center left;
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: right;
+    padding: 20px 50px 50px 0px;
+}
+.admissionProcess .content {
+    color: #fff;
+    width: 100%;
+    max-width: 650px;
+    background-color: #099;
+    padding: 40px;
+    margin-left: auto;
+    position: relative;
+    text-align: left;
+}
+.admissionProcess .content .admissionsBtn {
+    position: absolute;
+    bottom: -28px;
+    left: 40px;
+    background-color: #037878;
+    padding: 8px 20px;
+    display: flex;
+    align-items: center;
+    min-width: 250px;
+    border-radius: 5px;
+}
+.admissionProcess .content .admissionsBtn:hover {
+    background-color: #005057;
+}
+.admissionProcess .content .admissionsBtn span {
+    color: #ffffff;
+    font-family: 'Montserrat-SemiBold';
+    font-size: 18px;
+    padding-left: 15px;
+}
+.entranceRequirements {
+    position: relative;
+    width: 100%;
+}
+.entranceRequirements .row {
+    padding: 20px 0;
+}
+.entranceRequirements .row:nth-child(even) {
+    flex-direction: row-reverse;
+}
+.entranceRequirements .content {
+    position: relative;
+    width: 100%;
+    text-align: center;
+}
+.feeStructure {
+    position: relative;
+    width: 100%;
+}
+.feeStructure:before {
+    position: absolute;
+    content: '';
+    background-image: url('/src/assets/images/feeStructureBg.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 80%;
+    bottom: 0;
+    left: 0;
+}
+.feeStructure .content {
+    position: relative;
+    width: 100%;
+    color: #000000;
+}
+.feeStructure .content h4 {
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+.feeStructure .content .btn {
+    background-color: #009999;
+}
+.feeStructure .content .btn:hover, .feeStructure .content .btn:focus, .feeStructure .content .btn:active {
+    background-color: #0D8383 !important;
+}  
+.feeStructure .content .btn span {
+    color: #ffffff;
+}  
+.feeStructure .content .btn span::after {
+    filter: invert(1);
+}
+.virtualTour {
+    position: relative;
+    width: 100%;
+}
+.virtualTour .imgBlock {
+    position: relative;
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+    border-radius: 20px;
+    overflow: hidden;
+}
+.virtualTour .imgBlock img {
+    width: 100%;
+}
+.virtualTour .imgBlock:before {
+    position: absolute;
+    content: '';
+    width: 100%;
+    height: 100%;
+    bottom: 0;
+    left: 0;
+    background: linear-gradient(180deg, rgba(6, 39, 77, 0.75) 0%, rgba(15, 91, 179, 0) 86.54%); 
+}
+.virtualTour .imgBlock .content {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 5%;
+    width: 100%;
+    color: #ffffff;
+    text-align: center;
+    padding: 0 20px;
+    text-align: left;
+    max-width: 350px;
+}   
+.virtualTour .imgBlock .content .btn::before, .virtualTour .imgBlock .content .btn::after {
+    border-color: #FEDD00;
+}
+/*Admission Process Page Close*/
+
+/*Fee Structure Page Start*/
+.feeStructurePage {
+    position: relative;
+    width: 100%;
+}
+.feeStructureBlock {
+    position: relative;
+    width: 100%;
+    padding: 40px;
+}
+.feeStructureBlock ul li { 
+  font-family: 'Montserrat-SemiBold';
+}
+/*Fee Structure Page Close*/
+
+/*Apply Online Page Start*/
+.applyOnlinePage {
+    position: relative;
+    width: 100%;
+}
+.applyOnlineBlock {
+    position: relative;
+    width: 100%;
+    padding: 40px;
+}
+/*Apply Online Page Close*/
+.adissionsNewPage, .admissionExcellence, .admissionExcellence .contentBlock {
+    width: 100%;  
+    position: relative; 
+}
+.admissionExcellence {
+    background-color: #F5F5F5;
+}
+.admissionExcellence .contentBlock {
+    border: 1px solid #B5B5B5;
+    border-radius: 20px;
+    padding: 20px;
+    background-color: #ffffff;
+}
+.admissionExcellence .contentBlock figure img {
+    border-radius: 20px;
+    width: 100%;
+}
+.admissionExcellence .contentBlock .titleBlock p {
+    max-width: 100%;
+}
+.importantNotice {
+    width: 100%;  
+    position: relative;
+    background-color: #44A3A3;
+    color: #ffffff;
+    padding: 30px 0;
+    text-align: center;
+}
+.importantNotice p {
+    margin: 0;
+}
+.admissionExcellence .admissionProcessNew {
+    border: 1px solid #B5B5B5;
+    border-radius: 20px;
+    padding: 20px;
+    background-color: #08999A;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+.admissionExcellence .admissionProcessNew h3 {
+    position: relative;
+    margin: 0px 0 20px;
+    font-size: 22px;   
+}
+.admissionExcellence .admissionProcessNew h3:after {
+    position: absolute;
+    content: "";
+    width: 50px;
+    height: 2px;
+    background-color: #ffffff;
+    left: 0;
+    bottom: -10px; 
+}
+.admissionExcellence .admissionProcessNew ul {
+    width: 100%;
+    position: relative;
+}
+.admissionExcellence .admissionProcessNew ul li {
+    position: relative;
+    width: 100%;
+    padding: 15px 0 15px 70px;
+}
+.admissionExcellence .admissionProcessNew ul li figure {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #F0F7F8;
+    position: absolute;
+    left: 0;
+    top: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.admissionExcellence .admissionProcessNew ul li figure img {
+    height: 30px;
+}
+.admissionExcellence .admissionProcessNew ul li .content {
+    width: 100%;
+    position: relative;
+}
+.admissionExcellence .admissionProcessNew ul li .content h4 {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+.admissionExcellence .admissionProcessNew ul li .content p {
+    margin: 0;
+    font-family: 'Montserrat-Regular';
+    font-size: 14px;
+    line-height: 20px;
+}
+.admissionExcellence .haveQuestions {
+    position: relative;
+    width: 100%;
+    border-radius: 20px;
+    padding: 20px;
+    background-color: #FEDD00;
+    color: #000000;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.admissionExcellence .haveQuestions h3 {
+    position: relative;
+    margin: 0px 0 10px;
+    font-size: 22px;   
+}
+.admissionExcellence .redNotice {
+    position: relative;
+    width: 100%;
+    border-radius: 20px;
+    padding: 20px 20px 20px 50px;
+    background-color: #FFDAD6;
+    color: #BA1A1A;
+    text-align: left;
+    margin-top: 20px;;
+}
+.admissionExcellence .redNotice img {
+    position: absolute;
+    top: 22px;
+    left: 20px;
+}
+.admissioButtonLine {
+    width: auto;
+    color: #fff;
+    background-color: #44a3a3;
+    border: 1px solid #ffffff;
+    margin: 0;
+    display: inline-block;
+}
+.admissioButtonLine:after, .admissioButtonLine:before {
+    display: none;
+}
+.admissioButtonLine span:after {
+    filter: invert(1);
+}
+.admissioButtonLine:hover span:after {
+    filter: inherit;
+}
+/*Transfer Certificate Page Start*/
+.transferCertificatePage {
+    position: relative;
+    width: 100%;
+}
+.transferCertificateBlock {
+    position: relative;
+    width: 100%;
+}
+.transferCertificateForm {
+    position: relative;
+    width: 100%;
+    text-align: center;
+    background-color: #099;
+    border-radius: 10px;
+    padding: 25px;
+    color: #ffffff;
+}
+.transferCertificateForm form {
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 10px 0 0;
+    gap: 10px;
+}
+.transferCertificateForm form input[type="text"] {
+    width: 100%;
+    max-width: 200px;
+    position: relative;
+    display: inline-block;
+    box-shadow: none;
+    outline: none;
+    border-color: #ffffff;
+    font-size: 14px;
+    height: 36px;
+    line-height: 34px;
+    padding: 0 10px;
+    border-radius: 6px;
+}
+.transferCertificateForm form input[type="text"]:focus {
+    box-shadow: none;
+    outline: none
+}
+.transferCertificateForm form button {
+    box-shadow: none;
+    outline: none;
+    border-color: #fedd00;
+    background-color: #fedd00 !important;
+    color: #000000 !important;
+    font-family: 'Montserrat-SemiBold';
+    font-size: 14px;
+    padding: 0px 10px;
+    position: relative;
+    height: 36px;
+    line-height: 34px;
+    border-radius: 6px;
+}
+.transferData {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto 0;
+    display: flex;
+    border-radius: 6px;
+    overflow: hidden;
+}
+.transferData .adNumber {
+    font-family: 'Montserrat-SemiBold';
+    font-size: 16px;
+    width: 100%;
+    margin: 0;
+    color: #000;
+    background-color: #fff;
+    height: 40px;
+    line-height: 40px;
+    text-align: left;
+    padding: 0 10px;
+}
+.transferData .downloadNow {
+    width: 100%;
+    max-width: 140px;
+    box-shadow: none;
+    outline: none;
+    border-color: #fedd00;
+    background-color: #fedd00 !important;
+    color: #000000 !important;
+    font-family: 'Montserrat-SemiBold';
+    font-size: 14px;
+    padding: 0px 10px;
+    position: relative;
+    height: 40px;
+    line-height: 38px;
+    border-radius: 0;
+}
+/*Transfer Certificate Page Close*/
+
+
+/*Responsive Start*/
+@media (max-width: 1399px) { 
+    .admissionProcess .content {
+        max-width: 600px;    
+    }
+}
+
+@media (max-width: 1199px) { 
+    .uspList .item .content h3 {
+        font-size: 22px;
+    } 
+    .accordionBlock {
+        padding: 30px;
+    }
+    .admissionProcess .content {
+        max-width: 550px;
+        padding: 30px 20px 40px; 
+    }
+    .admissionProcess .content .admissionsBtn {
+       left: 20px;
+    }
+}
+
+@media (max-width: 991px) { 
+    .transferCertificateForm {
+        padding: 15px;
+    }
+    .admissionExcellence .contentBlock {
+        margin-bottom: 20px;
+    }
+    .uspList .item .content h3, .admissionExcellence .admissionProcessNew h3, .admissionExcellence .haveQuestions h3 {
+        font-size: 20px;
+    } 
+    .accordionBlock {
+        padding: 20px;
+    }
+    .entranceRequirements .row {
+        padding: 10px 0;
+    }
+    .admissionProcess .content {
+        max-width: 500px;
+        padding: 30px 20px 40px;     
+        background-color: rgb(0 153 153 / 84%);
+    }  
+    .feeStructure .content h4 {
+        font-size: 22px;
+        margin-bottom: 15px;
+    }   
+    .virtualTour .imgBlock {
+        border-radius: 10px;
+    }  
+    .feeStructureBlock, .applyOnlineBlock {
+        padding: 20px;
+    }
+    .admissionProcess {
+        padding: 20px 15px 50px 15px;
+    }
+}
+
+@media (max-width: 767px) { 
+    .transferCertificateForm form {
+        gap: 5px;
+    }
+    .transferCertificateForm form input[type="text"] {
+        padding: 0 10px;
+    }
+    .transferCertificateForm form input[type="text"], .transferCertificateForm form button, .transferData .downloadNow {
+        font-size: 13px;
+    }
+    .transferData .downloadNow {
+        max-width: 125px;
+    }
+    .transferData .adNumber {
+        font-size: 14px;
+    }
+    .admissionProcess .content {
+        max-width: calc(100% - 30px);
+        margin: auto;
+        padding: 15px 15px 20px;     
+    }
+    .admissionProcess .content .admissionsBtn {
+        min-width: 200px;
+        bottom: -21px; 
+    }
+    .admissionProcess .content .admissionsBtn img {
+        max-height: 28px;  
+    }
+    .admissionProcess .content .admissionsBtn span {
+        font-size: 16px;
+        padding-left: 10px;  
+    }
+    .virtualTour .imgBlock img {
+        min-height: 300px;
+        object-fit: cover;
+    }
+    .virtualTour .imgBlock .content {
+        left: 0;
+    }
+    .feeStructure .content h4 {
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+    .feeStructureBlock, .applyOnlineBlock {
+        padding: 15px;
+    }
+}
+
+@media (max-width: 575px) { 
+    .transferCertificateForm {
+        padding: 10px;
+    }
+    .admissionProcess {
+        padding: 20px 15px 50px 15px;
+        min-height: auto;
+    }
+    .admissionProcess .content {
+        margin: auto;
+        position: relative;
+        top: inherit;
+        transform: inherit;
+        left: inherit;
+        right: inherit;
+        max-width: 100%;
+    } 
+    .admissionProcess .content p {
+        font-size: 13px;
+        line-height: 22px;
+        margin-bottom: 10px;
+    }
+    .feeStructure .content h4 {
+        font-size: 18px;
+    }
+    
+}

@@ -1,0 +1,360 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
+
+.bv-admissions-page {
+  margin: 0;
+  background: linear-gradient(180deg, #e6f6f5 0, #f6f8fa 320px);
+  color: #1f2933;
+  font-family: 'Montserrat', system-ui, Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.bv-admissions-page * {
+  box-sizing: border-box;
+}
+
+.bv-admissions-page b,
+.bv-admissions-page strong {
+  font-weight: 700;
+  color: #1f2933;
+}
+
+.bv-admissions-page .container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
+
+.bv-admissions-page .hero {
+  background: linear-gradient(135deg, #0a9a97, #067a78 60%, #055c5a);
+  color: #fff;
+  border-radius: 22px;
+  padding: 18px 40px 23px;
+  position: relative;
+  z-index: 0;
+  text-align: left;
+  overflow: hidden;
+  box-shadow: 0 14px 34px rgba(6, 122, 120, .28);
+}
+
+.bv-admissions-page .hero:after {
+  content: "";
+  position: absolute;
+  right: -60px;
+  top: -60px;
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  background: rgba(255, 223, 0, .22);
+}
+
+.bv-admissions-page .hero:before {
+  content: "";
+  position: absolute;
+  right: 120px;
+  bottom: -90px;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .08);
+}
+
+.bv-admissions-page .badge {
+  display: inline-block;
+  background: #ffdf00;
+  color: #222;
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  padding: 6px 14px;
+  border-radius: 30px;
+  margin-bottom: 16px;
+}
+
+.bv-admissions-page .hero h1 {
+  margin: 0 0 14px;
+  font-size: 38px;
+  line-height: 1.15;
+  font-weight: 800;
+  position: relative;
+  z-index: 0;
+  color: #fff;
+}
+
+.bv-admissions-page .hero p {
+  margin: 0 0 8px;
+  max-width: 680px;
+  color: #e8fbfa;
+  position: relative;
+  z-index: 0;
+}
+
+.bv-admissions-page .facts {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: -34px 24px 28px;
+  position: relative;
+  z-index: 1;
+}
+
+.bv-admissions-page .fact {
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, .09);
+  border-top: 4px solid #ffdf00;
+}
+
+.bv-admissions-page .fact b {
+  display: block;
+  font-size: 26px;
+  font-weight: 800;
+  color: #0a9a97;
+}
+
+.bv-admissions-page .fact span {
+  font-size: 13px;
+  color: #52606d;
+}
+
+.bv-admissions-page .layout {
+  display: block;
+}
+
+.bv-admissions-page .card {
+  background: #fff;
+  border-radius: 18px;
+  padding: 26px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, .06);
+  border: 1px solid #e4e7eb;
+}
+
+.bv-admissions-page .card h2 {
+  margin: 0 0 16px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #067a78;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.bv-admissions-page .card h2:before {
+  content: "";
+  width: 6px;
+  height: 22px;
+  border-radius: 4px;
+  background: #ffdf00;
+}
+
+.bv-admissions-page table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.bv-admissions-page th {
+  background: #0a9a97;
+  color: #fff;
+  text-align: left;
+  padding: 11px 14px;
+  font-weight: 600;
+}
+
+.bv-admissions-page td {
+  padding: 10px 14px;
+  border-bottom: 1px solid #e4e7eb;
+}
+
+.bv-admissions-page tr:nth-child(even) td {
+  background: #f5fbfb;
+}
+
+.bv-admissions-page .n {
+  text-align: center;
+}
+
+.bv-admissions-page .sub td {
+  background: #f2fbfa !important;
+  color: #475569;
+  font-size: 13.5px;
+}
+
+.bv-admissions-page .sub td:first-child {
+  padding-left: 24px;
+  color: #067a78;
+  font-weight: 700;
+  border-left: 3px solid #0a9a97;
+}
+
+.bv-admissions-page .sub td:nth-child(2) {
+  padding-left: 26px;
+}
+
+.bv-admissions-page .total th {
+  background: #067a78;
+}
+
+.bv-admissions-page ul,
+.bv-admissions-page ol {
+  margin: 14px 0 0;
+  padding-left: 20px;
+}
+
+.bv-admissions-page li {
+  margin-bottom: 8px;
+  color: #3e4c59;
+}
+
+.bv-admissions-page .timeline {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border-left: 3px solid #b8e6e4;
+}
+
+.bv-admissions-page .timeline li {
+  position: relative;
+  padding: 0 0 16px 22px;
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.bv-admissions-page .timeline li:before {
+  content: "";
+  position: absolute;
+  left: -9px;
+  top: 6px;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: #ffdf00;
+  border: 3px solid #0a9a97;
+}
+
+.bv-admissions-page .timeline b {
+  color: #067a78;
+  white-space: nowrap;
+}
+
+.bv-admissions-page .quote {
+  background: #fffbd6;
+  border-left: 5px solid #ffdf00;
+  border-radius: 10px;
+  padding: 16px 20px;
+  font-weight: 600;
+  font-style: italic;
+  color: #4a4200;
+  margin-bottom: 24px;
+}
+
+.bv-admissions-page .notice {
+  background: #fdeaea;
+  border: 1px solid #f5b5b0;
+  color: #b3261e;
+  border-radius: 14px;
+  padding: 16px 20px;
+  font-size: 13px;
+}
+
+.bv-admissions-page .prospectus {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+  background: #fff;
+  border: 1px solid #e4e7eb;
+  border-left: 6px solid #ffdf00;
+  border-radius: 14px;
+  padding: 16px 22px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, .06);
+  font-weight: 700;
+  letter-spacing: .03em;
+}
+
+.bv-admissions-page .prospectus a {
+  color: #067a78;
+}
+
+.bv-admissions-page .lead {
+  color: #3e4c59;
+  margin: 0 0 14px;
+}
+
+.bv-admissions-page .sub-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #067a78;
+  text-transform: uppercase;
+  letter-spacing: .03em;
+  margin: 0 0 14px;
+}
+
+.bv-admissions-page ol.inst > li {
+  margin-bottom: 12px;
+}
+
+.bv-admissions-page ol.inst ol {
+  margin: 6px 0 0;
+  padding-left: 22px;
+}
+
+.bv-admissions-page ol.inst ol li {
+  margin-bottom: 4px;
+}
+
+.bv-admissions-page .note {
+  background: #fdeaea;
+  border: 1px solid #f5b5b0;
+  border-left: 6px solid #b3261e;
+  color: #8a1c15;
+  border-radius: 12px;
+  padding: 14px 18px;
+  margin-top: 18px;
+}
+
+.bv-admissions-page .btn {
+  display: inline-block;
+  background: #111;
+  color: #fff !important;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 12px 28px;
+  border-radius: 30px;
+  margin-top: 6px;
+}
+
+.bv-admissions-page .apply {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.bv-admissions-page .apply .btn {
+  background: #0a9a97;
+  font-size: 16px;
+}
+
+@media (max-width: 860px) {
+  .bv-admissions-page .facts {
+    grid-template-columns: 1fr;
+    margin: -24px 8px 24px;
+  }
+  .bv-admissions-page .hero {
+    padding: 16px 22px;
+  }
+  .bv-admissions-page .hero h1 {
+    font-size: 28px;
+  }
+}

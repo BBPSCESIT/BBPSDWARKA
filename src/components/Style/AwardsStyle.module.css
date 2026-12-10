@@ -1,0 +1,165 @@
+/*Awards Page Start*/
+.awardsPage, .apexBody {
+    position: relative;
+    width: 100%;
+}
+.awardsTabs {
+    position: relative;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-top: 40px;
+}
+.awardsTabs:after {
+    position: absolute;
+    content: '';
+    width: 137px;
+    height: 149px;
+    bottom: -10px;
+    left: 0px;    
+    background-image: url('/src/assets/images/awardBlogo.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 137px;
+}
+.awardsTabs .centerBlock {
+    position: relative;
+    width: 100%;
+    max-width: 85%;
+    background-color: #ffffff;
+    border-radius: 100px 0 100px 0;
+    padding: 50px 50px 150px;
+}
+.awardsGrid {
+    position: relative;
+    width: 100%;
+    margin: auto;
+}
+.awardsGrid .row {
+    margin-top: 20px;
+    background-color: #F9F9F9;
+    padding: 20px;
+}
+.awardsGrid .imgBlock {
+    /* height: 100%; */
+    margin: 0;
+}
+.awardsGrid .imgBlock img {
+    /* height: 100%;
+    object-fit: cover; */
+    border-radius: 6px;
+}
+.awardsGrid .contentBlock {
+    height: 100%;
+    position: relative;
+    padding-left: 20px;
+    display: flex;
+    align-items: center;
+}
+.awardsGrid .contentBlock .content {
+    width: 100%;
+    position: relative;
+    color: #585858;
+}
+.awardsGrid .contentBlock .content h3 {
+    width: 100%;
+    position: relative;
+    font-size: 24px;
+    font-family: 'Montserrat-Medium';
+}
+.awardsGrid .contentBlock .content p {
+    width: 100%;
+    position: relative;
+    margin-bottom: 10px;
+}
+.awardsGrid .contentBlock .content ul {
+    width: 100%;
+}
+.awardsGrid .contentBlock .content ul li {
+    width: 100%;
+    padding: 5px 0 5px 15px;
+    position: relative;
+    border-bottom: 1px dashed #BEBEBE;
+}
+.awardsGrid .contentBlock .content ul li:last-child {
+    border: 0;
+}
+.awardsGrid .contentBlock .content ul li:after {
+    position: absolute;
+    content: '';
+    top: 20px;
+    left: 0px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: #009999;
+}
+.awardsGrid .contentBlock .content ol {
+    width: 100%;
+    padding-left: 15px;
+}
+.awardsGrid .contentBlock .content ol li {
+    width: 100%;
+    padding: 5px 0 5px 5px;
+    position: relative;
+    border-bottom: 1px dashed #BEBEBE;
+}
+/*Awards Page Close*/
+
+@media (max-width: 1399px) { 
+
+}
+
+@media (max-width: 1199px) {  
+    .awardsTabs .centerBlock {
+        padding: 30px 30px 100px;
+    }
+    .awardsGrid .contentBlock .content h3 {
+        font-size: 22px;
+    }
+}
+
+@media (max-width: 991px) { 
+   .awardsTabs:after {
+        width: 110px;
+        height: 120px;
+        bottom: -5px;
+        background-size: 110px;
+    }
+    .awardsGrid .imgBlock {
+        text-align: center;
+    }
+    .awardsGrid .imgBlock img {
+        height: auto;
+        width: auto !important;
+        object-fit: inherit;
+    }
+    .awardsGrid .contentBlock {
+        padding: 20px 0 0;
+        box-shadow: none;
+    }
+    .awardsTabs .centerBlock {
+        padding: 30px 20px 100px;
+        border-radius: 50px 0 50px 0;
+        max-width: 90%;
+    }
+}
+
+@media (max-width: 767px) { 
+    .awardsTabs .centerBlock {
+        border-radius: 30px 0 30px 0;
+        max-width: 95%;
+    }
+    .awardsGrid .contentBlock {
+        padding: 15px 0 0;
+    }
+    .awardsGrid .row {
+        padding: 15px;
+    }
+  
+}
+
+@media (max-width: 575px) { 
+   
+}
