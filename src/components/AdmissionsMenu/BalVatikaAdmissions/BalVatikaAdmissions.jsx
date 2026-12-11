@@ -74,7 +74,7 @@ const BalVatikaAdmissions = () => {
         <div className="layout">
           <main>
             <section className="card">
-              <h2>Admission Criteria</h2>
+              <h2>Admission Criteri</h2>
               <p className="sub-title">
                 For Pre-School / Bal Vatika-1 Registration – 2027-28
               </p>
