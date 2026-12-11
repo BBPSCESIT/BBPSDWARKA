@@ -2,7 +2,7 @@ import React from 'react';
 import CommonStyle from '../../Style/CommonStyle.module.css';
 import AcademicsStyle from '../../Style/AcademicsStyle.module.css';
 import Container from 'react-bootstrap/Container';
-import rootedCompassion from '../../../assets/images/RootedCompassion.jpg';
+import rootedCompassion from '../../../assets/images/rootedCompassion.jpg';
 
 const OurCounsellingPhilosophy = ({ roottitle, rootdesc, rootimg }) => {
   return (
