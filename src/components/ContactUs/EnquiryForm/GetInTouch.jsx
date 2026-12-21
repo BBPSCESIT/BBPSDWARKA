@@ -11,8 +11,11 @@ const GetInTouch = ({ subtitle, details, mapdata }) => {
   if (!details) return null;
   if (!subtitle) return null;
 
+  const [loading, setLoading] = useState(false);
   const handleSubmit = async (e) => {
-    e.preventDefault(); // stop page reload
+    e.preventDefault();
+    if (loading) return;
+    setLoading(true); // stop page reload
 
     const formData = new FormData(e.target);
     const token = await getCsrfToken();
@@ -50,6 +53,8 @@ const GetInTouch = ({ subtitle, details, mapdata }) => {
     } catch (error) {
       console.error(error);
       alert("Server error ❌");
+    } finally {
+      setLoading(false);
     }
   };
 
@@ -117,10 +122,18 @@ const GetInTouch = ({ subtitle, details, mapdata }) => {
                       <div className="formGroup">
                         <label htmlFor="phone">Phone No</label>
                         <input
-                          type="text"
+                          type="tel"
                           id="phone"
                           name="phone"
                           className="form-control"
+                          pattern="[6-9][0-9]{9}"
+                          maxLength="10"
+                          minLength="10"
+                          inputMode="numeric"
+                          autoComplete="tel"
+                          onInput={(e) => {
+                            e.target.value = e.target.value.replace(/\D/g, "").slice(0, 10);
+                          }}
                           required
                         />
                       </div>
@@ -128,7 +141,7 @@ const GetInTouch = ({ subtitle, details, mapdata }) => {
 
                     <div className="col-md-6">
                       <div className="formGroup">
-                        <label htmlFor="phone">Email</label>
+                        <label htmlFor="email">Email</label>
                         <input
                           type="email"
                           id="email"
@@ -157,8 +170,20 @@ const GetInTouch = ({ subtitle, details, mapdata }) => {
                         <button
                           type="submit"
                           className={"btn btnPrimary " + CommonStyle.buttonLine}
+                          disabled={loading}
                         >
-                          <span>SEND</span>
+                          {loading ? (
+                            <>
+                              <span
+                                className="spinner-border spinner-border-sm me-2"
+                                role="status"
+                                aria-hidden="true"
+                              ></span>
+                              Submitting...
+                            </>
+                          ) : (
+                            <span>SEND</span>
+                          )}
                         </button>
                       </div>
                     </div>

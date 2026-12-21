@@ -27,6 +27,7 @@ const FooterMenu = () => {
     });
   };
   const [isEnquiryOpen, setIsEnquiryOpen] = React.useState(false);
+  const [isSubmitting, setIsSubmitting] = useState(false);
   const [mainMenu, setMainMenu] = useState([]);
   const [topMenu, setTopMenu] = useState([]);
  const [pageData, setPageData] = useState(null);
@@ -135,20 +136,22 @@ const [connectData, setconnectData] = useState([]);
 
   const handleSubmit = async (e) => {
     e.preventDefault(); // stop page reload
-
-    const formData = new FormData(e.target);
-    const token = await getCsrfToken();
-    const payload = {
-      webform_id: "admission_enquiry",
-      full_name: formData.get("full_name"),
-      phone_whatsapp_number: formData.get("phone_whatsapp_number"),
-      email_id: formData.get("email_id"),
-      enrollment_enquiry_for_class: formData.get(
-        "enrollment_enquiry_for_class",
-      ),
-    };
+    if (isSubmitting) return;
+    setIsSubmitting(true);
 
     try {
+      const formData = new FormData(e.target);
+      const token = await getCsrfToken();
+      const payload = {
+        webform_id: "admission_enquiry",
+        full_name: formData.get("full_name"),
+        phone_whatsapp_number: formData.get("phone_whatsapp_number"),
+        email_id: formData.get("email_id"),
+        enrollment_enquiry_for_class: formData.get(
+          "enrollment_enquiry_for_class",
+        ),
+      };
+
       const response = await fetch(
         `${constants.API_BASE_URL}/webform_rest/submit?_format=json`,
         {
@@ -173,6 +176,8 @@ const [connectData, setconnectData] = useState([]);
     } catch (error) {
       console.error(error);
       alert("Server error ❌");
+    } finally {
+      setIsSubmitting(false);
     }
   };
   // Form submit end
@@ -403,9 +408,17 @@ const [connectData, setconnectData] = useState([]);
               required
             />
             <input
-              type="text"
+              type="tel"
               name="phone_whatsapp_number"
               placeholder="Phone / Whatsapp Number"
+              pattern="[6-9][0-9]{9}"
+              maxLength="10"
+              minLength="10"
+              inputMode="numeric"
+              autoComplete="tel"
+              onInput={(e) => {
+                e.target.value = e.target.value.replace(/\D/g, "").slice(0, 10);
+              }}
               required
             />
             <input
@@ -433,7 +446,20 @@ const [connectData, setconnectData] = useState([]);
               <option value="Class XII">Class XII</option>
             </select>
 
-            <button type="submit">SUBMIT</button>
+            <button type="submit" disabled={isSubmitting}>
+              {isSubmitting ? (
+                <>
+                  <span
+                    className="spinner-border spinner-border-sm me-2"
+                    role="status"
+                    aria-hidden="true"
+                  ></span>
+                  Submitting...
+                </>
+              ) : (
+                "SUBMIT"
+              )}
+            </button>
           </form>
         </div>
       </div>
