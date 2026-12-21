@@ -1,5 +1,5 @@
 // components/MonthCalendar.jsx
-import React, { useMemo } from 'react';
+import React, { useMemo, useState } from 'react';
 import { FaRegCalendarAlt } from 'react-icons/fa';
 import { IoKeySharp } from 'react-icons/io5';
 
@@ -9,6 +9,7 @@ const MonthCalendar = ({
   onMonthChange,
   academicYear   // e.g., 2026
 }) => {
+  const [selectedDay, setSelectedDay] = useState(null);
   // Academic months (April to March)
   const months = useMemo(() => [
     { name: 'April', shortName: 'Apr' },
@@ -160,18 +161,34 @@ const MonthCalendar = ({
                 const events = eventsByDay[day] || [];
                 const firstEvent = events[0];
                 const eventType = firstEvent ? getEventType(firstEvent) : '';
-                const eventLabel = events.length === 1 
-                  ? firstEvent.eventTitle 
-                  : events.length > 1 
-                    ? `${firstEvent.eventTitle}+${events.length - 1}` 
-                    : '';
+                const hasMore = events.length > 1;
 
                 return (
-                  <td key={dayIdx} className={`cal-day ${isSun ? 'sunday' : ''} ${eventType}`}>
+                  <td
+                    key={dayIdx}
+                    className={`cal-day ${isSun ? 'sunday' : ''} ${eventType}`}
+                    onClick={hasMore ? () => setSelectedDay({ day, events }) : undefined}
+                    style={hasMore ? { cursor: 'pointer' } : undefined}
+                    title={hasMore ? `Click to view all ${events.length} events` : undefined}
+                  >
                     <span className="day-number">{day}</span>
                     {events.length > 0 && (
                       <div className="day-events">
-                        <span className="event-indicator">{eventLabel}</span>
+                        <span className="event-indicator">
+                          {firstEvent.eventTitle}
+                          {hasMore && (
+                            <span
+                              style={{
+                                marginLeft: '4px',
+                                fontWeight: 700,
+                                textDecoration: 'underline',
+                                color: '#057C7C',
+                              }}
+                            >
+                              +{events.length - 1}
+                            </span>
+                          )}
+                        </span>
                       </div>
                     )}
                   </td>
@@ -246,6 +263,100 @@ const MonthCalendar = ({
           <span className="legend-item"><span className="legend-box event-box"></span>Event</span>
         </div>
       </div>
+      {selectedDay && (
+        <div
+          onClick={() => setSelectedDay(null)}
+          style={{
+            position: 'fixed',
+            inset: 0,
+            zIndex: 99999,
+            background: 'rgba(10, 25, 47, 0.65)',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            padding: '16px',
+          }}
+        >
+          <div
+            onClick={(e) => e.stopPropagation()}
+            style={{
+              background: '#fff',
+              borderRadius: '12px',
+              maxWidth: '520px',
+              width: '100%',
+              maxHeight: '85vh',
+              overflowY: 'auto',
+              boxShadow: '0 20px 50px rgba(0, 0, 0, 0.3)',
+            }}
+          >
+            <div
+              style={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between',
+                padding: '10px 16px',
+                background: 'linear-gradient(110deg, #057C7C, #009999)',
+                color: '#fff',
+                borderBottom: '3px solid #FEDD00',
+                borderRadius: '12px 12px 0 0',
+              }}
+            >
+              <h4 style={{ margin: 0, fontSize: '18px', fontWeight: 600 }}>
+                {selectedDay.day} {months[activeMonth]?.name} ({selectedDay.events.length} Events)
+              </h4>
+              <button
+                type="button"
+                onClick={() => setSelectedDay(null)}
+                aria-label="Close modal"
+                style={{
+                  background: 'rgba(255,255,255,0.15)',
+                  border: '1px solid #FEDD00',
+                  color: '#fff',
+                  width: '32px',
+                  height: '32px',
+                  borderRadius: '50%',
+                  fontSize: '18px',
+                  lineHeight: 1,
+                  cursor: 'pointer',
+                }}
+              >
+                &times;
+              </button>
+            </div>
+            <div style={{ padding: '8px 12px' }}>
+              <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gap: '4px' }}>
+                {selectedDay.events.map((ev, idx) => (
+                  <li
+                    key={idx}
+                    style={{
+                      padding: '6px 10px',
+                      borderRadius: '6px',
+                      background: '#f8fafc',
+                      borderLeft: '3px solid #009999',
+                    }}
+                  >
+                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '8px' }}>
+                      <span style={{ fontWeight: 600, color: '#0b1f3a', fontSize: '13.5px' }}>
+                        {ev.eventTitle || ev.title}
+                      </span>
+                      {ev.eventType && (
+                        <span style={{ fontSize: '11px', color: '#057C7C', textTransform: 'capitalize', flexShrink: 0 }}>
+                          {ev.eventType}
+                        </span>
+                      )}
+                    </div>
+                    {ev.description && (
+                      <div style={{ fontSize: '12px', color: '#475569', marginTop: '2px' }}>
+                        {ev.description}
+                      </div>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 };
