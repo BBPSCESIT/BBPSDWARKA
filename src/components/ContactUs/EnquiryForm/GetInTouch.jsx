@@ -18,6 +18,11 @@ const GetInTouch = ({ subtitle, details, mapdata }) => {
     setLoading(true); // stop page reload
 
     const formData = new FormData(e.target);
+    if (!String(formData.get("enquiry") || "").trim()) {
+      alert("Please enter your enquiry.");
+      setLoading(false);
+      return;
+    }
     const token = await getCsrfToken();
     const payload = {
       webform_id: "enquiry_form",
@@ -169,18 +174,34 @@ const GetInTouch = ({ subtitle, details, mapdata }) => {
                       <div className="actionGroup">
                         <button
                           type="submit"
-                          className={"btn btnPrimary " + CommonStyle.buttonLine}
+                          className={
+                            loading
+                              ? "btn btnPrimary"
+                              : "btn btnPrimary " + CommonStyle.buttonLine
+                          }
                           disabled={loading}
+                          style={
+                            loading
+                              ? {
+                                  backgroundColor: "#FEDD00",
+                                  color: "#000",
+                                  fontWeight: 600,
+                                  padding: "12px 24px",
+                                  opacity: 0.85,
+                                  cursor: "not-allowed",
+                                }
+                              : undefined
+                          }
                         >
                           {loading ? (
-                            <>
+                            <span>
                               <span
                                 className="spinner-border spinner-border-sm me-2"
                                 role="status"
                                 aria-hidden="true"
                               ></span>
                               Submitting...
-                            </>
+                            </span>
                           ) : (
                             <span>SEND</span>
                           )}
