@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+﻿import React, { useEffect, useState } from "react";
 import AdmissionStyle from "../../Style/AdmissionStyle.module.css";
 import CommonStyle from "../../Style/CommonStyle.module.css";
 import InnerPageBanner from "../../Common/InnerPageBanner";
@@ -63,12 +63,12 @@ const [pageData, setPageData] = useState({});
 
   return (
     <> <MetaTags
-        title={pageData?.field_meta_title ?? pageData?.title}
+        title={pageData?.field_meta_title || undefined}
         description={pageData?.field_meta_description ?? undefined}
         keywords={pageData?.field_meta_keywords ?? undefined}
         canonicalUrl={pageData?.field_canonical_url ?? undefined}
         ogType={pageData?.field_og_type ?? "website"}
-      ogTitle={pageData?.field_og_title ?? pageData?.title}
+      ogTitle={pageData?.field_og_title || undefined}
       ogDescription={pageData?.field_og_description ?? undefined}
       ogUrl={pageData?.field_og_url ?? undefined}
       ogImage={

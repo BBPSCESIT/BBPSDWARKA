@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+﻿import React, { useState, useEffect } from 'react';
 import { useParams } from "react-router-dom";
 import PhotoGalleryStyle from '../../Style/PhotoGalleryStyle.module.css';
 import CommonStyle from '../../Style/CommonStyle.module.css';
@@ -44,7 +44,7 @@ const PhotoGalleryDetailRoute = () => {
           keywords={pageData?.field_meta_keywords ?? undefined}
           canonicalUrl={pageData?.field_canonical_url ?? undefined}
           ogType={pageData?.field_og_type ?? "website"}
-          ogTitle={pageData?.field_og_title ?? pageData?.title}
+          ogTitle={pageData?.field_og_title || undefined}
           ogDescription={pageData?.field_og_description ?? undefined}
           ogUrl={pageData?.field_og_url ?? undefined}
           ogImage={

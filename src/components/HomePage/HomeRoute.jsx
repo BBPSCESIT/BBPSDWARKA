@@ -13,7 +13,6 @@ import OurSchoolTour from "./OurSchoolTour";
 import OurPillars from "./OurPillars";
 import constants from "../../services/constants.js";
 import parse from "html-react-parser";  
-import MetaTags from '../Common/MetaTag.jsx';
 // Lazy loaded components (below the fold)
 // const OurSchoolTour = lazy(() => import("./OurSchoolTour"));
 // const OurPillars = lazy(() => import("./OurPillars"));

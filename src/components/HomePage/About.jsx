@@ -46,22 +46,6 @@ const About = ({data})=>{
     return(
         
         <>
-         <MetaTags
-                title={data?.field_meta_title && data?.title}
-                description={data?.field_meta_description ?? undefined}
-                keywords={data?.field_meta_keywords ?? undefined}
-                canonicalUrl={data?.field_canonical_url ?? undefined}
-                ogType={data?.field_og_type ?? "website"}
-                ogTitle={data?.field_og_title ?? data?.title}
-                ogDescription={data?.field_og_description ?? undefined}
-                ogUrl={data?.field_og_url ?? undefined}
-                ogImage={
-                    data?.field_og_image_url
-                    ? `${constants.Image_BASE_URL}${data.field_og_image_url}`
-                    : undefined
-                }
-                schema={data?.field_og_scheema_code ?? undefined}
-                />
             <section className={'aboutBlock ' + HomeStyle.aboutBlock + ' ' + CommonStyle.spaceTB}>
                 <Container className={'containerBoxed containerSpace'}>
                     <div className="row">

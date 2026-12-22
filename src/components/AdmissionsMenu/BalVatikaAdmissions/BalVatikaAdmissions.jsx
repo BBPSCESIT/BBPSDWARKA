@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from "react";
-import { Helmet } from "react-helmet";
+import { Helmet } from "react-helmet-async";
 import parse from "html-react-parser";
 import InnerPageBanner from "../../Common/InnerPageBanner.jsx";
 import assessmentPolicyBanner from "../../../assets/images/assessmentPolicyBanner.webp";
@@ -35,9 +35,6 @@ const BalVatikaAdmissions = () => {
         pageTitle={pageData?.title ? parse(pageData.title) : "Admissions"}
       />
       <div className="bv-admissions-page">
-      <Helmet>
-        <title>Pre-School / Bal Vatika-1 Admission 2027-28 | BBPS Dwarka</title>
-      </Helmet>
 
       <div className="container">
         <header className="hero">

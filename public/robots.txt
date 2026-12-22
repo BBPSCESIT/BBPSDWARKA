@@ -1,0 +1,4 @@
+﻿User-agent: *
+Allow: /
+
+Sitemap: https://bbpsdwarka.balbharati.org/sitemap.xml

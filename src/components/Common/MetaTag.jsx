@@ -1,6 +1,9 @@
 import { Helmet } from "react-helmet-async";
 import he from "he";
 
+const plainText = (html = "") =>
+  he.decode(String(html)).replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+
 const MetaTags = ({
   title,
   description,
@@ -15,10 +18,10 @@ const MetaTags = ({
 }) => {
   return (
     <Helmet>
-      {title && <title>{he.decode(title)}</title>}
+      {title && <title>{plainText(title)}</title>}
 
       {description && (
-        <meta name="description" content={he.decode(description)} />
+        <meta name="description" content={plainText(description)} />
       )}
 
       {keywords && (
@@ -30,7 +33,7 @@ const MetaTags = ({
       )}
 
       {ogTitle && (
-        <meta property="og:title" content={he.decode(ogTitle)} />
+        <meta property="og:title" content={plainText(ogTitle)} />
       )}
 
       {ogType && (
@@ -38,7 +41,7 @@ const MetaTags = ({
       )}
 
       {ogDescription && (
-        <meta property="og:description" content={he.decode(ogDescription)} />
+        <meta property="og:description" content={plainText(ogDescription)} />
       )}
 
       {ogUrl && (

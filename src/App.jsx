@@ -2,6 +2,10 @@ import { useState, useEffect } from "react";
 import { Routes, Route, Outlet, useLocation  } from "react-router-dom";
 import AOS from "aos";
 import ScrollTop from "./components/Common/ScrollTop.jsx";
+// import DynamicHtmlPage from "./components/Common/DynamicHtmlPage.jsx";
+// import AnnouncementPopup from "./components/Common/AnnouncementPopup/AnnouncementPopup.jsx";
+import SeoFallback from "./components/Common/SeoFallback.jsx";
+import NotFound from "./components/Common/NotFound.jsx";
 // import Header from "./components/Common/header/header.jsx";
 // import Footer from "./components/Common/footer/footer.jsx";
 import Layout from "./Layout"; 
@@ -127,10 +131,14 @@ function App() {
   return (
     <>
       <ScrollTop />
+      <SeoFallback />
+      {/* <AnnouncementPopup /> */}
       <Routes>
         {/* <Route path="/" element={<HeaderFooter />}> */}
          <Route path="/" element={<Layout />}> 
-          {/* Home Page Route */}
+          {/* <Route path="/events/:slug" element={<DynamicHtmlPage />} />
+          <Route path="/announcement/:slug" element={<DynamicHtmlPage />} /> */}
+          <Route path="*" element={<NotFound />} />
           <Route index element={<HomeRoute />} />
 
           {/* About Menu Routes */}
