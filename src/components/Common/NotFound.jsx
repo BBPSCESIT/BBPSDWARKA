@@ -1,10 +1,14 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import { Helmet } from "react-helmet-async";
 import MetaTags from "./MetaTag.jsx";
 
 const NotFound = () => {
   return (
     <section className="container py-5 text-center" style={{ minHeight: "55vh", display: "flex", flexDirection: "column", justifyContent: "center", alignItems: "center" }}>
+      <Helmet>
+        <meta name="robots" content="noindex, nofollow" />
+      </Helmet>
       <MetaTags
         title="Page Not Found | BBPS Dwarka"
         description="The page you are looking for could not be found on Bal Bharati Public School, Dwarka."

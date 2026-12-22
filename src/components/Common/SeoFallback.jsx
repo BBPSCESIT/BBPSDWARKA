@@ -167,10 +167,37 @@ const SEO_ROUTES = {
   },
 };
 
+const getDetailMeta = (pathname) => {
+  const prefixes = [
+    { prefix: "/awards-detail/", label: "Award" },
+    { prefix: "/photo-gallery/", label: "Photo Gallery" },
+    { prefix: "/video-gallery/", label: "Video Gallery" },
+    { prefix: "/achiever-gallery/", label: "Achiever" },
+  ];
+  for (const { prefix, label } of prefixes) {
+    if (pathname.startsWith(prefix)) {
+      const rawSlug = pathname.slice(prefix.length).replace(/\/+$/, "");
+      if (!rawSlug) return null;
+      let decoded = rawSlug;
+      try {
+        decoded = decodeURIComponent(rawSlug);
+      } catch {
+        // keep rawSlug
+      }
+      const readable = decoded.replace(/-/g, " ").replace(/\s+/g, " ").trim();
+      return {
+        title: `${readable} | BBPS Dwarka`,
+        description: `${readable} (${label}) – Bal Bharati Public School, Sector 12 Dwarka, New Delhi.`,
+      };
+    }
+  }
+  return null;
+};
+
 const SeoFallback = () => {
   const { pathname } = useLocation();
   const normalized = pathname.length > 1 ? pathname.replace(/\/+$/, "") : pathname;
-  const meta = SEO_ROUTES[normalized];
+  const meta = SEO_ROUTES[normalized] || getDetailMeta(normalized);
 
   if (!meta) return null;
 
